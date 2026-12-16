@@ -74,6 +74,28 @@ def ext_html(T_):
             f'<h2 data-t="{tr("Toda la información de "+n+" está en","Tota la informació de "+n+" és a","Everything about "+n+" is on")}"></h2>'
             f'<div class="dom">{E(x["label"])}</div><p data-t="{T(x["d"])}"></p>'
             f'<span class="btn"><span data-t="{tr("Abrir la guía","Obrir la guia","Open the guide")}"></span> {E(x["label"])} →</span></div></a></section>')
+SALUD=json.load(open(f'{GEN}/data/salud.json'))
+def tel_a(t):
+    t=(t or '').replace(' ','').replace('+34','')
+    return f' · <a href="tel:+34{t}">{t[:3]} {t[3:6]} {t[6:]}</a>' if t else ''
+def services(T_,base):
+    s=T_['slug']; d=SALUD.get(s,{'abs':None,'prov':'BARCELONA','farm':[],'cap':[]})
+    bcn=d['prov']=='BARCELONA'
+    guard=('https://www.farmaguia.net/','Farmaguia · COFB') if bcn else ('https://www.coft.cat/','COFT · Col·legi de Farmacèutics de Tarragona')
+    farm=''.join(f'<li><b>{E(f["n"])}</b>{" <small>("+tr("botiquín","farmaciola","first-aid point")+")</small>" if f["t"]=="Farmaciola" else ""}<br><span>{E(f["a"])}</span>{tel_a(f["tel"])}</li>' for f in d['farm'])
+    if not farm: farm=f'<li data-t="{tr("No hay farmacia en el municipio: consulta la más cercana en el enlace de guardias.","No hi ha farmàcia al municipi: consulta la més propera a l’enllaç de guàrdies.","No pharmacy in the village: check the nearest one with the duty link.")}"></li>'
+    cap=''.join(f'<li><b>{E(c["n"])}</b><br><span>{E(c["a"])}</span>{tel_a(c["tel"])}</li>' for c in d['cap'])
+    absn=f'<p class="muted"><span data-t="Área básica de salud|Àrea bàsica de salut|Primary care area"></span>: <b>{E(d["abs"])}</b></p>' if d['abs'] else ''
+    if not cap: cap=f'<li data-t="{tr("Atención primaria en el CAP de referencia de su área básica de salud.","Atenció primària al CAP de referència de la seva àrea bàsica de salut.","Primary care at the reference CAP of its health area.")}"></li>'
+    return f"""<section class="band" id="util"><div class="wrap"><div class="tag" data-t="Útil|Útil|Useful"></div><h2 data-t="{tr("Tiempo, farmacias y salud","Temps, farmàcies i salut","Weather, pharmacies & health")}"></h2>
+<h3 class="sub" data-t="{tr("Previsión del tiempo","Previsió del temps","Weather forecast")}"></h3><div class="wx" id="wx" data-lat="{base["lat"]:.4f}" data-lon="{base["lon"]:.4f}"><p class="muted" data-t="Cargando…|Carregant…|Loading…"></p></div>
+<script src="/wx.js" defer></script><p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
+<div class="svc"><div><h3 class="sub" data-t="Farmacias|Farmàcies|Pharmacies"></h3><ul class="svcl">{farm}</ul>
+<a class="pill" href="{guard[0]}" target="_blank" rel="noopener" data-t="{tr("Farmacias de guardia hoy →","Farmàcies de guàrdia avui →","On-duty pharmacies today →")}"></a>
+<p class="muted"><span data-t="Guardias|Guàrdies|Duty rota"></span>: {E(guard[1])}. <span data-t="{tr("Listado oficial: Departament de Salut (establiments sanitaris autoritzats).","Llistat oficial: Departament de Salut (establiments sanitaris autoritzats).","Official list: Catalan Health Department (authorised establishments).")}"></span></p></div>
+<div><h3 class="sub" data-t="{tr("Centros de salud públicos","Centres de salut públics","Public health centres")}"></h3>{absn}<ul class="svcl">{cap}</ul>
+<p class="sos"><a href="tel:061">061</a> <span data-t="{tr("CatSalut Respon, 24 h","CatSalut Respon, 24 h","CatSalut Respon, 24 h")}"></span> · <a href="tel:112">112</a> <span data-t="Emergencias|Emergències|Emergencies"></span></p></div></div></div></section>
+"""
 CSS=open(f'{GEN}/town.css').read()+open(f'{GEN}/dir.css').read()
 def page(T_):
     s=T_['slug']; base=TOWNS[T_.get('key',T_['name'])]; coast=base['coast']; img=json.load(open(f'{GEN}/towns/{s}.img.json'))
@@ -101,7 +123,7 @@ def page(T_):
 <p class="muted" data-t="{tr("Valoraciones y número de opiniones de Google Maps. Selección por nota y volumen de opiniones.","Valoracions i nombre d’opinions de Google Maps. Selecció per nota i volum d’opinions.","Ratings and review counts from Google Maps. Chosen by score and number of reviews.")}"></p></div></section>
 <section class="wrap" id="agenda"><div class="tag" data-t="{tr("Se actualiza cada semana","S’actualitza cada setmana","Updated weekly")}"></div><h2 data-t="{tr("Agenda en "+T_["name"],"Agenda a "+T_["name"],"What’s on in "+T_["name"])}"></h2><div class="agenda">{agenda(s)}</div>
 <p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{" · "+upd if upd else ""}</p></section>
-<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 41 municipios|← Els 41 municipis|← All 41 towns"></a></section></main>
+{services(T_,base)}<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 41 municipios|← Els 41 municipis|← All 41 towns"></a></section></main>
 {FO}<small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small>{FC}
 <script>
 let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))

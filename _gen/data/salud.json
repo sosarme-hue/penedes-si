@@ -1,0 +1,1182 @@
+{
+ "vilafranca-del-penedes": {
+  "abs": "Vilafranca del Penedès - 2",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Marta Setó Melich",
+    "t": "Farmàcia",
+    "a": "Avinguda Barcelona, 85-87",
+    "cp": "08720",
+    "tel": "932069934",
+    "lat": "41.3465741605",
+    "lon": "1.7042708604"
+   },
+   {
+    "n": "Farmàcia M. A./Balada Pedrerol, Laura I Josep Ramon Pedrerol Gallego",
+    "t": "Farmàcia",
+    "a": "Carrer Parellada, 39",
+    "cp": "08720",
+    "tel": "938920591",
+    "lat": "41.346356893",
+    "lon": "1.700064028"
+   },
+   {
+    "n": "Farmàcia Nil Farré Altarriba",
+    "t": "Farmàcia",
+    "a": "Carrer Subirats, 16",
+    "cp": "08720",
+    "tel": "932655153",
+    "lat": "41.351704252",
+    "lon": "1.70691436"
+   },
+   {
+    "n": "Farmàcia Oriol Amadó Monsarro",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Pere, 2",
+    "cp": "08720",
+    "tel": "938901239",
+    "lat": "41.345463839",
+    "lon": "1.697255348"
+   },
+   {
+    "n": "Farmàcia Manuela/Font Olive, Monica/Font Olive,Gemma Olive Batllori",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Sadurni D'anoia, 60",
+    "cp": "08720",
+    "tel": "938922144",
+    "lat": "41.352559271",
+    "lon": "1.702336987"
+   },
+   {
+    "n": "Farmàcia Montserrat Batlle Tuset",
+    "t": "Farmàcia",
+    "a": "Rambla la Girada, 15",
+    "cp": "08720",
+    "tel": "938906258",
+    "lat": "41.339291792",
+    "lon": "1.702205241"
+   },
+   {
+    "n": "Farmàcia Susana/Lopez Sanchez, Mercedes Valderrama Vila",
+    "t": "Farmàcia",
+    "a": "Carrer de L'arboç, 16",
+    "cp": "08720",
+    "tel": "938901796",
+    "lat": "41.344760062",
+    "lon": "1.694231032"
+   },
+   {
+    "n": "Farmàcia Roman Bosch Castell",
+    "t": "Farmàcia",
+    "a": "Carrer Parellada, 23",
+    "cp": "08720",
+    "tel": "938920173",
+    "lat": "41.346563868",
+    "lon": "1.699328315"
+   },
+   {
+    "n": "Farmàcia Maria Mercedes Benedicto Puig",
+    "t": "Farmàcia",
+    "a": "Carrer de la Cort, 37",
+    "cp": "08720",
+    "tel": "938920176",
+    "lat": "41.346045138",
+    "lon": "1.697770207"
+   },
+   {
+    "n": "Farmàcia Jordi Miralles Jonch",
+    "t": "Farmàcia",
+    "a": "Carrer de la Cort, 1",
+    "cp": "08720",
+    "tel": "938920123",
+    "lat": "41.346932799",
+    "lon": "1.698403796"
+   },
+   {
+    "n": "Farmàcia Maria Immaculada Llopart Llopart",
+    "t": "Farmàcia",
+    "a": "Avinguda Tarragona, 61",
+    "cp": "08720",
+    "tel": "938905645",
+    "lat": "41.342655575",
+    "lon": "1.696348995"
+   },
+   {
+    "n": "Farmàcia Laura Rey Salas",
+    "t": "Farmàcia",
+    "a": "Carrer D'igualada, 48",
+    "cp": "08720",
+    "tel": "938181581",
+    "lat": "41.349006265",
+    "lon": "1.70392"
+   },
+   {
+    "n": "Farmàcia Eva Puerto Vera",
+    "t": "Farmàcia",
+    "a": "Carrer Amalia Soler, 126-130",
+    "cp": "08720",
+    "tel": "938903026",
+    "lat": "41.34091039",
+    "lon": "1.696040482"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Alt Penedès",
+    "a": "Plaça del Penedès, 1",
+    "tel": "938915401"
+   },
+   {
+    "n": "CAP Vilafranca Nord",
+    "a": "Avinguda de la Pelegrina, 70",
+    "tel": "938879255"
+   }
+  ]
+ },
+ "gelida": {
+  "abs": "Martorell rural",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia José Luís/Amores Almenara, Melissa Espert Añó",
+    "t": "Farmàcia",
+    "a": "Ronda President Francesc Maciâ, 28-30",
+    "cp": "08790",
+    "tel": "937754812",
+    "lat": "41.443098791",
+    "lon": "1.86256707"
+   },
+   {
+    "n": "Farmàcia Paula Fernández Ribal",
+    "t": "Farmàcia",
+    "a": "Carrer Major, 8",
+    "cp": "08790",
+    "tel": "937790003",
+    "lat": "41.440082636",
+    "lon": "1.864507976"
+   }
+  ],
+  "cap": []
+ },
+ "la-granada": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Anna/Almirall Juves, Aina Juves Vidal",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Cristofol, 3",
+    "cp": "08792",
+    "tel": "938974870",
+    "lat": "41.377998765",
+    "lon": "1.720643632"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local de la Granada",
+    "a": "Carrer de Sant Cristòfor, 20",
+    "tel": "938975123"
+   }
+  ]
+ },
+ "sant-sadurni-d-anoia": {
+  "abs": "Sant Sadurní d'Anoia",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Delfina Vilela Rodriguez",
+    "t": "Farmàcia",
+    "a": "Carrer Tarragona, 34",
+    "cp": "08770",
+    "tel": "938910040",
+    "lat": "41.42690514",
+    "lon": "1.782452536"
+   },
+   {
+    "n": "Farmàcia Georgina Cardús Llopart",
+    "t": "Farmàcia",
+    "a": "Rambla Generalitat, 26",
+    "cp": "08770",
+    "tel": "938266975",
+    "lat": "41.424983301",
+    "lon": "1.783167331"
+   },
+   {
+    "n": "Farmàcia Anna Ferrer Santos",
+    "t": "Farmàcia",
+    "a": "Rambla Generalitat, 47",
+    "cp": "08770",
+    "tel": "938913871",
+    "lat": "41.425940766",
+    "lon": "1.785946498"
+   },
+   {
+    "n": "Farmàcia Elisabet Naranjo Salom",
+    "t": "Farmàcia",
+    "a": "Carrer Rosa Sensat, 2-4",
+    "cp": "08770",
+    "tel": "938910188",
+    "lat": "41.430851506",
+    "lon": "1.784179892"
+   },
+   {
+    "n": "Farmàcia Raquel Mestre Climent",
+    "t": "Farmàcia",
+    "a": "Carrer Hospital, 2",
+    "cp": "08770",
+    "tel": "938912611",
+    "lat": "41.424280815",
+    "lon": "1.786771617"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Sant Sadurní d'Anoia",
+    "a": "Carrer de Gelida, 40-42",
+    "tel": "938183052"
+   }
+  ]
+ },
+ "avinyonet-del-penedes": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Xavier Font Garriga",
+    "t": "Farmàcia",
+    "a": "Carretera de Barcelona, 43",
+    "cp": "08793",
+    "tel": "938970082",
+    "lat": "41.361299055",
+    "lon": "1.775748245"
+   }
+  ],
+  "cap": []
+ },
+ "olesa-de-bonesvalls": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Ramon/Gabaldon Rosell,Virgili Cerda Mota",
+    "t": "Farmàcia",
+    "a": "Carrer Moli, 19",
+    "cp": "08795",
+    "tel": "938984166",
+    "lat": "41.35288026",
+    "lon": "1.849193828"
+   }
+  ],
+  "cap": []
+ },
+ "el-pla-del-penedes": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Josep M Ferre Garrich",
+    "t": "Farmàcia",
+    "a": "Carrer Sants Abdon i Senen, 15",
+    "cp": "08733",
+    "tel": "938988133",
+    "lat": "41.416729704",
+    "lon": "1.711360828"
+   }
+  ],
+  "cap": []
+ },
+ "subirats": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Antònia Raventós Forns",
+    "t": "Farmàcia",
+    "a": "Carrer Ponent, 16",
+    "cp": "08739",
+    "tel": "938993003",
+    "lat": "41.383055897",
+    "lon": "1.79537937"
+   },
+   {
+    "n": "Farmaciola Barri De L'Ordal",
+    "t": "Farmaciola",
+    "a": "Carretera de L'ordal, 27",
+    "cp": "08739",
+    "tel": "938921900",
+    "lat": "41.383500424",
+    "lon": "1.797339874"
+   }
+  ],
+  "cap": []
+ },
+ "torrelles-de-foix": {
+  "abs": "Penedès rural - Oest",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia M Pilar Martinez Rosell",
+    "t": "Farmàcia",
+    "a": "Carretera de Pontons, 7",
+    "cp": "08737",
+    "tel": "938972122",
+    "lat": "41.387072801",
+    "lon": "1.573461762"
+   }
+  ],
+  "cap": []
+ },
+ "castellvi-de-la-marca": {
+  "abs": "Penedès rural - Oest",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Maria Ventura Soler",
+    "t": "Farmàcia",
+    "a": "Carrer Quatre Cantons, 1",
+    "cp": "08732",
+    "tel": "932539918",
+    "lat": "41.326690962",
+    "lon": "1.618607312"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local La Múnia",
+    "a": "Carrer Anselm Clavé, 12, La Múnia",
+    "tel": "938919075"
+   }
+  ]
+ },
+ "sant-cugat-sesgarrigues": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Pere Juves Vidal",
+    "t": "Farmàcia",
+    "a": "Carrer Mila i Fontanals, 18-20",
+    "cp": "08798",
+    "tel": "938970243",
+    "lat": "41.362548928",
+    "lon": "1.752868189"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Sant Cugat Sesgarrigues",
+    "a": "Carrer de Milà i Fontanals, 27",
+    "tel": "938970363"
+   }
+  ]
+ },
+ "pontons": {
+  "abs": "Penedès rural - Oest",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmaciola Pontons",
+    "t": "Farmaciola",
+    "a": "Carretera de Vilafranca, 8-10",
+    "cp": "08738",
+    "tel": "649803312",
+    "lat": "41.415078281",
+    "lon": "1.51676067"
+   }
+  ],
+  "cap": []
+ },
+ "sant-pere-de-riudebitlles": {
+  "abs": "Sant Sadurní d'Anoia",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Clara Bonfill Planas",
+    "t": "Farmàcia",
+    "a": "Carrer Montserrat, 56-58",
+    "cp": "08776",
+    "tel": "938995276",
+    "lat": "41.450967241",
+    "lon": "1.704021371"
+   }
+  ],
+  "cap": []
+ },
+ "sant-llorenc-d-hortons": {
+  "abs": "Martorell rural",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Pere Josep Fonolla Cuixart",
+    "t": "Farmàcia",
+    "a": "Carrer Santa Filomena, 34",
+    "cp": "08791",
+    "tel": "937716080",
+    "lat": "41.46593677",
+    "lon": "1.824158031"
+   }
+  ],
+  "cap": []
+ },
+ "vilobi-del-penedes": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Pere Joan Mitjans Baques",
+    "t": "Farmàcia",
+    "a": "Carretera de la Diputacio, S/N",
+    "cp": "08735",
+    "tel": "938978155",
+    "lat": "41.388803268",
+    "lon": "1.661666864"
+   }
+  ],
+  "cap": []
+ },
+ "santa-margarida-i-els-monjos": {
+  "abs": "Penedès rural - Oest",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Raquel Mateo Veza",
+    "t": "Farmàcia",
+    "a": "Avinguda Catalunya, 2",
+    "cp": "08730",
+    "tel": "938983611",
+    "lat": "41.322990682",
+    "lon": "1.665845426"
+   },
+   {
+    "n": "Farmaciola La Rapita",
+    "t": "Farmaciola",
+    "a": "Avinguda Del Penedes, 68",
+    "cp": "08730",
+    "tel": "938186437",
+    "lat": "41.3086391",
+    "lon": "1.646609622"
+   },
+   {
+    "n": "Farmàcia Marc Guilera Barba",
+    "t": "Farmàcia",
+    "a": "Avinguda Catalunya, 97",
+    "cp": "08730",
+    "tel": "931312594",
+    "lat": "41.318773479",
+    "lon": "1.659843661"
+   },
+   {
+    "n": "Farmàcia Elena Ràfols Ruiz",
+    "t": "Farmàcia",
+    "a": "Avinguda Catalunya, 66",
+    "cp": "08730",
+    "tel": "938980002",
+    "lat": "41.321300037",
+    "lon": "1.66331586"
+   }
+  ],
+  "cap": []
+ },
+ "font-rubi": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Irene Ferre Garrich",
+    "t": "Farmàcia",
+    "a": "Avinguda Catalunya/sta.maria, 34",
+    "cp": "08736",
+    "tel": "938978590",
+    "lat": "41.413561099",
+    "lon": "1.652141108"
+   }
+  ],
+  "cap": []
+ },
+ "pacs-del-penedes": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmaciola Pacs Del Penedes",
+    "t": "Farmaciola",
+    "a": "Avinguda Diputació, 4",
+    "cp": "08796",
+    "tel": "",
+    "lat": "41.3607841949",
+    "lon": "1.669656509"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Mèdic Local",
+    "a": "Avinguda de la Diputació, 1",
+    "tel": "938264031"
+   }
+  ]
+ },
+ "olerdola": {
+  "abs": "Penedès rural - Oest",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Mònica Claramunt Duran",
+    "t": "Farmàcia",
+    "a": "Carrer Carrerada, 28",
+    "cp": "08734",
+    "tel": "938903619",
+    "lat": "41.324595367",
+    "lon": "1.693029075"
+   },
+   {
+    "n": "Farmaciola Sant Pere Molanta",
+    "t": "Farmaciola",
+    "a": "Carrer Sant Pere, 54",
+    "cp": "08734",
+    "tel": "",
+    "lat": "41.347437775",
+    "lon": "1.740420724"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Moja",
+    "a": "Carrer del Sindicat, 3, 08734 Moja",
+    "tel": ""
+   }
+  ]
+ },
+ "les-cabanyes": {
+  "abs": "Penedès rural - Est",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Yolanda Garcia Marne",
+    "t": "Farmàcia",
+    "a": "Avinguda u, 26",
+    "cp": "08794",
+    "tel": "938181495",
+    "lat": "41.37071849",
+    "lon": "1.68919932"
+   }
+  ],
+  "cap": []
+ },
+ "sant-quinti-de-mediona": {
+  "abs": "Sant Sadurní d'Anoia",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Nuria Cerrillo Albaiges",
+    "t": "Farmàcia",
+    "a": "Avinguda Montserrat, 65",
+    "cp": "08777",
+    "tel": "938998229",
+    "lat": "41.466026846",
+    "lon": "1.667580168"
+   }
+  ],
+  "cap": []
+ },
+ "mediona": {
+  "abs": "Sant Sadurní d'Anoia",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Josep Guma Vich",
+    "t": "Farmàcia",
+    "a": "Carrer Doctor Trueta, 16",
+    "cp": "08773",
+    "tel": "938985058",
+    "lat": "41.476869528",
+    "lon": "1.611583644"
+   }
+  ],
+  "cap": []
+ },
+ "torrelavit": {
+  "abs": "Sant Sadurní d'Anoia",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Montserrat Bosch Gibert",
+    "t": "Farmàcia",
+    "a": "Carrer Segimon Tomeu, 1 BIS",
+    "cp": "08775",
+    "tel": "938995827",
+    "lat": "41.445405786",
+    "lon": "1.732122515"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Torrelavit",
+    "a": "Carrer Major",
+    "tel": "938995977"
+   }
+  ]
+ },
+ "sant-marti-sarroca": {
+  "abs": "Penedès rural - Oest",
+  "prov": "BARCELONA",
+  "farm": [
+   {
+    "n": "Farmàcia Clara Amado Monsarro",
+    "t": "Farmàcia",
+    "a": "Avinguda Anselm Clave, 33",
+    "cp": "08731",
+    "tel": "938991204",
+    "lat": "41.385631745",
+    "lon": "1.61317073"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Mèdic Municipal",
+    "a": "Rambla de Catalunya, s/n",
+    "tel": "938991380"
+   }
+  ]
+ },
+ "calafell": {
+  "abs": "Calafell",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Luis Miguel / Mauri Sellés, Ma. Assumpta Medrano De La Maza",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Pere, 44-46",
+    "cp": "43820",
+    "tel": "977690308",
+    "lat": "41.18838988",
+    "lon": "1.569486639"
+   },
+   {
+    "n": "Farmàcia Carla Plaja Santalo",
+    "t": "Farmàcia",
+    "a": "Avinguda Mossen Jaume Soler, 38",
+    "cp": "43820",
+    "tel": "977078515",
+    "lat": "41.18840361",
+    "lon": "1.575031834"
+   },
+   {
+    "n": "Farmàcia Sara Safont Albert",
+    "t": "Farmàcia",
+    "a": "Ronda Universitat, Local 5, 1",
+    "cp": "43882",
+    "tel": "977160041",
+    "lat": "41.193724559",
+    "lon": "1.604041233"
+   },
+   {
+    "n": "Farmàcia Pujol Cid Josep M",
+    "t": "Farmàcia",
+    "a": "Avinguda Sant Joan de Deu, 79",
+    "cp": "43820",
+    "tel": "977662528",
+    "lat": "41.187199403",
+    "lon": "1.573441721"
+   },
+   {
+    "n": "Farmàcia Olga Fornas Andreu",
+    "t": "Farmàcia",
+    "a": "Avinguda Espanya, 392",
+    "cp": "43882",
+    "tel": "977161350",
+    "lat": "41.193942247",
+    "lon": "1.608116687"
+   },
+   {
+    "n": "Farmàcia Nuria Casulleras Romeu",
+    "t": "Farmàcia",
+    "a": "Carrer Del Rin, 17-19",
+    "cp": "43882",
+    "tel": "977160181",
+    "lat": "41.191441946",
+    "lon": "1.60426394"
+   },
+   {
+    "n": "Farmàcia Maria Janés Casals",
+    "t": "Farmàcia",
+    "a": "Passeig Maritim Sant Joan de Deu, 238",
+    "cp": "43882",
+    "tel": "",
+    "lat": "41.190392629",
+    "lon": "1.606739734"
+   },
+   {
+    "n": "Farmàcia Maria Teresa Franco Pàmies",
+    "t": "Farmàcia",
+    "a": "Carrer Jesus, 48",
+    "cp": "43820",
+    "tel": "977691639",
+    "lat": "41.196889343",
+    "lon": "1.569765587"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP Calafell",
+    "a": "Avinguda Vilarenc, 8",
+    "tel": "977691418"
+   },
+   {
+    "n": "CAP Segur de Calafell",
+    "a": "Avinguda Espanya, 318, Segur de Calafell",
+    "tel": "977164408"
+   }
+  ]
+ },
+ "la-bisbal-del-penedes": {
+  "abs": "El Vendrell",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Maria Dalmau Armenjach",
+    "t": "Farmàcia",
+    "a": "Carrer Llibertat, 11",
+    "cp": "43717",
+    "tel": "977688550",
+    "lat": "41.279665848",
+    "lon": "1.488694032"
+   }
+  ],
+  "cap": []
+ },
+ "el-vendrell": {
+  "abs": "El Vendrell",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Jose Luis Juste Diez De Pinos",
+    "t": "Farmàcia",
+    "a": "Carrer de Les Flors, 74",
+    "cp": "43700",
+    "tel": "977660354",
+    "lat": "41.218706579",
+    "lon": "1.52596491"
+   },
+   {
+    "n": "Farmàcia Enric Vicenç Sisternes Vernia",
+    "t": "Farmàcia",
+    "a": "Avinguda Sant Vicenç, 37",
+    "cp": "43700",
+    "tel": "977155964",
+    "lat": "41.21507423",
+    "lon": "1.533466451"
+   },
+   {
+    "n": "Farmàcia Cristina Lopez Alonso",
+    "t": "Farmàcia",
+    "a": "Avinguda Baix Penedes, 24",
+    "cp": "43700",
+    "tel": "977660333",
+    "lat": "41.218060613",
+    "lon": "1.528282931"
+   },
+   {
+    "n": "Farmàcia Núria Tobella Nieto",
+    "t": "Farmàcia",
+    "a": "Plaça g Trillas Aparthotel, S/N",
+    "cp": "43700",
+    "tel": "977680917",
+    "lat": "41.220125357",
+    "lon": "1.536266637"
+   },
+   {
+    "n": "Farmàcia José Vicente Fontestad Crespo",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Jordi, 1",
+    "cp": "43700",
+    "tel": "977177319",
+    "lat": "41.22048802",
+    "lon": "1.532307495"
+   },
+   {
+    "n": "Farmàcia Pere/Parra Ballesta, Maria Del Carmen Parra Trillas",
+    "t": "Farmàcia",
+    "a": "Carrer Sant Xavier, 23",
+    "cp": "43700",
+    "tel": "977660275",
+    "lat": "41.218606905",
+    "lon": "1.531327997"
+   },
+   {
+    "n": "Farmàcia Jaume Rovira Ribas",
+    "t": "Farmàcia",
+    "a": "Carrer Prat de la Riba, 6-8",
+    "cp": "43700",
+    "tel": "977660873",
+    "lat": "41.220651699",
+    "lon": "1.535856092"
+   },
+   {
+    "n": "Farmàcia Jaume Bonet Serrano",
+    "t": "Farmàcia",
+    "a": "Avinguda Palfuriana, 48",
+    "cp": "43700",
+    "tel": "977684069",
+    "lat": "41.183943481",
+    "lon": "1.541960922"
+   },
+   {
+    "n": "Farmàcia Vicenç Bueno Andreu",
+    "t": "Farmàcia",
+    "a": "Carretera Valls, 57",
+    "cp": "43700",
+    "tel": "977661656",
+    "lat": "41.224253647",
+    "lon": "1.535572072"
+   },
+   {
+    "n": "Farmàcia Maria Vidal Navarro",
+    "t": "Farmàcia",
+    "a": "Carrer Narcís Monturiol, 16-18",
+    "cp": "43700",
+    "tel": "877063819",
+    "lat": "41.219057586",
+    "lon": "1.538069935"
+   },
+   {
+    "n": "Farmàcia Maria Antònia Pelegrí Mateu",
+    "t": "Farmàcia",
+    "a": "Carrer Margalló, 13",
+    "cp": "43700",
+    "tel": "977009688",
+    "lat": "41.222227872",
+    "lon": "1.541679116"
+   },
+   {
+    "n": "Farmàcia Maria Carme Mestres Catala",
+    "t": "Farmàcia",
+    "a": "Carrer Prat de la Riba, 2",
+    "cp": "43700",
+    "tel": "977666084",
+    "lat": "41.220919825",
+    "lon": "1.535773706"
+   },
+   {
+    "n": "Farmàcia Guillem Sabaté Herrero",
+    "t": "Farmàcia",
+    "a": "Carretera Nacional 340, km 1185, S/N",
+    "cp": "43700",
+    "tel": "977683742",
+    "lat": "41.220125357",
+    "lon": "1.536266637"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP El Vendrell",
+    "a": "Carrer Transversal",
+    "tel": "977667703"
+   },
+   {
+    "n": "CAP Botafoc",
+    "a": "Avinguda del Baix Penedès, 94",
+    "tel": "977134669"
+   },
+   {
+    "n": "CAP Coma-ruga",
+    "a": "Avinguda de la Generalitat, 20, Coma-ruga",
+    "tel": "977683586"
+   }
+  ]
+ },
+ "cunit": {
+  "abs": "Cubelles - Cunit",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Marta Martínez Navas",
+    "t": "Farmàcia",
+    "a": "Carrer Puig i Cadafalch, 3",
+    "cp": "43881",
+    "tel": "977675437",
+    "lat": "41.196478317",
+    "lon": "1.634967711"
+   },
+   {
+    "n": "Farmàcia Jordi Serrano Baiget",
+    "t": "Farmàcia",
+    "a": "Avinguda Barcelona, 71-73",
+    "cp": "43881",
+    "tel": "",
+    "lat": "41.197566172",
+    "lon": "1.625912252"
+   },
+   {
+    "n": "Farmàcia Mariona Gracia Franco",
+    "t": "Farmàcia",
+    "a": "Avinguda Barcelona, 207",
+    "cp": "43881",
+    "tel": "977675698",
+    "lat": "41.199029698",
+    "lon": "1.63564904"
+   },
+   {
+    "n": "Farmàcia David Rovira Sanchez",
+    "t": "Farmàcia",
+    "a": "Avinguda Barcelona, 52",
+    "cp": "43881",
+    "tel": "977674181",
+    "lat": "41.196225387",
+    "lon": "1.6219473"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Centre de Salut Cunit",
+    "a": "Avinguda del Castell, 16",
+    "tel": "977162236"
+   }
+  ]
+ },
+ "masllorenc": {
+  "abs": "Alt Camp Est",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Marta Jiménez Carrero",
+    "t": "Farmàcia",
+    "a": "Carrer Major, 1",
+    "cp": "43718",
+    "tel": "977628351",
+    "lat": "41.260278773",
+    "lon": "1.438024423"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Masllorenç",
+    "a": "Carrer Sant Miquel, 25",
+    "tel": "977628298"
+   }
+  ]
+ },
+ "sant-jaume-dels-domenys": {
+  "abs": "Baix Penedès - Interior",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Manuel Carbo Royo",
+    "t": "Farmàcia",
+    "a": "Carrer Carretera, 24",
+    "cp": "43713",
+    "tel": "977688541",
+    "lat": "41.297939847",
+    "lon": "1.558615926"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori de Sant Jaume dels Domenys",
+    "a": "Carrer Germanor, 12",
+    "tel": "977678816"
+   }
+  ]
+ },
+ "santa-oliva": {
+  "abs": "El Vendrell",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Francesc De A. Linares Muñoz",
+    "t": "Farmàcia",
+    "a": "Carrer Torres i Bages, 3",
+    "cp": "43710",
+    "tel": "977662915",
+    "lat": "41.253069427",
+    "lon": "1.549698702"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Santa Oliva",
+    "a": "Carrer de Mossèn Antoni Paradís, 1",
+    "tel": "977679550"
+   }
+  ]
+ },
+ "albinyana": {
+  "abs": "El Vendrell",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Montserrat Armengol Codina",
+    "t": "Farmàcia",
+    "a": "Carrer Afores, 5",
+    "cp": "43716",
+    "tel": "977687786",
+    "lat": "41.245681922",
+    "lon": "1.489853504"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Mèdic d'Albinyana",
+    "a": "Carrer Torreta, 19",
+    "tel": "977687075"
+   }
+  ]
+ },
+ "llorenc-del-penedes": {
+  "abs": "Baix Penedès - Interior",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Anna Ma. Vidal Font",
+    "t": "Farmàcia",
+    "a": "Carrer Alzina, S/N",
+    "cp": "43712",
+    "tel": "977677409",
+    "lat": "41.283157643",
+    "lon": "1.550209475"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Llorenç del Penedès",
+    "a": "Rambla de la Marinada, 19",
+    "tel": "977677514"
+   }
+  ]
+ },
+ "banyeres-del-penedes": {
+  "abs": "Baix Penedès - Interior",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Eva Maria Albá Morera",
+    "t": "Farmàcia",
+    "a": "Plaça Onze de Setembre, S/N",
+    "cp": "43711",
+    "tel": "977671102",
+    "lat": "41.27926536",
+    "lon": "1.582037108"
+   }
+  ],
+  "cap": []
+ },
+ "l-arboc": {
+  "abs": "Baix Penedès - Interior",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Andreu Suriol Ribe",
+    "t": "Farmàcia",
+    "a": "Carrer Major, 22",
+    "cp": "43720",
+    "tel": "977670009",
+    "lat": "41.267757243",
+    "lon": "1.603892847"
+   },
+   {
+    "n": "Farmàcia Ramon Suriol Roig",
+    "t": "Farmàcia",
+    "a": "Avinguda Penedes, 8",
+    "cp": "43720",
+    "tel": "977670009",
+    "lat": "41.265754583",
+    "lon": "1.597478439"
+   },
+   {
+    "n": "Farmàcia Albert Suriol Roig",
+    "t": "Farmàcia",
+    "a": "Carrer Ricard Domingo, 10-12",
+    "cp": "43720",
+    "tel": "977671035",
+    "lat": "41.268583728",
+    "lon": "1.600286321"
+   }
+  ],
+  "cap": [
+   {
+    "n": "CAP L'Arboç",
+    "a": "Plaça de Catalunya, 15",
+    "tel": "977671588"
+   }
+  ]
+ },
+ "el-montmell": {
+  "abs": "Alt Camp Est",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmaciola La Juncosa",
+    "t": "Farmaciola",
+    "a": "Carrer Orient, S/N",
+    "cp": "43718",
+    "tel": "977169088",
+    "lat": null,
+    "lon": "0"
+   }
+  ],
+  "cap": []
+ },
+ "bellvei": {
+  "abs": "El Vendrell",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmàcia Mar Rosell Olle",
+    "t": "Farmàcia",
+    "a": "Carrer Isabel Vilella, 9",
+    "cp": "43719",
+    "tel": "977168477",
+    "lat": "41.239632862",
+    "lon": "1.574763175"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Local Bellvei",
+    "a": "Carrer Martí Pol, s/n",
+    "tel": "977168841"
+   }
+  ]
+ },
+ "bonastre": {
+  "abs": "Torredembarra",
+  "prov": "TARRAGONA",
+  "farm": [
+   {
+    "n": "Farmaciola Bonastre",
+    "t": "Farmaciola",
+    "a": "Carrer Esglesia, 14",
+    "cp": "43884",
+    "tel": "",
+    "lat": "41.221580423",
+    "lon": "1.440174241"
+   }
+  ],
+  "cap": [
+   {
+    "n": "Consultori Mèdic de Bonastre",
+    "a": "Carrer de l'Església, 14",
+    "tel": "977657227"
+   }
+  ]
+ },
+ "castellet-i-la-gornal": {
+  "abs": null,
+  "prov": "BARCELONA",
+  "farm": [],
+  "cap": []
+ },
+ "puigdalber": {
+  "abs": null,
+  "prov": "BARCELONA",
+  "farm": [],
+  "cap": []
+ },
+ "santa-fe-del-penedes": {
+  "abs": null,
+  "prov": "BARCELONA",
+  "farm": [],
+  "cap": []
+ }
+}

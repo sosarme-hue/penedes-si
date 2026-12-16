@@ -1,0 +1,5 @@
+
+const WX={0:'☀️',1:'🌤️',2:'⛅',3:'☁️',45:'🌫️',48:'🌫️',51:'🌦️',53:'🌦️',55:'🌧️',61:'🌦️',63:'🌧️',65:'🌧️',71:'🌨️',73:'🌨️',75:'❄️',80:'🌦️',81:'🌧️',82:'⛈️',95:'⛈️',96:'⛈️',99:'⛈️'};let wxd
+function wxr(){const b=document.getElementById('wx');if(!b||!wxd)return;const dd=wxd.daily;b.innerHTML=dd.time.map((x,i)=>`<div class="wxd"><b>${new Date(x+'T12:00').toLocaleDateString(['es-ES','ca-ES','en-GB'][l],{weekday:'short',day:'numeric'})}</b><span class="wxi">${WX[dd.weather_code[i]]||'🌡️'}</span><span>${Math.round(dd.temperature_2m_max[i])}° <small>${Math.round(dd.temperature_2m_min[i])}°</small></span><small>💧${dd.precipitation_probability_max[i]??0}%</small></div>`).join('')}
+{const b=document.getElementById('wx');if(b)fetch(`https://api.open-meteo.com/v1/forecast?latitude=${b.dataset.lat}&longitude=${b.dataset.lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Europe%2FMadrid&forecast_days=6`).then(r=>r.json()).then(j=>{wxd=j;wxr()}).catch(()=>{b.innerHTML=''})}
+document.getElementById('lang').addEventListener('change',wxr)

@@ -29,6 +29,13 @@
 "end": "2026-12-20",
 "place": "Parc de Sant Julià",
 "url": "https://agenda.cultura.gencat.cat/"
+},
+{
+"title": "Festival Solidari Musicveu",
+"start": "2027-01-31",
+"end": "2027-09-18",
+"place": "Espai Cultural del Berger Balaguer",
+"url": "https://agenda.cultura.gencat.cat/"
 }
 ],
 "gelida": [
@@ -56,15 +63,13 @@
 "end": "2026-12-27",
 "place": "Museu Pau Casals",
 "url": "http://www.paucasals.org"
-}
-],
-"calafell": [
+},
 {
-"title": "La Màgia d'Strauss",
-"start": "2027-01-03",
-"end": "2027-01-03",
-"place": "Teatre Auditori Municipal Joan Colet",
-"url": "https://calafell.cat/activitats/agenda/teatre-joan-colet"
+"title": "The Rest Project",
+"start": "2027-02-07",
+"end": "2027-02-07",
+"place": "Museu Pau Casals",
+"url": "http://www.paucasals.org"
 }
 ],
 "avinyonet-del-penedes": [
@@ -74,6 +79,15 @@
 "end": "2027-01-03",
 "place": "Les Gunyoles d’Avinyonet",
 "url": "https://agenda.cultura.gencat.cat/"
+}
+],
+"calafell": [
+{
+"title": "La Màgia d'Strauss",
+"start": "2027-01-03",
+"end": "2027-01-03",
+"place": "Teatre Auditori Municipal Joan Colet",
+"url": "https://calafell.cat/activitats/agenda/teatre-joan-colet"
 }
 ]
 }

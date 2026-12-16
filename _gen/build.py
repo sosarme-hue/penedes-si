@@ -52,10 +52,32 @@ def logo(name,coast):
 MES={'es':'ene feb mar abr may jun jul ago sep oct nov dic','ca':'gen febr març abr maig juny jul ag set oct nov des','en':'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'}
 def fd(iso):
     d=datetime.date.fromisoformat(iso[:10]); return '|'.join(f'{d.day} {MES[l].split()[d.month-1]}' for l in ('es','ca','en'))
+FI=json.load(open(f'{GEN}/data/fiestas.json')) if os.path.exists(f'{GEN}/data/fiestas.json') else {}
+def more_html(T_):
+    xs=T_.get('more',[])
+    if not xs: return ''
+    return '<section class="wrap more2">'+''.join(f'<div class="mblk"><h3 class="sub" data-t="{T(x["t"])}"></h3><p data-t="{T(x["p"])}"></p></div>' for x in xs)+'</section>'
+def fiestas_html(T_):
+    xs=FI.get(T_['slug'],[])
+    if not xs: return ''
+    return f'<section class="wrap" id="fiestas"><div class="tag" data-t="Cada año|Cada any|Every year"></div><h2 data-t="{tr("Fiestas y tradiciones","Festes i tradicions","Festivals & traditions")}"></h2><div class="fgrid">'+''.join(f'<div class="fcard"><span class="d" data-t="{T(x["when"])}"></span><h4 data-t="{T(x["name"])}"></h4><p data-t="{T(x["d"])}"></p></div>' for x in xs)+'</div></section>'
+
 def agenda(slug):
     ev=AG.get('events',{}).get(slug,[])
     if not ev:
-        return f'<p class="muted" data-t="{tr("No hay actos publicados en la agenda cultural para las próximas semanas.","No hi ha actes publicats a l’agenda cultural per a les properes setmanes.","No events listed in the cultural agenda for the coming weeks.")}"></p>'
+        me=json.load(open(f'{GEN}/towns/{slug}.json')); B=TOWNS.get(me.get('key',me['name']),{})
+        def dist(k):
+            try: t=json.load(open(f'{GEN}/towns/{k}.json')); o=TOWNS[t.get('key',t['name'])]; return (o['lat']-B['lat'])**2+(o['lon']-B['lon'])**2
+            except Exception: return 9
+        oth=sorted(((e,k) for k,v in AG.get('events',{}).items() if k!=slug for e in v),key=lambda z:(round(dist(z[1]),2),z[0]['start']))[:6]
+        oth.sort(key=lambda z:z[0]['start'])
+        head=f'<p class="muted" data-t="{tr("No hay actos de este municipio en la agenda cultural de las próximas semanas. Esto es lo más cercano en el Penedès:","No hi ha actes d’aquest municipi a l’agenda cultural de les properes setmanes. Això és el més proper al Penedès:","No events for this town in the cultural agenda for the coming weeks. Here is what is on elsewhere in the Penedès:")}"></p>'
+        out=[]
+        for e,k in oth:
+            a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
+            tn=json.load(open(f'{GEN}/towns/{k}.json'))['name'] if os.path.exists(f'{GEN}/towns/{k}.json') else k
+            out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(tn)} · {E(e.get("place",""))}</small></span></a>')
+        return head+''.join(out)
     out=[]
     for e in ev[:8]:
         a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
@@ -115,7 +137,7 @@ def page(T_):
 <img class="logo" src="/{s}/logo.svg" alt="{E(T_["name"])} Sí" width="300" height="52">
 <div class="tag"><a href="/" data-t="Penedès|Penedès|Penedès"></a> / <span data-t="{tr("Alt Penedès","Alt Penedès","Alt Penedès") if base.get("alt") else tr("Baix Penedès","Baix Penedès","Baix Penedès")}"></span></div>
 <h1>{E(T_["name"])}</h1><p data-t="{T(T_["intro"])}"></p>{ext_btn(T_)}</div></div>
-<section class="wrap two"><div><div class="tag" data-t="Breve historia|Breu història|A short history"></div><h2 data-t="{tr("Un poco de historia","Una mica d’història","A little history")}"></h2></div><p class="lead" data-t="{T(T_["hist"])}"></p></section>
+<section class="wrap two"><div><div class="tag" data-t="Breve historia|Breu història|A short history"></div><h2 data-t="{tr("Un poco de historia","Una mica d’història","A little history")}"></h2></div><p class="lead" data-t="{T(T_["hist"])}"></p></section>{more_html(T_)}{fiestas_html(T_)}
 {ext_html(T_)}<section class="wrap" id="ver"><div class="tag" data-t="Imprescindibles|Imprescindibles|Must-sees"></div><h2 data-t="{tr("Qué ver en "+T_["name"],"Què veure a "+T_["name"],"What to see in "+T_["name"])}"></h2><div class="sights">{sights}</div></section>
 <section class="band" id="comer"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="Dónde comer|On menjar|Where to eat"></h2><div class="list">{"".join(biz(x) for x in T_["rest"])}</div></div></section>
 <section class="wrap" id="dormir"><div class="tag" data-t="Alojamiento|Allotjament|Accommodation"></div><h2 data-t="Dónde dormir|On dormir|Where to stay"></h2>{'<div class="list">'+hotels+'</div>' if hotels else ''}{nearh}{'' if hotels or nearh else '<p class="note" data-t="No hay hoteles destacados dentro del municipio: la oferta más cercana está en los pueblos vecinos de la costa.|No hi ha hotels destacats dins el municipi: l&#39;oferta més propera és als pobles veïns de la costa.|There are no notable hotels within the town: the nearest are in the neighbouring coastal towns."></p>'}</section>

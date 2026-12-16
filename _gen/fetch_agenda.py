@@ -3,7 +3,7 @@
 # Uso: python3 _gen/fetch_agenda.py && python3 _gen/build.py
 import json,os,datetime,urllib.request,urllib.parse,re
 GEN=os.path.dirname(os.path.abspath(__file__))
-today=datetime.date.today(); lim=today+datetime.timedelta(days=45)
+today=datetime.date.today(); lim=today+datetime.timedelta(days=75)
 w=f"(comarca_i_municipi like '%/alt-penedes/%' OR comarca_i_municipi like '%/baix-penedes/%') AND data_fi>='{today}' AND data_inici<='{lim}'"
 u='https://analisi.transparenciacatalunya.cat/resource/rhpv-yr4f.json?$limit=2000&$where='+urllib.parse.quote(w)
 d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'PenedesSi agenda (+https://penedes.si)'}),timeout=90))

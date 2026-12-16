@@ -20,3 +20,26 @@ Gelateria Voramar|Ice cream shop|Passeig Marítim, 7, 43881 Cunit|||4.3|319|41.1
 Pastisseria Selene|Pastry shop|Avinguda de Barcelona, 24-26, 43881 Cunit|+34977161428||4.4|296|41.195014|1.6180665|88855477840830308
 Lucentum Veterinaris|Veterinarian|Carrer de Puig i Cadafalch, 11, 43881 Cunit|+34674357052||4.7|293|41.196611|1.6355442|700093565828710273
 Asis Consultori Veterinari Cunit|Veterinarian|Carretera de Sant Antoni, 18, 43881 Cunit|+34977675416|http://www.vidavet.es/|4.5|286|41.1974599|1.6348085|1685514043336041168
+Las Rejas|Bar|Avinguda de Barcelona, 237, 43881 Cunit|+34977675803||4.2|2237|41.1990585|1.6375746|9520603380411619828
+La Jijonenca|Ice cream shop|Avinguda de Tarragona, 20, 43881 Cunit|||4.1|1346|41.1923625|1.6195059|7437789134400598364
+Optimus Ferreteria Jaume|Hardware store|Avinguda de Barcelona, s/n, 43881 Cunit|+34977676171|https://www.optimusferreteria.com/|4.2|1342|41.1979591|1.6249563|6992875852384258084
+Bonpreu Cunit|Supermarket|Avinguda de Barcelona, s/n, 43881 Cunit|+34977508010|https://www.bonpreuesclat.cat/|4.1|1723|41.19791|1.625445|3607996106387548474
+Aldi Cunit|Supermarket|Avinguda de Barcelona, 46, 43881 Cunit|+34900902466|https://www.aldi.es/|4.2|2158|41.196026|1.62064|10189752947827152275
+bonÀrea Cunit|Supermarket|Avinguda de Barcelona, 48-54, 43881 Cunit|+34977673484|http://www.bonarea.com/|4.2|1256|41.196216|1.6218528|7201544975292756943
+Esclat Cunit|Supermarket|Avinguda de Barcelona, s/n, Sector Sud 2, 43881 Cunit|+34877002400|https://www.bonpreuesclat.cat/|4.1|351|41.197279|1.628046|10317423500391105335
+Cafeteria Cal Pau|Cafe|Avinguda de Barcelona, 64, 43881 Cunit|+34657984544||4.1|689|41.1966998|1.6238295|9030662797857305384
+Forn de pa i pastisseria Casas|Bakery|Avinguda de la Font, 78, 43881 Cunit|+34977674057||4.2|544|41.1973859|1.6336827|6406072777800911053
+El Racó Dolç|Cafe|Carrer Costa Daurada, 17, 43881 Cunit|+34977676164|https://www.facebook.com/elracodolcunit/|4.1|463|41.1977037|1.6236585|10729377697001717984
+Dolce Vita|Restaurant|Carrer les Sorres, 25, 43881 Cunit|+34977160781||4.0|457|41.1962585|1.6246012|10076075458445928375
+La Tasqueta|Bar & grill|Rambla del Prat, 3, 43881 Cunit|+34977159145||4.0|410|41.1948437|1.6225678|13901058604356973242
+Hiper Asia Cunit|Home goods store|Avinguda de Barcelona, 58, 43881 Cunit|+34977632843||4.0|408|41.1966011|1.6231914|12952199201408052137
+Dorma Cunit Suites & Spa|Hotel|Carrer Major, 34, 43881 Cunit|+34977674045|https://www.eurostarshotels.com/dorma-cunit-suites.html|4.1|404|41.1984687|1.636729|13602467527563787236
+Club Esports Tenis i Pàdel Cunit|Tennis club|Carretera de Cunit a Clariana, 27, 43881 Cunit|+34977676103|https://www.ctcunit.com/|4.1|389|41.2044143|1.6321959|1205132147474425636
+Complex Esportiu Municipal Els Joncs|Sports complex|Avinguda de Sitges, s/n, 43881 Cunit|+34977159266|http://www.cemjoncs.cat/|4.0|614|41.194269|1.6239581|15980304492848367871
+CF Cunit|Football club|Carretera de Cunit a Clariana, s/n, 43881 Cunit|+34697959877||3.7|186|41.2029266|1.6330574|5506587239715392041
+Polea Camp|Sports club|43881 Cunit|+34629634699|https://www.poleacamp.com/|4.9|16|41.2125942|1.6355775|5079535974878040754
+Projecte Cunit Bici|Bicycle club|Carrer dels Horts, 1, 43881 Cunit|+34610974194||4.3|12|41.1996199|1.6348821|16791166093915142831
+Centre de Rehabilitació Manuel Romero|Physical therapist|Avinguda de Barcelona, 156, 43881 Cunit|+34977674245|http://www.centreromero.com/|4.5|113|41.1986217|1.6392821|16627013233591072955
+Herbodietètica Cunit|Health food store|Carrer Empar Nadal, 22, 43881 Cunit|+34977674394||4.9|14|41.1972212|1.6346952|7195525124494126623
+Piscines Santi|Home services|Avinguda de Barcelona, 219, 43881 Cunit|+34977674903|http://www.piscinassanti.com/|4.1|17|41.1991456|1.6369496|8646920033632147018
+Estació de Servei Repsol Cunit|Car wash|Carretera C-246, km 53,7, 43881 Cunit|+34977672356||4.0|389|41.197406|1.6243878|15012176816185131003

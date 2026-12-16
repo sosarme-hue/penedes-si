@@ -49,6 +49,7 @@ def desc(x, town):
             'dormir': ('para alojarse', 'per allotjar-se', 'to stay'),
             'compras': ('para comprar', 'per comprar', 'for shopping'),
             'ocio': ('para el tiempo libre', 'per al temps lliure', 'for leisure'),
+            'deportes': ('para hacer deporte', 'per fer esport', 'for sport'),
             'inmo': ('para comprar o alquilar vivienda', 'per comprar o llogar habitatge', 'to buy or rent a home'),
             'servicios': ('de servicios', 'de serveis', 'for services'), 'bodegas': ('de bodegas y cavas', 'de cellers i caves', 'for wineries')}[sec]
     return (f'{x["name"]} es un negocio de {town} ({es.lower()}) situado en {x["addr"]}. Es una de las direcciones mejor valoradas del municipio {what[0]}: tiene una nota media de {r.replace(".", ",")} sobre 5 en Google Maps, con {num(v,0)} opiniones. Los horarios pueden cambiar en festivos y en verano, así que conviene confirmarlos antes de ir.',

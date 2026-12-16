@@ -52,15 +52,27 @@ def logo(name,coast):
 MES={'es':'ene feb mar abr may jun jul ago sep oct nov dic','ca':'gen febr març abr maig juny jul ag set oct nov des','en':'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'}
 def fd(iso):
     d=datetime.date.fromisoformat(iso[:10]); return '|'.join(f'{d.day} {MES[l].split()[d.month-1]}' for l in ('es','ca','en'))
+WEBS=json.load(open(f'{GEN}/data/webs.json')) if os.path.exists(f'{GEN}/data/webs.json') else {}
 FI=json.load(open(f'{GEN}/data/fiestas.json')) if os.path.exists(f'{GEN}/data/fiestas.json') else {}
 def more_html(T_):
     xs=T_.get('more',[])
     if not xs: return ''
     return '<section class="wrap more2">'+''.join(f'<div class="mblk"><h3 class="sub" data-t="{T(x["t"])}"></h3><p data-t="{T(x["p"])}"></p></div>' for x in xs)+'</section>'
+FL=json.load(open(f'{GEN}/data/festius.json')) if os.path.exists(f'{GEN}/data/festius.json') else {}
+MESES=[('enero','gener','January'),('febrero','febrer','February'),('marzo','març','March'),('abril','abril','April'),('mayo','maig','May'),('junio','juny','June'),('julio','juliol','July'),('agosto','agost','August'),('septiembre','setembre','September'),('octubre','octubre','October'),('noviembre','novembre','November'),('diciembre','desembre','December')]
+def fl_card(slug):
+    ds=FL.get(slug)
+    if not ds: return ''
+    def f(d,i):
+        y,m,dd=d.split('-'); n=MESES[int(m)-1][i]
+        return (f'{int(dd)} de {n}' if i==0 else (f'{int(dd)} d’{n}' if n[0] in 'aeiouàèéíòóú' else f'{int(dd)} de {n}')) if i<2 else f'{n} {int(dd)}'
+    j=lambda i,sep: sep.join(f(d,i) for d in ds)
+    y=FL.get('_year','')
+    return f'<div class="fcard"><span class="d" data-t="{tr("Calendario oficial "+str(y),"Calendari oficial "+str(y),"Official calendar "+str(y))}"></span><h4 data-t="{tr("Fiestas locales","Festes locals","Local holidays")}"></h4><p data-t="{tr("Días de fiesta local: "+j(0," y ")+". Suelen coincidir con la fiesta mayor y la del patrón.","Dies de festa local: "+j(1," i ")+". Solen coincidir amb la festa major i la del patró.","Local public holidays: "+j(2," and ")+". They usually match the main festival and the patron saint’s day.")}"></p></div>'
 def fiestas_html(T_):
-    xs=FI.get(T_['slug'],[])
-    if not xs: return ''
-    return f'<section class="wrap" id="fiestas"><div class="tag" data-t="Cada año|Cada any|Every year"></div><h2 data-t="{tr("Fiestas y tradiciones","Festes i tradicions","Festivals & traditions")}"></h2><div class="fgrid">'+''.join(f'<div class="fcard"><span class="d" data-t="{T(x["when"])}"></span><h4 data-t="{T(x["name"])}"></h4><p data-t="{T(x["d"])}"></p></div>' for x in xs)+'</div></section>'
+    xs=FI.get(T_['slug'],[]); fc=fl_card(T_['slug'])
+    if not xs and not fc: return ''
+    return f'<section class="wrap" id="fiestas"><div class="tag" data-t="Cada año|Cada any|Every year"></div><h2 data-t="{tr("Fiestas y tradiciones","Festes i tradicions","Festivals & traditions")}"></h2><div class="fgrid">'+''.join(f'<div class="fcard"><span class="d" data-t="{T(x["when"])}"></span><h4 data-t="{T(x["name"])}"></h4><p data-t="{T(x["d"])}"></p></div>' for x in xs)+fc+'</div></section>'
 
 def agenda(slug):
     ev=AG.get('events',{}).get(slug,[])
@@ -144,7 +156,7 @@ def page(T_):
 <section class="band" id="negocios"><div class="wrap"><div class="tag" data-t="Comercio y experiencias|Comerç i experiències|Shops & experiences"></div><h2 data-t="Negocios destacados|Negocis destacats|Local favourites"></h2><div class="list">{"".join(biz(x) for x in T_.get("biz",[]))}</div>
 <p class="muted" data-t="{tr("Valoraciones y número de opiniones de Google Maps. Selección por nota y volumen de opiniones.","Valoracions i nombre d’opinions de Google Maps. Selecció per nota i volum d’opinions.","Ratings and review counts from Google Maps. Chosen by score and number of reviews.")}"></p></div></section>
 <section class="wrap" id="agenda"><div class="tag" data-t="{tr("Se actualiza cada semana","S’actualitza cada setmana","Updated weekly")}"></div><h2 data-t="{tr("Agenda en "+T_["name"],"Agenda a "+T_["name"],"What’s on in "+T_["name"])}"></h2><div class="agenda">{agenda(s)}</div>
-<p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{(" · <a href=\"https://www.cunit.cat/actualitat/agenda/\" target=\"_blank\" rel=\"noopener\">Ajuntament de Cunit</a>" if s=="cunit" else "")}{" · "+upd if upd else ""}</p></section>
+<p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{(" · <a href=\""+WEBS[s]+"\" target=\"_blank\" rel=\"noopener\">Ajuntament</a>") if WEBS.get(s) else ""}{" · Diputació de Barcelona" if base.get("alt") else ""}{" · "+upd if upd else ""}</p></section>
 {services(T_,base)}<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 41 municipios|← Els 41 municipis|← All 41 towns"></a></section></main>
 {FO}<small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small>{FC}
 <script>

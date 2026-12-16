@@ -113,6 +113,18 @@ def wwp_html(T_):
     return (f'<section class="wrap wwp" id="vino"><div class="tag" data-t="WorldWinePedia|WorldWinePedia|WorldWinePedia"></div><h2 data-t="{h2}"></h2>'
             f'<p class="lead" data-t="{tr("Historia, viñedos y vinos explicados en la enciclopedia del vino WorldWinePedia.","Història, vinyes i vins explicats a l’enciclopèdia del vi WorldWinePedia.","History, vineyards and wines explained in the WorldWinePedia wine encyclopedia.")}"></p>'
             + (f'<div class="wwg">{cards}</div>' if cards else '') + f'<div class="row">{pills}</div></section>')
+def annex_html(T_):
+    out=''
+    for p in sorted(glob.glob(f'{GEN}/annex/*.json')):
+        if p.endswith('.img.json'): continue
+        A=json.load(open(p))
+        if A.get('parent')!=T_['slug']: continue
+        a=A['slug']; n=A['name']
+        out+=(f'<section class="wrap" id="{a}"><a class="extban" href="/{T_["slug"]}/{a}/" style="background-image:linear-gradient(90deg,#2a1424f2 0%,#2a1424c4 48%,#2a142433 100%),url(/img/{a}/hero.jpg)"><div class="in">'
+              f'<div class="tag" data-t="{tr("Pueblo de "+T_["name"],"Poble de "+T_["name"],"Village of "+T_["name"])}"></div>'
+              f'<h2 data-t="{tr("Descubre","Descobreix","Discover")}"></h2><div class="dom">{E(n)}</div><p data-t="{T(A["intro"])}"></p>'
+              f'<span class="btn"><span data-t="{tr("Historia, monumentos y fiestas","Història, monuments i festes","History, monuments and festivals")}"></span> →</span></div></a></section>')
+    return out
 def ext_btn(T_):
     x=T_.get('ext')
     if not x: return ''
@@ -168,7 +180,7 @@ def page(T_):
 <div class="tag"><a href="/" data-t="Penedès|Penedès|Penedès"></a> / <span data-t="{tr("Alt Penedès","Alt Penedès","Alt Penedès") if base.get("alt") else tr("Baix Penedès","Baix Penedès","Baix Penedès")}"></span></div>
 <h1>{E(T_["name"])}</h1><p data-t="{T(T_["intro"])}"></p>{ext_btn(T_)}</div></div>
 <section class="wrap two"><div><div class="tag" data-t="Breve historia|Breu història|A short history"></div><h2 data-t="{tr("Un poco de historia","Una mica d’història","A little history")}"></h2></div><p class="lead" data-t="{T(T_["hist"])}"></p></section>{more_html(T_)}{fiestas_html(T_)}{wwp_html(T_)}
-{ext_html(T_)}<section class="wrap" id="ver"><div class="tag" data-t="Imprescindibles|Imprescindibles|Must-sees"></div><h2 data-t="{tr("Qué ver en "+T_["name"],"Què veure a "+T_["name"],"What to see in "+T_["name"])}"></h2><div class="sights">{sights}</div></section>
+{annex_html(T_)}{ext_html(T_)}<section class="wrap" id="ver"><div class="tag" data-t="Imprescindibles|Imprescindibles|Must-sees"></div><h2 data-t="{tr("Qué ver en "+T_["name"],"Què veure a "+T_["name"],"What to see in "+T_["name"])}"></h2><div class="sights">{sights}</div></section>
 <section class="band" id="comer"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="Dónde comer|On menjar|Where to eat"></h2><div class="list">{"".join(biz(x) for x in T_["rest"])}</div></div></section>
 <section class="wrap" id="dormir"><div class="tag" data-t="Alojamiento|Allotjament|Accommodation"></div><h2 data-t="Dónde dormir|On dormir|Where to stay"></h2>{'<div class="list">'+hotels+'</div>' if hotels else ''}{nearh}{'' if hotels or nearh else '<p class="note" data-t="No hay hoteles destacados dentro del municipio: la oferta más cercana está en los pueblos vecinos de la costa.|No hi ha hotels destacats dins el municipi: l&#39;oferta més propera és als pobles veïns de la costa.|There are no notable hotels within the town: the nearest are in the neighbouring coastal towns."></p>'}</section>
 <section class="band" id="negocios"><div class="wrap"><div class="tag" data-t="Comercio y experiencias|Comerç i experiències|Shops & experiences"></div><h2 data-t="Negocios destacados|Negocis destacats|Local favourites"></h2><div class="list">{"".join(biz(x) for x in T_.get("biz",[]))}</div>
@@ -184,41 +196,42 @@ function translate(){{document.documentElement.lang=['es','ca','en'][l];document
 document.getElementById('lang').onchange=e=>{{l=e.target.selectedIndex;translate()}}
 translate()
 </script><script src="/lang.js"></script></html>'''
-args=sys.argv[1:] or [os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json')]
-for s in args:
-    T_=json.load(open(f'{GEN}/towns/{s}.json')); os.makedirs(f'{ROOT}/{s}',exist_ok=True)
-    h_=page(T_)
-    if T_.get('ext'):
-        import re as _re
-        h_=_re.sub(r'<section class="wrap" id="ver">.*?(?=<section class="wrap" id="agenda">)','',h_,flags=_re.S)
-        h_=h_.replace('<a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#guia" data-t="Guía completa|Guia completa|Full guide"></a>')
-    open(f'{ROOT}/{s}/index.html','w').write(h_)
-    open(f'{ROOT}/{s}/logo.svg','w').write(logo(T_['name'],TOWNS[T_.get('key',T_['name'])]['coast']))
-    print('ok',s)
-# lista de fichas publicadas para la portada
-pub=sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json'))
-open(f'{ROOT}/municipios.js','w').write('window.PAGES='+json.dumps({(lambda j:j.get("key",j["name"]))(json.load(open(f"{GEN}/towns/{p}.json"))):p for p in pub},ensure_ascii=False)+'\n')
-# Municipios con directorio completo (_gen/dir/<slug>.txt): secciones enlazadas a fichas
-import re
-sys.path.insert(0,GEN)
-import dirdata,dirpages
-for s in args:
-    if not os.path.exists(f'{GEN}/dir/{s}.txt') or json.load(open(f'{GEN}/towns/{s}.json')).get('ext'): continue
-    T_=json.load(open(f'{GEN}/towns/{s}.json')); name=T_['name']; items=dirdata.load(s)
-    n=dirpages.build(s,name,items)
-    out=[]
-    for i,(k,es,ca,en) in enumerate(dirdata.SECTIONS):
-        xs=[x for x in items if x['sec']==k]
-        if not xs:
-            if k=='dormir': out.append(f'<section id="dormir"><div class="wrap"><h2 data-t="Dónde dormir|On dormir|Where to stay"></h2><p class="note" data-t="{tr("No hay hoteles con buenas valoraciones dentro del municipio: la oferta más cercana está en los pueblos vecinos.","No hi ha hotels amb bones valoracions dins del municipi: l’oferta més propera és als pobles veïns.","There are no well-rated hotels within the town itself: the nearest are in neighbouring towns.")}"></p></div></section>')
-            continue
-        cards=''.join(dirpages.card(s,x) for x in xs[:9])
-        more=f'<p class="secmore"><a class="pill alt" href="/{s}/directorio/#{k}" data-t="{tr("Ver los "+str(len(xs))+" →","Veure’ls tots ("+str(len(xs))+") →","See all "+str(len(xs))+" →")}"></a></p>' if len(xs)>9 else ''
-        anchor={'comer':'comer','dormir':'dormir'}.get(k,k)
-        out.append(f'<section class="{"band" if len(out)%2==0 else ""}" id="{anchor}"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="{tr(es,ca,en)}"></h2><div class="dgrid">{cards}</div>{more}</div></section>')
-    out.append(f'<section class="wrap row more"><a class="pill" href="/{s}/directorio/" data-t="{tr("Directorio completo: "+str(n)+" negocios →","Directori complet: "+str(n)+" negocis →","Full directory: "+str(n)+" places →")}"></a> <span style="display:inline-flex;gap:12px;align-items:center;flex-wrap:wrap"><span data-t="¿Tu negocio no aparece?|El teu negoci no hi surt?|Is your business missing?" style="color:#555"></span><a class="pill alt" href="/anade-tu-negocio/?m={s}" data-t="Añádelo gratis →|Afegeix-lo gratis →|Add it for free →"></a></span></section>')
-    h=open(f'{ROOT}/{s}/index.html').read()
-    h=re.sub(r'<section class="band" id="comer">.*?(?=<section class="wrap" id="agenda">)',lambda m:''.join(out),h,flags=re.S)
-    h=h.replace('<a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="/'+s+'/directorio/" data-t="Directorio|Directori|Directory"></a>')
-    open(f'{ROOT}/{s}/index.html','w').write(h)
-    print('dir',s,n)
+if __name__=='__main__':
+    args=sys.argv[1:] or [os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json')]
+    for s in args:
+        T_=json.load(open(f'{GEN}/towns/{s}.json')); os.makedirs(f'{ROOT}/{s}',exist_ok=True)
+        h_=page(T_)
+        if T_.get('ext'):
+            import re as _re
+            h_=_re.sub(r'<section class="wrap" id="ver">.*?(?=<section class="wrap" id="agenda">)','',h_,flags=_re.S)
+            h_=h_.replace('<a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#guia" data-t="Guía completa|Guia completa|Full guide"></a>')
+        open(f'{ROOT}/{s}/index.html','w').write(h_)
+        open(f'{ROOT}/{s}/logo.svg','w').write(logo(T_['name'],TOWNS[T_.get('key',T_['name'])]['coast']))
+        print('ok',s)
+    # lista de fichas publicadas para la portada
+    pub=sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{GEN}/towns/*.json') if not p.endswith('.img.json'))
+    open(f'{ROOT}/municipios.js','w').write('window.PAGES='+json.dumps({(lambda j:j.get("key",j["name"]))(json.load(open(f"{GEN}/towns/{p}.json"))):p for p in pub},ensure_ascii=False)+'\n')
+    # Municipios con directorio completo (_gen/dir/<slug>.txt): secciones enlazadas a fichas
+    import re
+    sys.path.insert(0,GEN)
+    import dirdata,dirpages
+    for s in args:
+        if not os.path.exists(f'{GEN}/dir/{s}.txt') or json.load(open(f'{GEN}/towns/{s}.json')).get('ext'): continue
+        T_=json.load(open(f'{GEN}/towns/{s}.json')); name=T_['name']; items=dirdata.load(s)
+        n=dirpages.build(s,name,items)
+        out=[]
+        for i,(k,es,ca,en) in enumerate(dirdata.SECTIONS):
+            xs=[x for x in items if x['sec']==k]
+            if not xs:
+                if k=='dormir': out.append(f'<section id="dormir"><div class="wrap"><h2 data-t="Dónde dormir|On dormir|Where to stay"></h2><p class="note" data-t="{tr("No hay hoteles con buenas valoraciones dentro del municipio: la oferta más cercana está en los pueblos vecinos.","No hi ha hotels amb bones valoracions dins del municipi: l’oferta més propera és als pobles veïns.","There are no well-rated hotels within the town itself: the nearest are in neighbouring towns.")}"></p></div></section>')
+                continue
+            cards=''.join(dirpages.card(s,x) for x in xs[:9])
+            more=f'<p class="secmore"><a class="pill alt" href="/{s}/directorio/#{k}" data-t="{tr("Ver los "+str(len(xs))+" →","Veure’ls tots ("+str(len(xs))+") →","See all "+str(len(xs))+" →")}"></a></p>' if len(xs)>9 else ''
+            anchor={'comer':'comer','dormir':'dormir'}.get(k,k)
+            out.append(f'<section class="{"band" if len(out)%2==0 else ""}" id="{anchor}"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="{tr(es,ca,en)}"></h2><div class="dgrid">{cards}</div>{more}</div></section>')
+        out.append(f'<section class="wrap row more"><a class="pill" href="/{s}/directorio/" data-t="{tr("Directorio completo: "+str(n)+" negocios →","Directori complet: "+str(n)+" negocis →","Full directory: "+str(n)+" places →")}"></a> <span style="display:inline-flex;gap:12px;align-items:center;flex-wrap:wrap"><span data-t="¿Tu negocio no aparece?|El teu negoci no hi surt?|Is your business missing?" style="color:#555"></span><a class="pill alt" href="/anade-tu-negocio/?m={s}" data-t="Añádelo gratis →|Afegeix-lo gratis →|Add it for free →"></a></span></section>')
+        h=open(f'{ROOT}/{s}/index.html').read()
+        h=re.sub(r'<section class="band" id="comer">.*?(?=<section class="wrap" id="agenda">)',lambda m:''.join(out),h,flags=re.S)
+        h=h.replace('<a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="/'+s+'/directorio/" data-t="Directorio|Directori|Directory"></a>')
+        open(f'{ROOT}/{s}/index.html','w').write(h)
+        print('dir',s,n)

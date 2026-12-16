@@ -3,7 +3,7 @@
 import sys,os,json,re,time,urllib.parse,urllib.request,html
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from wk import get,UA
 GEN=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(GEN)
-slug=sys.argv[1]; T=json.load(open(f'{GEN}/towns/{slug}.json'))
+slug=sys.argv[1]; SRC=sys.argv[2] if len(sys.argv)>2 else f'{GEN}/towns/{slug}.json'; T=json.load(open(SRC))
 os.makedirs(f'{ROOT}/img/{slug}',exist_ok=True)
 meta={}
 want=[('hero',T['hero'])]+[(s['key'],s['img']) for s in T['sights']]
@@ -29,5 +29,5 @@ for key,f in want:
         open(out,'wb').write(b)
         os.system(f'python3 -c "from PIL import Image;im=Image.open(\'{out}\').convert(\'RGB\');im.thumbnail((1600,1600));im.save(\'{out}\',quality=82,progressive=True)"')
     time.sleep(1)
-json.dump(meta,open(f'{GEN}/towns/{slug}.img.json','w'),ensure_ascii=False,indent=1)
+json.dump(meta,open(SRC[:-5]+'.img.json','w'),ensure_ascii=False,indent=1)
 print(slug,'ok',len(meta))

@@ -95,6 +95,24 @@ def agenda(slug):
         a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
         out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
     return ''.join(out)
+WWP=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data','wwp.json')))
+def wwp_url(es,en): return 'https://worldwinepedia.com/es/'+es+'/|https://worldwinepedia.com/es/'+es+'/|https://worldwinepedia.com/en/'+en+'/'
+def wwp_html(T_):
+    c=WWP['towns'].get(T_['slug'])
+    if not c: return ''
+    n=T_['name']; cards=''
+    for w in c['w']:
+        nm,a,b,d=WWP['wineries'][w]; u=wwp_url('bodegas/'+w,'wineries/'+w)
+        cards+=(f'<a class="wwc" href="{u.split("|")[0]}" data-u="{u}" target="_blank" rel="noopener"><b>{E(nm)}</b>'
+                f'<small data-t="{E(a+"|"+b+"|"+d,quote=True)}"></small><span data-t="Ficha en WorldWinePedia ↗|Fitxa a WorldWinePedia ↗|WorldWinePedia profile ↗"></span></a>')
+    pills=''
+    for k in c['t']:
+        es,en,a,b,d=WWP['topics'][k]; u=wwp_url(es,en)
+        pills+=f'<a class="pill alt" href="{u.split("|")[0]}" data-u="{u}" target="_blank" rel="noopener" data-t="{E(a+"|"+b+"|"+d,quote=True)}"></a>'
+    h2=tr("Bodegas de "+n+" en WorldWinePedia","Cellers de "+n+" a WorldWinePedia","Wineries of "+n+" on WorldWinePedia") if c['w'] else tr("El vino de "+n+" en WorldWinePedia","El vi de "+n+" a WorldWinePedia","The wine of "+n+" on WorldWinePedia")
+    return (f'<section class="wrap wwp" id="vino"><div class="tag" data-t="WorldWinePedia|WorldWinePedia|WorldWinePedia"></div><h2 data-t="{h2}"></h2>'
+            f'<p class="lead" data-t="{tr("Historia, viñedos y vinos explicados en la enciclopedia del vino WorldWinePedia.","Història, vinyes i vins explicats a l’enciclopèdia del vi WorldWinePedia.","History, vineyards and wines explained in the WorldWinePedia wine encyclopedia.")}"></p>'
+            + (f'<div class="wwg">{cards}</div>' if cards else '') + f'<div class="row">{pills}</div></section>')
 def ext_btn(T_):
     x=T_.get('ext')
     if not x: return ''
@@ -149,7 +167,7 @@ def page(T_):
 <img class="logo" src="/{s}/logo.svg" alt="{E(T_["name"])} Sí" width="300" height="52">
 <div class="tag"><a href="/" data-t="Penedès|Penedès|Penedès"></a> / <span data-t="{tr("Alt Penedès","Alt Penedès","Alt Penedès") if base.get("alt") else tr("Baix Penedès","Baix Penedès","Baix Penedès")}"></span></div>
 <h1>{E(T_["name"])}</h1><p data-t="{T(T_["intro"])}"></p>{ext_btn(T_)}</div></div>
-<section class="wrap two"><div><div class="tag" data-t="Breve historia|Breu història|A short history"></div><h2 data-t="{tr("Un poco de historia","Una mica d’història","A little history")}"></h2></div><p class="lead" data-t="{T(T_["hist"])}"></p></section>{more_html(T_)}{fiestas_html(T_)}
+<section class="wrap two"><div><div class="tag" data-t="Breve historia|Breu història|A short history"></div><h2 data-t="{tr("Un poco de historia","Una mica d’història","A little history")}"></h2></div><p class="lead" data-t="{T(T_["hist"])}"></p></section>{more_html(T_)}{fiestas_html(T_)}{wwp_html(T_)}
 {ext_html(T_)}<section class="wrap" id="ver"><div class="tag" data-t="Imprescindibles|Imprescindibles|Must-sees"></div><h2 data-t="{tr("Qué ver en "+T_["name"],"Què veure a "+T_["name"],"What to see in "+T_["name"])}"></h2><div class="sights">{sights}</div></section>
 <section class="band" id="comer"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="Dónde comer|On menjar|Where to eat"></h2><div class="list">{"".join(biz(x) for x in T_["rest"])}</div></div></section>
 <section class="wrap" id="dormir"><div class="tag" data-t="Alojamiento|Allotjament|Accommodation"></div><h2 data-t="Dónde dormir|On dormir|Where to stay"></h2>{'<div class="list">'+hotels+'</div>' if hotels else ''}{nearh}{'' if hotels or nearh else '<p class="note" data-t="No hay hoteles destacados dentro del municipio: la oferta más cercana está en los pueblos vecinos de la costa.|No hi ha hotels destacats dins el municipi: l&#39;oferta més propera és als pobles veïns de la costa.|There are no notable hotels within the town: the nearest are in the neighbouring coastal towns."></p>'}</section>
@@ -162,7 +180,7 @@ def page(T_):
 <script>
 let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))
 const t=s=>s.split('|')[l]
-function translate(){{document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l]}}
+function translate(){{document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.querySelectorAll('[data-u]').forEach(x=>x.href=t(x.dataset.u));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l]}}
 document.getElementById('lang').onchange=e=>{{l=e.target.selectedIndex;translate()}}
 translate()
 </script><script src="/lang.js"></script></html>'''

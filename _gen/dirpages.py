@@ -23,7 +23,7 @@ def stamp():
 SCRIPT = '''<script>
 let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))
 const t=s=>s.split('|')[l]
-function translate(){document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.querySelectorAll('[data-p]').forEach(x=>x.placeholder=t(x.dataset.p));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l];if(self.onlang)onlang()}
+function translate(){document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.querySelectorAll('[data-u]').forEach(x=>x.href=t(x.dataset.u));document.querySelectorAll('[data-p]').forEach(x=>x.placeholder=t(x.dataset.p));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l];if(self.onlang)onlang()}
 document.getElementById('lang').onchange=e=>{l=e.target.selectedIndex;translate()}
 translate()
 </script>'''
@@ -56,6 +56,7 @@ def desc(x, town):
             f'{x["name"]} és un negoci de {town} ({ca.lower()}) situat a {x["addr"]}. És una de les adreces més ben valorades del municipi {what[1]}: té una nota mitjana de {r.replace(".", ",")} sobre 5 a Google Maps, amb {num(v,1)} opinions. Els horaris poden canviar els festius i a l’estiu, així que convé confirmar-los abans d’anar-hi.',
             f'{x["name"]} is a {en.lower()} in {town}, at {x["addr"]}. It is one of the best-rated places in town {what[2]}, with an average score of {r} out of 5 on Google Maps from {num(v,2)} reviews. Opening hours may change on public holidays and in summer, so it is worth checking before you go.')
 
+WWP=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data','wwp.json')))
 def ficha(slug, town, x, items):
     q = f'https://www.google.com/maps?cid={x["cid"]}'
     d = 0.003
@@ -64,6 +65,8 @@ def ficha(slug, town, x, items):
     rel = [y for y in items if y['sec'] == x['sec'] and y is not x][:6]
     acts = [f'<a class="pill" href="{q}" target="_blank" rel="noopener nofollow">Google Maps ↗</a>']
     if x['web']: acts.append(f'<a class="pill alt" href="{E(x["web"], quote=True)}" target="_blank" rel="noopener nofollow">Web ↗</a>')
+    w=WWP['dir'].get(x['name']) if x['sec']=='bodegas' else None
+    if w: acts.append(f'<a class="pill alt" href="https://worldwinepedia.com/es/bodegas/{w}/" data-u="https://worldwinepedia.com/es/bodegas/{w}/|https://worldwinepedia.com/es/bodegas/{w}/|https://worldwinepedia.com/en/wineries/{w}/" target="_blank" rel="noopener">WorldWinePedia ↗</a>')
     if x['tel']: acts.insert(0, f'<a class="pill" href="tel:{E(x["tel"])}"><span data-t="Llamar|Trucar|Call"></span> {phone(x["tel"])}</a>')
     facts = [f'<div><span class="tag" data-t="Dirección|Adreça|Address"></span><p>{E(x["addr"])}, {E(town)}</p></div>']
     if x['tel']: facts.append(f'<div><span class="tag" data-t="Teléfono|Telèfon|Phone"></span><p><a href="tel:{E(x["tel"])}">{phone(x["tel"])}</a></p></div>')

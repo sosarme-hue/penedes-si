@@ -1,0 +1,38 @@
+{
+ "_src": "worldwinepedia.com (comprobado 16-12-2026)",
+ "wineries": {
+  "agusti-torello-mata": ["Agustí Torelló Mata", "Cavas de larga crianza; célebre por Kripta, en botella con forma de ánfora.", "Caves de llarga criança; cèlebre per Kripta, en ampolla en forma d’àmfora.", "Long-aged cavas; famous for Kripta, in an amphora-shaped bottle."],
+  "albet-i-noya": ["Albet i Noya", "Celler familiar pionero de la viticultura ecológica y de la recuperación de variedades.", "Celler familiar pioner de la viticultura ecològica i de la recuperació de varietats.", "Family winery, a pioneer of organic viticulture and of reviving old varieties."],
+  "can-rafols-dels-caus": ["Can Ràfols dels Caus", "Finca del Garraf con bodega excavada en la roca y xarel·los de guarda.", "Finca del Garraf amb celler excavat a la roca i xarel·los de guarda.", "Garraf estate with a rock-cut cellar and age-worthy Xarel·los."],
+  "codorniu": ["Codorníu", "Una de las casas más antiguas del Cava, ligada a los primeros espumosos de método tradicional en España.", "Una de les cases més antigues del Cava, lligada als primers escumosos de mètode tradicional a Espanya.", "One of the oldest Cava houses, linked to Spain’s first traditional-method sparkling wines."],
+  "familia-torres": ["Familia Torres", "Empresa familiar fundada en 1870, una de las bodegas españolas más conocidas en el mundo.", "Empresa familiar fundada el 1870, un dels cellers espanyols més coneguts al món.", "Family company founded in 1870, one of Spain’s best-known wineries worldwide."],
+  "freixenet": ["Freixenet", "Gran casa de cava, conocida en todo el mundo por Cordón Negro y Carta Nevada.", "Gran casa de cava, coneguda arreu del món per Cordón Negro i Carta Nevada.", "Major cava house, known worldwide for Cordón Negro and Carta Nevada."],
+  "gramona": ["Gramona", "Casa familiar histórica, referente de los espumosos de larga crianza de xarel·lo.", "Casa familiar històrica, referent dels escumosos de llarga criança de xarel·lo.", "Historic family house, a benchmark for long-aged Xarel·lo sparkling wines."],
+  "jane-ventura": ["Jané Ventura", "Bodega familiar con blancos, tintos y espumosos de viñas propias cerca del mar.", "Celler familiar amb blancs, negres i escumosos de vinyes pròpies a prop del mar.", "Family winery making whites, reds and sparkling wines from its own vineyards near the sea."],
+  "jean-leon": ["Jean Leon", "Fundada en los años sesenta, pionera en plantar cabernet sauvignon en el Penedès.", "Fundada als anys seixanta, pionera a plantar cabernet sauvignon al Penedès.", "Founded in the 1960s, a pioneer in planting Cabernet Sauvignon in the Penedès."],
+  "juve-camps": ["Juvé & Camps", "Casa familiar de cava de larga crianza, conocida por su Reserva de la Familia.", "Casa familiar de cava de llarga criança, coneguda pel seu Reserva de la Familia.", "Family house of long-aged cava, known for its Reserva de la Familia."],
+  "llopart": ["Llopart", "Viticultores especializados en espumosos de larga crianza, miembros de Corpinnat.", "Viticultors especialitzats en escumosos de llarga criança, membres de Corpinnat.", "Growers specialising in long-aged sparkling wines, members of Corpinnat."],
+  "pares-balta": ["Parés Baltà", "Bodega familiar de viticultura ecológica y biodinámica, del llano a las zonas altas.", "Celler familiar de viticultura ecològica i biodinàmica, del pla a les zones altes.", "Family winery farming organically and biodynamically, from the plain to the uplands."],
+  "raventos-i-blanc": ["Raventós i Blanc", "Dejó la D.O. Cava en 2012 para elaborar bajo su propia denominación, Conca del Riu Anoia.", "Va deixar la D.O. Cava el 2012 per elaborar sota la seva pròpia denominació, Conca del Riu Anoia.", "Left the Cava D.O. in 2012 to make wine under its own Conca del Riu Anoia designation."],
+  "recaredo": ["Recaredo", "Espumosos Brut Nature de larga crianza con uva propia de viticultura biodinámica.", "Escumosos Brut Nature de llarga criança amb raïm propi de viticultura biodinàmica.", "Long-aged Brut Nature sparkling wines from its own biodynamically farmed grapes."],
+  "segura-viudas": ["Segura Viudas", "Elaboradora de cava en una antigua masía, conocida por su Brut Reserva y el Reserva Heredad.", "Elaboradora de cava en una antiga masia, coneguda pel Brut Reserva i el Reserva Heredad.", "Cava producer in an old farmhouse, known for its Brut Reserva and Reserva Heredad."]
+ },
+ "topics": {
+  "penedes": ["regiones/penedes", "regions/penedes", "D.O. Penedès", "D.O. Penedès", "Penedès D.O."],
+  "cava": ["regiones/cava", "regions/cava", "D.O. Cava", "D.O. Cava", "Cava D.O."],
+  "xarel-lo": ["uvas/xarel-lo", "grapes/xarel-lo", "Uva xarel·lo", "Raïm xarel·lo", "Xarel·lo grape"],
+  "parellada": ["uvas/parellada", "grapes/parellada", "Uva parellada", "Raïm parellada", "Parellada grape"],
+  "macabeo": ["uvas/macabeo", "grapes/macabeo", "Uva macabeo", "Raïm macabeu", "Macabeo grape"],
+  "historia-del-cava": ["aprender/historia-del-cava", "learn/historia-del-cava", "Historia del cava", "Història del cava", "History of cava"]
+ },
+ "towns": {
+  "sant-sadurni-d-anoia": {"w": ["codorniu", "freixenet", "gramona", "recaredo", "juve-camps", "agusti-torello-mata", "raventos-i-blanc"], "t": ["cava", "penedes", "historia-del-cava", "xarel-lo", "macabeo", "parellada"]},
+  "subirats": {"w": ["albet-i-noya", "llopart"], "t": ["penedes", "cava", "xarel-lo"]},
+  "torrelavit": {"w": ["jean-leon", "segura-viudas"], "t": ["penedes", "cava"]},
+  "pacs-del-penedes": {"w": ["familia-torres", "pares-balta"], "t": ["penedes"]},
+  "avinyonet-del-penedes": {"w": ["can-rafols-dels-caus"], "t": ["penedes", "xarel-lo"]},
+  "el-vendrell": {"w": ["jane-ventura"], "t": ["penedes"]},
+  "vilafranca-del-penedes": {"w": [], "t": ["penedes", "xarel-lo"]}
+ },
+ "dir": {"Caves Codorníu": "codorniu", "Freixenet": "freixenet", "Recaredo": "recaredo", "Gramona": "gramona", "Llopart": "llopart", "Albet i Noya": "albet-i-noya", "Jean Leon": "jean-leon", "Segura Viudas": "segura-viudas", "Parés Baltà": "pares-balta"}
+}

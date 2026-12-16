@@ -19,6 +19,8 @@ footer{padding:30px 0;border-top:1px solid #deded5;font-size:12px;color:#546973}
 @media(max-width:760px){.wx{grid-template-columns:repeat(3,1fr)}.svc{grid-template-columns:1fr}}
 .more2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;padding-top:0}.mblk p{line-height:1.65;color:#333}
 .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}.fcard{background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 1px 4px #0001}.fcard .d{font-size:13px;font-weight:700;color:#8a1c3c;text-transform:uppercase;letter-spacing:.04em}.fcard h4{margin:6px 0 8px;font-size:19px}.fcard p{margin:0;line-height:1.55;color:#444;font-size:15px}
+
+.wwp .wwg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0}.wwc{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border-radius:14px;background:#fff;border:1px solid #e7dccf;border-left:5px solid #7a1f3d;text-decoration:none;color:inherit;box-shadow:0 2px 10px #0000000d}.wwc:hover{border-color:#7a1f3d}.wwc b{font-size:1.08rem;color:#5a1530}.wwc small{color:#555;line-height:1.4}.wwc span{margin-top:auto;font-weight:700;color:#7a1f3d;font-size:.9rem}.wwp .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}
 .crumbs{font-size:14px;color:#546973;margin-bottom:18px}.crumbs a{text-decoration:underline;text-underline-offset:3px}.fh{font-size:clamp(40px,5vw,68px)}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:22px}.dcard{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #dfe6e1;border-radius:14px;padding:14px 16px}.dcard:hover{border-color:#a33348;color:inherit}.dcard[hidden]{display:none}
 .dcard .r{flex:none;background:#43243b;color:#fff;border-radius:10px;padding:6px 8px;font-weight:bold;font-size:14px;text-align:center;min-width:58px}.dcard .r small{display:block;font-weight:normal;font-size:11px;opacity:.8}.dcard b{display:block;font-size:16px;line-height:1.25}.dcard small{display:block;color:#136563;font-size:13px}.dcard small.a{color:#546973}
@@ -42,7 +44,7 @@ footer{padding:30px 0;border-top:1px solid #deded5;font-size:12px;color:#546973}
 <script>
 let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))
 const t=s=>s.split('|')[l]
-function translate(){document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.querySelectorAll('[data-p]').forEach(x=>x.placeholder=t(x.dataset.p));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l];if(self.onlang)onlang()}
+function translate(){document.documentElement.lang=['es','ca','en'][l];document.querySelectorAll('[data-t]').forEach(x=>x.textContent=t(x.dataset.t));document.querySelectorAll('[data-u]').forEach(x=>x.href=t(x.dataset.u));document.querySelectorAll('[data-p]').forEach(x=>x.placeholder=t(x.dataset.p));document.getElementById('lang').selectedIndex=l;localStorage.ml=['es','ca','en'][l];if(self.onlang)onlang()}
 document.getElementById('lang').onchange=e=>{l=e.target.selectedIndex;translate()}
 translate()
 </script><script src="/lang.js"></script></html>

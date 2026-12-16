@@ -36,6 +36,7 @@ body = f'''<section class="wrap fic alta">
 </section>'''
 css = '.alta form{display:grid;gap:14px;max-width:640px;margin:22px 0}.alta label{display:grid;gap:6px;font-weight:600}.alta input,.alta select,.alta textarea{font:inherit;padding:.6em .7em;border:1px solid #d6cfc4;border-radius:10px;background:#fff}.alta .chk{display:flex;gap:8px;font-weight:400;align-items:flex-start}.alta .note{font-size:14px;color:#666}.alta button{justify-self:start;cursor:pointer;border:0}.alta .more{margin:34px 0;padding:22px;border-radius:16px;background:#0b1020;color:#e6e8ef;max-width:640px}.alta .more h2{color:#fff;margin:0 0 8px}'
 js = '''<script>
+(()=>{const m=new URLSearchParams(location.search).get('m');if(!m)return;const sl=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');const o=[...document.querySelectorAll('select[name=municipio] option')].find(x=>sl(x.textContent)===m);if(o)o.selected=true})();
 document.getElementById('alta').onsubmit=e=>{e.preventDefault();const F=new FormData(e.target),k=['tipo','municipio','negocio','categoria','direccion','telefono','web','mensaje'],
 lab=['Solicitud','Municipio','Negocio','Tipo','Dirección','Teléfono','Web','Descripción y horario'],sel=e.target.tipo;
 const v=k.map((x,i)=>lab[i]+': '+(x=='tipo'?sel.options[sel.selectedIndex].text:(F.get(x)||'')));

@@ -136,7 +136,7 @@ for s in args:
         more=f'<p class="secmore"><a class="pill alt" href="/{s}/directorio/#{k}" data-t="{tr("Ver los "+str(len(xs))+" →","Veure’ls tots ("+str(len(xs))+") →","See all "+str(len(xs))+" →")}"></a></p>' if len(xs)>9 else ''
         anchor={'comer':'comer','dormir':'dormir'}.get(k,k)
         out.append(f'<section class="{"band" if len(out)%2==0 else ""}" id="{anchor}"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="{tr(es,ca,en)}"></h2><div class="dgrid">{cards}</div>{more}</div></section>')
-    out.append(f'<section class="wrap row more"><a class="pill" href="/{s}/directorio/" data-t="{tr("Directorio completo: "+str(n)+" negocios →","Directori complet: "+str(n)+" negocis →","Full directory: "+str(n)+" places →")}"></a></section>')
+    out.append(f'<section class="wrap row more"><a class="pill" href="/{s}/directorio/" data-t="{tr("Directorio completo: "+str(n)+" negocios →","Directori complet: "+str(n)+" negocis →","Full directory: "+str(n)+" places →")}"></a> <span style="display:inline-flex;gap:12px;align-items:center;flex-wrap:wrap"><span data-t="¿Tu negocio no aparece?|El teu negoci no hi surt?|Is your business missing?" style="color:#555"></span><a class="pill alt" href="/anade-tu-negocio/?m={s}" data-t="Añádelo gratis →|Afegeix-lo gratis →|Add it for free →"></a></span></section>')
     h=open(f'{ROOT}/{s}/index.html').read()
     h=re.sub(r'<section class="band" id="comer">.*?(?=<section class="wrap" id="agenda">)',lambda m:''.join(out),h,flags=re.S)
     h=h.replace('<a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="/'+s+'/directorio/" data-t="Directorio|Directori|Directory"></a>')

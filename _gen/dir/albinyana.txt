@@ -1,3 +1,7 @@
 Mesón Brasería|Grill|Avinguda 11 de Setembre, 33, Les Peces|||4.1|399|41.2524647|1.5049853|12798071514125368007
 Restaurant La Societat de les Peces|Restaurant|Carrer de la Plaça, 4, Les Peces|+34977339526||4.2|105|41.253995|1.4998233|5815429728000683410
 Cal Ganso Encantat|Bed & breakfast|Carrer Quintanes, 24|+34675607602||4.7|65|41.2446861|1.487255|12302805731998356093
+Cooperativa Agrícola d'Albinyana|Farm shop|Ctra. Albinyana, s/n, 43716 Albinyana|+34977687770|http://www.coopalbinyana.com/|4.4|61|41.2461359|1.4923748|15761821082159802821
+Club Poliesportiu Les Peces|Sports club|Carrer Sant Antoni, s/n, 43716 Les Peces (Albinyana)|+34655328272||4.5|60|41.254528|1.4988305|5226887078856121845
+El Cafè Societat d'Albinyana|Bar|Carrer Bonastre, 9, 43716 Albinyana|||4.4|50|41.245125|1.4862751|16393308883187414319
+Perruqueria Sheila|Hair salon|Camí Escarnosa, 5, 43716 Albinyana|+34977687110||4.9|39|41.2451203|1.4909153|11590003189204198111

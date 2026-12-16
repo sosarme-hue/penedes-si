@@ -8,3 +8,8 @@ Cava Avinyó|Winery|Masia Can Fontanals|+34938970055|http://www.avinyo.com/|4.8|
 Mas Comtal|Winery|Mas Comtal, 1|+34938970052|http://www.mascomtal.com/|4.8|135|41.3684521|1.7535444|5421668270795202996
 AT Roca - Celler i visites|Winery|BV-2429, km 23,8, Sant Sebastià dels Gorgs|+34935165043|http://atroca.eu/|4.9|80|41.379486|1.7610754|5293574736339453129
 Raventós-Basagoiti|Winery|Camí de Montargull, Sant Sebastià dels Gorgs|+34609308414|https://raventos-basagoiti.wine/|5.0|10|41.3795151|1.754718|15360445970633236245
+Celler Tres Tombs|Winery|BV-2411, 14, Avinyó Nou|+34938970222|http://www.cavatrestombs.es/|4.6|652|41.3600462|1.778934|17252425852549318231
+Cal Mena|Bar & grill|C. Doctor Parellada, 18, Avinyó Nou|+34938970508||4.4|646|41.3605117|1.7769256|39941894490146066
+Forn de Pa d'Avinyonet|Bakery|Ctra. Barcelona, 41, Avinyó Nou|+34931312400||4.2|493|41.3612749|1.7759761|7803551416102449050
+Esteve Préssec d'Ordal|Greengrocer|C. Nou, 9, Cantallops|+34696119291||4.5|287|41.3673654|1.8012189|4910473058278739463
+Restaurant Moixa|Restaurant|N-340, 65, Avinyó Nou|+34938992742|http://moixacatering.com/|4.6|263|41.361451|1.7744744|901953832510440359

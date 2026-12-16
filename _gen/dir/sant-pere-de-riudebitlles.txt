@@ -4,3 +4,17 @@ Restaurant Can Miguel|Restaurant|La Carretera|||4.6|106|41.4497224|1.7058435|988
 Del Tros Vins i Platets|Restaurant|Carrer Major, 36|+34623016986||4.8|57|41.4534594|1.703601|1068077687390483584
 La Conquistada|Restaurant|Carrer Major, 36|+34932326023||5.0|36|41.4534594|1.703601|3276966184472235634
 Cal Pau Jai|Restaurant|Carrer la Carretera, 27|+34601929347||4.4|21|41.4483895|1.70766|15827728076102626646
+Braseria Magust|Grill|La Carretera, 142, 08776 Sant Pere de Riudebitlles|+34938995145||4.2|960|41.4517387|1.6982824|3278878132906000506
+Residència Canina i Felina Tres Llunes|Pet services|Camí de la Noguera, s/n, 08776 Sant Pere de Riudebitlles|+34690032879|http://www.residenciacaninaenbarcelona.com/|4.7|557|41.4587059|1.6913963|192306502188245432
+Centre Veterinari Alex|Veterinarian|Carrer del Bruc, 6, 08776 Sant Pere de Riudebitlles|+34938997704|http://www.cvalex.com/|4.8|313|41.45282|1.7044|11026306768032606378
+Condis Sant Pere de Riudebitlles|Supermarket|Carrer Montserrat, 9, 08776 Sant Pere de Riudebitlles|+34938995270||4.2|255|41.45259|1.70383|13400319455325946405
+Ca la Stuart|Brasserie|Carrer la Carretera, 27, 08776 Sant Pere de Riudebitlles|+34601929347||4.6|182|41.4494546|1.7061931|1253413452374636692
+Bar Kanpa|Bar & grill|La Carretera, 85, 08776 Sant Pere de Riudebitlles|+34938997197||4.3|181|41.4509961|1.7019919|13441125667778675418
+Nougym|Gym|Carrer Nou, 62, 08776 Sant Pere de Riudebitlles|+34623314097||4.8|154|41.4516841|1.7023704|17341742856225650309
+Forn de pa i pastisseria Mora|Bakery|Plaça de les Eres, 12, 08776 Sant Pere de Riudebitlles|+34938996072||4.4|153|41.4533934|1.7020071|15230772816878142876
+Claret Pub|Bar|Carrer de l'Hospital, 08776 Sant Pere de Riudebitlles|+34686472303|http://pubclaret.blogspot.com/|4.4|142|41.4543952|1.7026062|13325626667290588743
+Catering Cal Blay|Caterer|Molí Vinyals, 11, 08776 Sant Pere de Riudebitlles|+34938914152|http://www.calblay.com/|4.4|125|41.4508303|1.706353|15107644772090899220
+Cellers Romeu|Wine store|La Carretera, 61, 08776 Sant Pere de Riudebitlles|+34938995130||4.7|119|41.45062|1.70314|4128699716580806448
+Bar ca l'Antonia|Bar|Carrer del Doctor Pujavet, 10, 08776 Sant Pere de Riudebitlles|+34600060295||4.7|95|41.4529439|1.7039712|11370155977000018512
+RS Smash|Hamburger restaurant|Carrer la Carretera, 142, 08776 Sant Pere de Riudebitlles|+34931352509|https://www.rssmash.es/|4.8|78|41.4517643|1.6981914|6493330721381467028
+Orinete Barber|Barber shop|Carrer Vilafranca, 10, 08776 Sant Pere de Riudebitlles|+34601188167||4.9|74|41.4498226|1.7042829|17049241146063513131

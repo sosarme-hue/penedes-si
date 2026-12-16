@@ -1,2 +1,11 @@
 La Tropa|Grill|Avinguda Bellvei, 15|+34977175025||4.4|1039|41.233596|1.5616319|3318065121883593722
 Mesón Lucena|Restaurant|Carrer Montpeo, 33|+34638466191||4.0|650|41.2386866|1.5793255|17879588611702619495
+Ca la Juanita|Bar|Carretera de Tarragona, 46-48, Bellvei|+34977174128||4.5|1247|41.241006|1.5799143|6610936953439401721
+La Muga|Bar & grill|Avinguda de la Creu, 3, local 2, 43719 Bellvei|+34613195492||4.2|744|41.238727|1.574735|2521766993408441035
+Eco-Roda|Auto repair shop|Pol. Ind. Els Massets, Avinguda Bellvei, 3, nau 7, 43719 Bellvei|+34877060547|http://www.ecoroda.com/|4.7|437|41.2343882|1.5649118|15605886329084337262
+Padel Indoor Baix Penedès|Sports club|Avinguda Bellvei, 43719 Bellvei|+34977592385||4.4|383|41.2360162|1.566041|2520825394482770033
+Glupart|Gift shop|Avinguda de la Creu, s/n, local 2, 43719 Bellvei|+34672803077|https://www.glupart.com/|5|249|41.2379788|1.5725937|10238795145090310103
+CalçotsAway|Farm shop|Carrer Isabel Vilella, 2-4, 43719 Bellvei|+34696808393|https://www.calsotsaway.com/|4.8|187|41.2392289|1.5754582|1033191596254354290
+NAW CrossFit|Gym|Avinguda Bellvei, 1, 43719 Bellvei|+34623573932|https://www.nawcrossfit.com/|5|124|41.2354278|1.5658349|16832604624716068864
+Taxis Penedès|Taxi service|Avinguda Bellvei, 43719 Bellvei|+34609134836||4.9|98|41.2352009|1.5652152|12848466462690547855
+Taller Elèctric J. Rovira|Auto repair shop|Av. Masets, 20, 43719 Bellvei|+34977157234|http://www.tallerjrovira.com/|4.7|90|41.235159|1.5594842|17249270655962183087

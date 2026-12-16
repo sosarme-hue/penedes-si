@@ -10,3 +10,21 @@ L'Habitual de Casa Sabor|Catalonian restaurant|Pol. Ind. La Gelidense, C. Sant L
 Calalola|Restaurant|Av. Europa, 17-19|+34937792385||4.3|139|41.439744|1.861557|13912555763461688143
 Can Pasqual|Winery|Ctra. Sant Llorenç d'Hortons, km 1,6|+34937790157|https://canpasqual.com/|4.3|110|41.445689|1.8586183|14041684581746187658
 Ca la Petit|Restaurant|Pol. Ind. La Gelidense|+34932502593||4.3|91|41.4485616|1.8637912|10792046489857126110
+Pastisseria La Confiança|Pastry shop|C. del Sol, 5|+34937790435|https://www.facebook.com/laconfianca/|4.5|413|41.4399526|1.8662909|11715569740503267052
+Clínica Veterinària Gelida|Veterinarian|Ctra. de Sant Llorenç, 39|+34936051486|http://clinicaveterinariagelida.com/|4.7|308|41.4430965|1.8662478|188086520174966296
+El Cafè de Gelida|Cafe|C. Major, 8|+34689144917||4.1|289|41.4403023|1.8643968|13305924389550451921
+Forn Marí 2|Bakery|Rda. President Francesc Macià, 24|+34937792350||4.4|214|41.4427951|1.8619207|7177897758806774542
+Perruqueria Etyam|Hair salon|Pg. Circumval·lació, 14-16|+34937792271||4.7|160|41.4397394|1.8623272|4500045329840831522
+Forn de Pa Marí|Bakery|C. Major, 57|+34937790932||4.3|151|41.440438|1.862636|14610108127605672785
+Centre Veterinari Cap i Cua|Veterinarian|Pl. de l'Església, 5|+34931448080|http://www.capicuagelida.com/|4.6|139|41.4398497|1.8651591|16692768012853913031
+Amaru Antiques|Furniture store|Pol. Ind. La Gelidense, C. Aliança Gelidenca, 15C|+34657210741|https://amaruantiques.com/|5.0|120|41.4488453|1.8642474|14602592314723019595
+Cal Liquero|Caterer|C. Major, 116|+34937791098||4.8|120|41.4414718|1.8609581|7145848962445437347
+Bar El Torcal|Bar|Pg. Josep Rosell i Massana, 6|+34937791127||4.3|115|41.4405912|1.8638469|5780211829647242936
+Llibreria 7|Bookstore|C. Major, 11|+34937792127|https://www.instagram.com/llibreria7/|4.7|104|41.4400621|1.8644674|554168114584038992
+Rostisseria Can Cuinetes|Takeaway|Rda. President Francesc Macià, 26|+34937828508|http://www.cancuinetes.es/|4.6|103|41.4429807|1.8621485|8583259421498804135
+Àgora Vins & Copes|Wine bar|C. Marquès de Gelida, 7|||4.3|97|41.4400333|1.8654506|17648159108299199674
+Mima't Més|Beauty salon|Pg. Circumval·lació, 8|+34937793297||4.7|87|41.439974|1.861921|9061591155429347405
+Burger Mood|Hamburger restaurant|Rda. President Francesc Macià, 86|+34934500419|https://burgermood.es/|4.3|85|41.4439307|1.8669476|14002882186366129467
+Fincas Esclat|Real estate agency|C. Major, 9|+34937792749|http://www.finquesesclat.com/|4.0|83|41.4400272|1.864553|7907759153427900577
+Ferreteria Gelida - Cadena88|Hardware store|C. Àngel Guimerà, 2|+34937792098|https://www.cadena88.com/ferreteriagelida|4.6|78|41.4405971|1.8649208|11021425933189962352
+Condis el Teu Super|Supermarket|C. Major, 20|+34937790958|http://www.condis.es/|4.2|156|41.4402854|1.8638628|8350064492573869502

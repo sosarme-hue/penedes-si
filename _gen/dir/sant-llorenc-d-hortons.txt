@@ -3,3 +3,8 @@ Restaurant Casa Font de l'Alzina|Mediterranean restaurant|Carrer Mestre Cugat, 1
 Masia Can Rovira|Cottage|Casa Can Rovira, s/n|+34654274199||4.9|341|41.46198|1.8317372|14117642892589680950
 Restaurant Torrenfondo|Restaurant|Carrer del Malet, 4|+34933514395||4.2|115|41.4705832|1.8173877|11739200812347847302
 Finca Parera|Winery|Carrer de Valls, 17|+34601991355|http://www.fincaparera.com/|4.7|52|41.4673299|1.82514|5247837870103853522
+Mam del Bo, taverna & vi|Wine bar|Carrer Major, 58, 08791 Sant Llorenç d'Hortons|+34601906635||4.6|404|41.46702|1.82487|11868139642808311257
+Caprabo Sant Llorenç d'Hortons|Supermarket|Carrer Canais, 5, 08791 Sant Llorenç d'Hortons|+34932616060|https://www.caprabo.com/|4.3|271|41.465631|1.823706|4998429498228919061
+Ferreteria Carcasona|Hardware store|Carrer de Masquefa, 17, 08791 Sant Llorenç d'Hortons|+34937716721||4.6|227|41.46728|1.82189|199813972716060110
+bonÀrea Sant Llorenç d'Hortons|Supermarket|Carrer de Santa Filomena, 8, 08791 Sant Llorenç d'Hortons|+34937716717|http://www.bonarea.com/|4.5|137|41.4657887|1.8249265|9805178206238349952
+El Setrill|Bar|Plaça de Valls, 7, 08791 Sant Llorenç d'Hortons|+34618578067||4.4|111|41.4671193|1.8241577|14293082028648365550

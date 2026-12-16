@@ -1,1 +1,8 @@
 Partida Creus Celler|Winery|Carretera TV-2041|+34629308964|https://www.partidacreus.com/|4.2|51|41.225313|1.4419236|13603720953303085256
+SICUS Els Plans|Winery|Ctra. Bonastre-Masllorenç, 43884 Bonastre|+34689950737|http://www.sicus.cat/|4.5|231|41.2327564|1.4237147|15562180797879321080
+Llar Social|Restaurant|Carrer Major, 5, 43884 Bonastre|+34620117274||4.2|214|41.2205353|1.4398069|4888746054228849862
+Nou Park Bonastre|Camping store|TV-2041, km 10, 43884 Bonastre|+34977260236|https://noupark.com/|4.7|170|41.2391738|1.4300631|5589059696062852233
+Bar Restaurant L'Olla d'en Xavi|Restaurant|Carrer Muralla, 41, 43884 Bonastre|+34646987656|https://lolladenxavi.com/|4.4|154|41.2185851|1.4404871|17790837847859509567
+SICUS celler|Winery|Carrer Major, 8, 43884 Bonastre|+34689950737|http://www.sicus.cat/|4.9|37|41.2204051|1.4395914|9868227392926649271
+Agrobotiga Bon Massís|Shop|Passeig de Ponent, 22, 43884 Bonastre|||4.6|32|41.2215118|1.4394129|13653037281398125990
+Centre Hípic Bonastre|Sports club|Ctra. Roda-Masllorenç, km 9, 43884 Bonastre|+34609221314||4.9|30|41.2306469|1.441251|2644532723946525582

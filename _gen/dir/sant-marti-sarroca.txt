@@ -11,3 +11,18 @@ Colet Celler, Hisenda Romaní|Winery|Barri Romaní|+34938170809|http://www.colet
 Celler Mas Bertran|Winery|Carretera BP-2121, km 7,5|+34938990859|http://masbertran.com/|4.6|43|41.3839934|1.6286212|8666299136105811447
 Can Vallès|Winery|Barri de les Cantarelles, 1|+34938991483|https://canvalles.com/|4.7|19|41.3800272|1.5907262|11570777293978898395
 Martí Grau Viticultors|Winery|Barri La Bleda, Masia Cal Xic Andreu|+34670567168|http://www.martigrau.net/|4.9|83|41.33858|1.657916|2726582097740913921
+Casa Torrada Penedès|Mediterranean restaurant|Av. de Josep Anselm Clavé, 21|+34931319200|https://casatorrada.com/ca|4.7|598|41.3853898|1.6139485|4669615659402447320
+Restaurant Pizzeria La Vendetta|Pizza restaurant|Av. de Josep Anselm Clavé, 104|+34938990420|http://pizzerialavendetta.com/|4.4|478|41.3865979|1.6104318|8876808865294745851
+bonÀrea Sant Martí Sarroca|Supermarket|Av. de Josep Anselm Clavé, 44|+34938990180|https://www.bonarea.com/|4.4|313|41.3857496|1.6132678|8023549997257470977
+Casa Rural Cal Ton Cruset|Cottage|Av. de Josep Anselm Clavé, 68|+34658467590|https://caltoncruset.com/|4.9|218|41.38613|1.61223|1674952575152908648
+Bar Brindis|Bar|Av. de Josep Anselm Clavé, 49|+34651938561||4.5|139|41.3859367|1.6121399|2524698782432871069
+Pastisseria Xarel·lo|Pastry shop|Av. de Josep Anselm Clavé, 13-15|+34938990029||4.5|128|41.3852264|1.6145394|16669109759122460600
+Masia Rural Cal Salvet|Country house|Barri Cal Miret|+34646738032|http://www.calsalvet.com/|4.9|114|41.3927536|1.6256031|2849905640956697959
+Ainhoa Jimenez Fotografia|Photography studio|C. de les Cases Noves, 48|+34646092896|http://www.ainhoajimenezfotografia.com/|5.0|101|41.3845789|1.6082301|10407517262157743342
+Perruqueria Sellarès|Hair salon|Av. de Josep Anselm Clavé, 110|+34938991309|https://www.facebook.com/PerruqueriaSellares/|4.8|70|41.3867195|1.6100471|6623597620929650807
+Taller Castellví|Auto repair shop|C. d'Àngel Guimerà, 3|+34938991495||4.6|56|41.3854988|1.6128071|17192452390162229198
+Masia Rural Cal Dragano|Country house|Barri Rovira Roja, s/n, 08731 Sant Martí Sarroca|+34670759145|http://www.caldragano.com/|4.7|173|41.4062546|1.6414903|10896691078535561926
+Masia Ca la Lola|Holiday apartment rental|Ca la Lola, 08731 la Rovira Roja (Sant Martí Sarroca)|+34615842378|https://www.masiacalalola.com/|5|51|41.4056799|1.6380526|17690040414352313006
+Can Lleó|Winery|Barri Can Lleó, 2, 08731 Sant Martí Sarroca|+34660358780|http://www.canlleo.com/|4.9|38|41.3692955|1.6482388|9838062006674463640
+Cava Rovellats|Cava winery|Ctra. de la Bleda, 08731 Sant Martí Sarroca|+34699428443|http://www.cavarovellats.com/|4.9|514|41.353913|1.647037|6221006107629054209
+Restaurant Casanova|Restaurant|Ctra. de la Bleda, 188, 08731 Sant Martí Sarroca|+34937431170|http://www.casanovarest.com/|4.5|363|41.3552177|1.641838|1248182400780343839

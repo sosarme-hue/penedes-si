@@ -8,3 +8,15 @@ Osteria Bocca Buona|Restaurant|Avinguda de Cal Rubió, 32, Els Monjos|+346408217
 Maieutiké Winery|Winery|Avinguda del Penedès, 31, La Ràpita|+34938978556|http://maieutikewinery.com/|4.0|24|41.3104278|1.6478434|6653156394810265421
 El Serral Hotel|Hotel|Carrer del Camí Fondo, s/n|+34935285898|https://www.elserralhotel.com/|5.0|18|41.3193262|1.6522426|15679767896988811694
 Celler Cal Tiques|Winery|Masia Cal Tiques, Cal Rubió|+34610808538|http://www.tiques.cat/|4.9|16|41.3363541|1.6475097|17985122474955039211
+Centre Veterinari C. Rincón|Veterinarian|Rbla. de Penyafel, 27, Els Monjos|+34938186021|https://www.unavets.com/c-rincon/ca/|4.6|562|41.325442|1.66612|9203618276393041393
+Restaurant Arrels|Catalonian restaurant|C. de Sant Josep, 16, Els Monjos|+34938981031|http://arrels.cat/|4.6|552|41.322567|1.664258|13898968362809505831
+Bar Jeneri|Tapas bar|Pl. d'Europa, 1, Els Monjos|+34608900566||4.3|377|41.3194777|1.6608483|2755782483267032101
+Centre Informàtic Penedès|Computer store|Av. de Cal Rubió, 18, Els Monjos|+34930909105|http://www.informaticapenedes.com/|4.7|312|41.3215261|1.6598403|1868001276031771767
+CIARGA, Centre d'Interpretació de l'Aviació Republicana|Museum|Parc de la Memòria, Camí Fondo, s/n|+34669287539|http://ciarga.cat/|4.6|257|41.3190899|1.6529841|12090858422476793625
+Fisiofoix|Physical therapist|Pg. de l'Aviació Republicana, 12, Els Monjos|+34630846544|http://www.fisiofoix.com/|5.0|233|41.3212818|1.657081|14606991466492277032
+Restaurante Bar Papillon|Bar & grill|Rbla. de Penyafel, 1, Els Monjos|+34659676745||4.3|232|41.3242539|1.6641891|17250552375175783987
+bonÀrea Els Monjos|Supermarket|Av. de Catalunya, 41, Els Monjos|+34938983998|http://www.bonarea.com/|4.2|197|41.321648|1.664246|13864641013227425194
+La Cova|Bakery|Av. de Cal Rubió, 22, Els Monjos|+34938981263||4.5|154|41.3219935|1.6594506|13503215702788921395
+Organic Perruqueria|Hair salon|Av. de Catalunya, 47, Els Monjos|+34930240201|http://www.organicperruqueria.com/|4.8|120|41.3214396|1.6639415|8422317554579658281
+Crea tu Propio Vino|Wine store|Camí de les Masses, s/n, 08730 La Ràpita|+34640883938|https://www.creatupropiovino.com/|4.9|978|41.3040299|1.6474045|18069699893318885910
+Forn Valls|Bakery|Avinguda del Penedès, 11, 08730 La Ràpita|+34938980200|http://fornvalls.cat/|4.6|517|41.3093741|1.646852|5838123789973633982

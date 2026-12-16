@@ -1,2 +1,6 @@
 Hotel Restaurant El Bosc|Hotel|Avinguda Marta Mata, 77, Els Boscos|+34977671871|https://elbosc.com/|4.4|1263|41.271404|1.569499|1831048882154501013
 Societat Nova|Restaurant|Carrer Albert Santó, 17|+34977671256|http://www.societatnova.cat/|4.2|230|41.2799239|1.5818396|7589309760813405105
+Pizzeria Can Toni|Pizza restaurant|Avinguda Verge del Priorat, 10, 43711 Banyeres del Penedès|+34977076104||4.4|271|41.2794435|1.5830712|13795800464550701431
+Restaurant Priorat|Catalonian restaurant|Avinguda Marquesa de Grigny, 25, 43715 El Priorat de Banyeres|+34977677183|http://www.prioratbanyeres.com/|4.4|1119|41.275232|1.5489805|12588457504036875421
+Residència Canina Can Fauna|Pet services|Camí dels Turons, pol. 5, parc. 6, 43711 Banyeres del Penedès|+34616481955|http://canfauna.com/|4.8|326|41.2586118|1.5662275|11505630654812234152
+Cal Mata|Country house|Carrer de Dalt, 6, 43711 Saifores (Banyeres del Penedès)|+34938149542|http://www.calmata.cat/|4.2|251|41.2639138|1.5501397|7252189992183278173

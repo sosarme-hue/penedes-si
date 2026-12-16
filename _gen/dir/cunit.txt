@@ -9,3 +9,14 @@ Masia Can Nicolau|Mediterranean restaurant|Avinguda de Can Nicolau, 47|+34977943
 Ronsito Gastrobar|Tapas bar|Passeig Marítim, 7|+34977160474||4.2|529|41.1914296|1.6180161|2337744307226738910
 Restaurant Sancho Casa Manolo 2|Restaurant|Avinguda de Tarragona, 158|+34977674546||4.1|500|41.1951805|1.6393154|9110469778175912535
 Hotel Adia Cunit|Hotel|Avinguda de Tarragona, 2|+34977161280|http://www.adiahotel.com/|4.2|1548|41.1920695|1.6163207|3811008074100737119
+Restaurant Ca l'Ona|Bar & grill|Passeig Marítim, 147, 43881 Cunit|+34622771628||4.5|918|41.1951955|1.6410638|8736484973652411498
+Kebab House Restaurant|Takeaway|Avinguda de Barcelona, 24-26, 43881 Cunit|+34977536065|https://kebabhouserestaurant.com/|4.7|789|41.195014|1.6180665|975265684757327266
+Kismar amb gust llatí|Venezuelan restaurant|Passeig Marítim, 149, 43881 Cunit|+34977856248||4.5|607|41.1953394|1.6414695|4147761499408261056
+Namax|Tapas bar|Avinguda de Barcelona, 195, 43881 Cunit|+34877054488||4.5|382|41.1990771|1.63561|3894973663455738313
+La Bodegueta de Cunit|Wine bar|Plaça Sant Cristòfol, 6, 43881 Cunit|+34877656736|https://www.labodeguetadecunit.com/|4.4|363|41.1978988|1.634098|14096192360620453026
+Pneumàtics JR|Auto repair shop|Avinguda de Barcelona, 167, 43881 Cunit|+34622422933|http://www.neumaticosjr.com/|4.9|342|41.1985239|1.6319601|14900412006340168412
+Forn de pa i pastisseria Vilamajó|Bakery|Carrer Major, 20, 43881 Cunit|+34977674405||4.4|320|41.1982141|1.6354351|8777629298570046604
+Gelateria Voramar|Ice cream shop|Passeig Marítim, 7, 43881 Cunit|||4.3|319|41.1913921|1.6179182|58367332703176085
+Pastisseria Selene|Pastry shop|Avinguda de Barcelona, 24-26, 43881 Cunit|+34977161428||4.4|296|41.195014|1.6180665|88855477840830308
+Lucentum Veterinaris|Veterinarian|Carrer de Puig i Cadafalch, 11, 43881 Cunit|+34674357052||4.7|293|41.196611|1.6355442|700093565828710273
+Asis Consultori Veterinari Cunit|Veterinarian|Carretera de Sant Antoni, 18, 43881 Cunit|+34977675416|http://www.vidavet.es/|4.5|286|41.1974599|1.6348085|1685514043336041168

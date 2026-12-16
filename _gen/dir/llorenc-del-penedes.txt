@@ -4,3 +4,13 @@ Mesón Don Pepe|Restaurant|C. Barcelona, 5|+34977698481||4.0|214|41.2873268|1.55
 La Nau del Vi|Wine bar|C. Llevant, 2|+34877918910||4.7|176|41.2808727|1.5501478|10368027741068253292
 Agrícola de Llorenç del Penedès|Winery|C. Pompeu Fabra, 3|+34977677022|https://agricolallorenc.cat/|4.4|52|41.2837262|1.5526136|5812488340824667734
 Vins L'Apical|Winery|Llorenç del Penedès|+34660172776|http://www.vinslapical.com/|5.0|4|41.2760774|1.5332627|5225726712351864550
+De Bon Guss|Grill|Carretera de la Bisbal, 10, 43712 Llorenç del Penedès|+34977677366|http://www.debonguss.com/|4.4|2521|41.2803944|1.5508995|17701727459019524938
+Can Kildo|Catalonian restaurant|Rambla de la Marinada, 7, 43712 Llorenç del Penedès|+34977677225|https://cankildo.com/|4.2|1429|41.2832799|1.5510494|10305903085330420106
+OD Burger|Hamburger restaurant|Carrer de les Escoles, 12, 43712 Llorenç del Penedès|+34665507880||4.6|413|41.2845616|1.5482179|16162083401247758444
+El Rustiq|Bakery|Rambla de la Marinada, 35 B, 43712 Llorenç del Penedès|+34977698281||4.5|330|41.2812958|1.5516688|15372421813596896411
+Novias Janna Atelier|Bridal shop|Carrer Llevant, 35, 43712 Llorenç del Penedès|+34977678184|http://www.noviasjanna.com/|4.7|264|41.2814686|1.5524382|10263283462757293040
+La Nova Alquimia|Bar|Carrer de la Sínia, 14, 43712 Llorenç del Penedès|||4.3|245|41.2808571|1.5496561|7488605960923830304
+bonÀrea Llorenç|Supermarket|Carrer de la Sínia, 12, 43712 Llorenç del Penedès|+34977698335|http://www.bonarea.com/|4.3|239|41.2809559|1.5495994|11910620441151735704
+Bar Amadeus|Bar & grill|Camí de la Plana, 3, 43712 Llorenç del Penedès|+34668527792||4.3|234|41.2822843|1.54994|16709306466793598451
+El Centre, Ateneu Cultural|Cultural center|Carrer de l'Abat Escarré, 19, 43712 Llorenç del Penedès|+34977267530|http://www.elcentre.cat/|4.5|224|41.2838718|1.5470388|3553878186230006960
+Peluquería Zen, Spa Capilar|Hair salon|Rambla de la Marinada, 37, 43712 Llorenç del Penedès|+34678779117|https://peluqueriazenspa.com/|4.8|210|41.2809547|1.5518476|15542569948844308671

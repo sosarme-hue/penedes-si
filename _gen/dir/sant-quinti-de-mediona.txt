@@ -1,3 +1,11 @@
 Restaurant Gabiretxe|Restaurant|Avinguda de Montserrat, 5|+34938999773||4.2|451|41.4617628|1.6670736|13076041936897255058
 Bodega Sant Quintí|Winery|Carrer de Ramón i Cajal, 3|+34938998460||4.2|13|41.4624415|1.6637045|17157010961690108980
 Celler Can Sala|Winery|Carrer de Ponent, 1|+34664070830|https://ferrerwines.com/can-sala|4.6|8|41.4643923|1.659855|5016945822354645381
+Les Deus Aventura|Adventure sports center|Passeig de les Deus, s/n, 08777 Sant Quintí de Mediona|+34931355730|http://www.lesdeusaventura.cat/|4.3|1640|41.4648299|1.6546387|5654138677609952978
+Restaurant l'Amagat|Mediterranean restaurant|Carrer del General Weyler, 46, 08777 Sant Quintí de Mediona|+34938999821|http://restaurantlamagat.com/|4.6|1310|41.462162|1.665566|8361278905929765822
+Queviures Soler|Shop|Plaça de la Pallissa Roja, 08777 Sant Quintí de Mediona|+34938999227||4.4|137|41.4634373|1.6633501|17594596427432200810
+Sublim Estilistes|Hair salon|Carrer de Lleida, 7, 08777 Sant Quintí de Mediona|+34690923053||5|117|41.4616402|1.6651205|10983997017901629154
+Centre Veterinari Les Deus|Veterinarian|Carrer de Lleida, 5, 08777 Sant Quintí de Mediona|+34938999027||4.8|95|41.461613|1.665525|2155655225344562609
+Forn Sant Quintí|Bakery|Carrer de Joan Amades, 4, 08777 Sant Quintí de Mediona|+34931312483||4.3|57|41.4619799|1.6659|14438727337660623195
+Tallers Sant Quintí|Auto repair shop|Avinguda de Montserrat, 7, 08777 Sant Quintí de Mediona|+34938998226||4.5|53|41.4618876|1.6679619|9404176549441359208
+Daro Motor Automoció|Auto repair shop|Avinguda de Montserrat, 47, 08777 Sant Quintí de Mediona|+34621273980||4.8|40|41.4638906|1.6663814|12835608583641113537

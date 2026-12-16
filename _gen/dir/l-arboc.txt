@@ -3,3 +3,12 @@ Agrobotiga Agro-Tast l'Arboç|Catalonian restaurant|Ctra. de l'Arboç a Banyeres
 Hotel Don Pelayo|Hotel|Avinguda Mossèn Jacint Verdaguer, 58-62|+34977167081|https://www.donpelayohotel.com/|4.5|467|41.2667979|1.6051264|15042943995790423344
 Coffee&Drive|Restaurant|Rambla Josep Gener, 16|+34877911890||4.8|291|41.266037|1.6018517|9803395192233006446
 El Pati Gastrobar|Restaurant|Carrer de l'Hospital, 13|+34722192768||4.4|232|41.2672268|1.6012847|16900731484093695864
+L'Arbocenc|Tapas bar|Rambla Josep Gener, 10, 43720 L'Arboç|+34977431092||4.3|557|41.2672568|1.6018515|16296238842590749451
+Fonda Can Peraire|Restaurant|Carrer Major, 47, 43720 L'Arboç|+34680146942||4.5|415|41.2673892|1.6028761|8579198523272405534
+Embotits Bundó|Butcher shop|Av. dels Herois de 1808, 34, 43720 L'Arboç|+34977671011|http://www.embotitsbundo.com/|4.6|323|41.2645211|1.6022139|6131444894913967262
+Palau del Pollastre|Takeaway|Av. dels Herois de 1808, 29, 43720 L'Arboç|+34977671113||4.3|278|41.2646582|1.6021464|7296037570771794667
+Medivet Centre Veterinari|Veterinarian|Av. del Rei Pere I, 24, 43720 L'Arboç|+34977671233|http://www.cvmedivet.com/|4.6|268|41.2649248|1.5992429|6911718115336392372
+Frankfurt +GAS!|Hamburger restaurant|Av. del Rei Pere I, 14-16, 43720 L'Arboç|+34977670950||4.5|234|41.2641532|1.5990471|9453352007023217747
+El Pi Negre, àrea recreativa|Picnic ground|Camí Taberner, pol. 5, parc. 57, 43720 L'Arboç|+34699015362||4.3|215|41.2790524|1.6175228|11047457190481968024
+Bar Bayona Tapes|Tapas bar|Av. Penedès, 5, 43720 L'Arboç|+34633730914||4.5|195|41.26531|1.59751|3421219221452440951
+Lazaro Hernandez Barber Studio|Barber shop|Carrer Major, 19, 43720 L'Arboç|+34877401111||4.9|173|41.2676849|1.604055|17573384663712307522

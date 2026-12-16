@@ -1,3 +1,7 @@
 Mulet Viticultors|Winery|Carrer Feliciana Planas Ferret, 3|+34647997198|http://muletviticultors.cat/|5.0|11|41.3841278|1.7208669|5713565576567731474
 Masia Can Sení|Winery|Masia Can Sení, 2|+34648505243|http://masiacanseni.com/|5.0|8|41.3821149|1.7170522|9350488157758401297
 Marc Esteve Vives|Winery|Carrer Riera, 1|+34650793159|https://www.marcestevevives.com/|5.0|5|41.3850753|1.7211942|4132788652817239942
+El Trab Cafè Bar|Snack bar|Carrer Les Escoles, s/n, 08792 Santa Fe del Penedès|+34931314546||4.5|595|41.3833333|1.7213889|9806685062217069240
+Cava Jané Santacana|Cava winery|Masia Baldús, 9, Plaça de les Alzines, 08792 Santa Fe del Penedès|+34938988205|http://www.janesantacana.com/|4.9|228|41.3926703|1.7064812|12029837169539343193
+Giró Ribot|Cava winery|Finca el Pont, s/n, 08792 Santa Fe del Penedès|+34938974050|http://giroribot.es/|4.7|131|41.3886679|1.7159275|4671931252427800213
+Monica Udina Fotografia|Photographer|Plaça de Catalunya, 6, 08792 Santa Fe del Penedès|+34639377432|http://www.monicaudina.com/|4.9|56|41.3847976|1.7207991|11759526005107659737

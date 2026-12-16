@@ -6,3 +6,9 @@ Casa rural Cal Farriol|Cottage|Carrer d'en Florenci Gustems, 18, Sant Joan de Me
 Finca Brugas - Heretat Lluch|Winery|Ctra. C-244, km 18|+34679758329||4.2|54|41.476347|1.661347|12851229897523953235
 Mas Xipres|Bed & breakfast|Carrer de l'Escola, s/n, Sant Pere Sacarrera|+34938178784|http://www.masxipres.com/|4.8|34|41.4892355|1.6508091|1397338513142916751
 Celler Can Vich|Winery|Carrer dels Pins, 22, Sant Joan de Mediona|+34646379850|http://www.cellercanvich.cat/|4.7|17|41.47666|1.61081|2068963624490073425
+Supermercat Pilar (Coaliment)|Supermarket|Carrer d'En Florenci Gustems, 16, 08773 Sant Joan de Mediona|+34938985146||4.5|101|41.4782784|1.612551|1329113394165778
+Super Flor de Vida|Supermarket|Avinguda Maristany, 08773 La Font del Bosc (Mediona)|+34671023005||4.3|99|41.4927718|1.6547791|17376470586912813470
+Tallers Domènech|Auto repair shop|Carrer de Montserrat, 16, 08773 Sant Pere Sacarrera (Mediona)|+34938178130||4.8|95|41.4878195|1.6528654|17614811746971655244
+Agrupació Esportiva Font del Bosc|Sports club|Carrer Natació, s/n, 08773 La Font del Bosc (Mediona)|+34654954499|http://www.aefontdelbosc.cat/|4.5|93|41.4909519|1.6554945|5032379589120638466
+Cal Cinto, materials per a la construcció|Hardware store|Ctra. Igualada C-244, km 15,4, 08773 Sant Pere Sacarrera (Mediona)|+34938178048||4.6|72|41.4895763|1.6560196|4828716395808325407
+Can Òscar Rural|Country house|Carrer Can Xombo, 1, 08773 Can Xombo (Mediona)|+34616433425|http://www.canoscarrural.com/|4.9|47|41.48518|1.60232|3729482701771654941

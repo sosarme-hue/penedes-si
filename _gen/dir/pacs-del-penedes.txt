@@ -2,3 +2,5 @@ Restaurant Cim|Grill|Mirador de Sant Pau, s/n|+34678187422|http://www.restaurant
 La Xarmada|Winery|Pacs del Penedès|+34649102643|http://laxarmada.com/|4.8|22|41.363445|1.6711908|9051739513970077471
 Plana d'en Jan|Winery|Mas d'en Benet, s/n|+34620239135|http://planadenjan.com/|4.9|14|41.3684046|1.6762637|16067384537354751682
 Caves Joan Bundó Pons|Winery|Camí de la Font del Lleó, s/n, Barri de la Rectoria|+34938902157||5.0|9|41.3624702|1.6759311|10507337605873227291
+Parés Baltà|Winery|Masia Parés Baltà, s/n, 08796 Pacs del Penedès|+34938901399|https://paresbalta.com/|4.9|2655|41.3695118|1.6556702|8337871108850123406
+Colet Winery|Cava winery|Camí Salinar, s/n, 08796 Pacs del Penedès|+34938170809|http://www.colet.cat/|5|38|41.3673672|1.6595795|17937780612804999853

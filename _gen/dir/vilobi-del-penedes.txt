@@ -4,3 +4,11 @@ Can Descregut|Winery|Masia Can Descregut, s/n|+34667643483|http://www.descregut.
 Vallformosa|Winery|Carrer La Sala, 45|+34938978286|http://www.vallformosa.com/|4.3|176|41.383914|1.6778887|1188514434083456474
 Casa Rural Cal Joli|Cottage|La Sala de Vallformosa, Casa Joli, 14|+34690785635|http://www.caljoli.com/|4.9|25|41.3836843|1.68196|4445053952819804668
 Planas Albareda|Winery|Carretera a Guardiola|+34607340098|http://planasalbareda.com/|4.6|19|41.3717608|1.6864905|14116166223103152708
+GSM Serveis Integrals|Auto repair shop|Camí de Bellver, 83, 08735 Vilobí del Penedès|+34636924068|https://www.gsmautomocio.com/|4.6|43|41.4001058|1.6475371|17051797546290139993
+Ateneu Slot Racing|Museum|Pujada Bellver s/n, 08735 Vilobí del Penedès||https://ateneuslot.com/|5|30|41.395709|1.658533|9489202939316547507
+Loxarel|Winery|Masia Can Mayol, 165, 08735 Vilobí del Penedès|+34938978001|http://www.loxarel.com/|4.8|61|41.37322|1.6672499|3240326179880711128
+El Taller de Vilobí|Shop|Plaça Major, 18, 08735 Vilobí del Penedès|+34613055400||4.7|41|41.3890797|1.6616372|929212081628045752
+Smart Flames|Home goods store|Carrer les Figueretes, 6, 08735 Vilobí del Penedès|+34661050334|http://www.smartflames.com/|4.8|40|41.389766|1.6644269|11375831590300070605
+Valliser|Shop|Pujada Bellver, 20 bis, 08735 Vilobí del Penedès|+34938994821|http://www.valliser.com/|4.9|27|41.3959334|1.6584248|11713038433006726910
+Celler MontPicolis|Winery|Carrer Cal Pacra, 3, 08735 Vilobí del Penedès|+34938978398|https://www.montpicolis.cat/|4.7|24|41.3898069|1.6569345|8183018481211663084
+Farmàcia Pere Mitjans|Pharmacy|Carrer Diputació, 9, 08735 Vilobí del Penedès|+34938978155||4.7|22|41.38829|1.6622|12522649536556995686

@@ -1,2 +1,7 @@
 101 Bocatas|Grill|Carretera N-340, km 1196|+34977168742|http://braseria101.restaurant/|4.2|4246|41.2462882|1.5855075|7458037188660959400
 Restaurant El Barretet|Mediterranean restaurant|Carrer Nou, 17, Castellet|+34931022269||4.0|3153|41.2624941|1.6339087|5314574636161347203
+Cava Oriol Rossell|Cava winery|Cal Cassanyes, s/n, Sant Marçal (Castellet i la Gornal)|+34977671061|http://www.oriolrossell.com/|4.8|150|41.2983061|1.6107527|6096966300338760921
+Centre Cívic Clariana|Bar & grill|Carrer de Sant Jaume, 2, 08729 Clariana (Castellet i la Gornal)|+34640746123|https://www.centrecivicclariana.com/|4.3|887|41.2457244|1.6167594|17393183380929952539
+Can Miquel|Bar & grill|Clariana, 32, 08729 Castellet i la Gornal|+34683504900||4.3|661|41.2393875|1.6142474|4654117225371783574
+Cal Boter Vins i Caves|Winery|Ctra. Barcelona (N-340), 15, 08729 La Gornal|+34977671117||4.7|184|41.2542644|1.5933145|12872109554187838946
+Ca l'Helena, casa rural|Cottage|Carrer Nou, 4, 08729 Castellet|+34637539980|http://www.calhelena.com/|4.9|154|41.261979|1.633364|3790095652511421851

@@ -18,3 +18,6 @@ Júlia Bernet, Vinyes de Muntanya|Winery|Avinguda de Barcelona, 24, El Pago|+346
 Finca Batllori, Caves Olivé Batllori|Winery|Els Casots, s/n|+34938993103|http://www.fincabatllori.com/|4.8|140|41.4099564|1.8105916|3357021570737749103
 Casa Rural Cal Cols|Cottage|Carrer Nou, 16, Sant Pau d'Ordal|+34686621075|http://www.calcols.com/|4.9|171|41.382403|1.7972604|11836577194900940198
 Bikemotions|Bicycle rental|Estació de Lavern-Subirats|+34656908590|https://bikemotions.es/|5.0|174|41.3951838|1.7672251|7524939785324752252
+Mercat del Préssec d'Ordal|Market|Pl. de Subirats, Sant Pau d'Ordal||https://www.pressecdordal.cat/|4.5|646|41.3835789|1.7962376|9942165249731881597
+Centre Agrícola de Sant Pau d'Ordal|Catalonian restaurant|Pl. de Subirats, Sant Pau d'Ordal|+34931312667|https://www.centreagricola.cat/|4.2|262|41.3835411|1.7959793|16940559945749529781
+Casa Rural Can Masana|Cottage|C. Sant Pau, 13, Sant Pau d'Ordal|+34678288661|http://www.canmasana.com/|4.6|218|41.3816782|1.7963246|10813606035506928907

@@ -6,3 +6,9 @@ Celler Cooperatiu de la Granada|Winery|Carrer de l'Estació, 59|+34938974201|htt
 Caves Miquel Pons|Winery|Carrer Baix Llobregat, 5|+34938974541|http://www.cavamiquelpons.com/|4.8|71|41.3718894|1.7254295|15729146095474674278
 C.A.P. Colomé|Winery|El Mas, 11|+34938974251|http://www.capcolome.com/|4.6|61|41.3777377|1.7272781|16479137498127027199
 Ferré i Catasús|Winery|Ctra. Sant Sadurní, km 8|+34938974558|http://www.ferreicatasus.com/|4.3|51|41.3741712|1.7266286|15093646657389904516
+Vermuteria La Vinya|Tapas bar|Carrer Nou, 1, 08792 La Granada|+34931312164|http://www.vermuterialavinya.com/|4.6|320|41.3805337|1.7149639|12524996571623886806
+Bar i loteries El Xamfrà|Bar|Carrer de la Plana, 18, 08792 La Granada|+34938974196||4.3|104|41.3748308|1.7179757|11724742428632213836
+Mecànica La Granada|Auto repair shop|Carrer de la Verge de Montserrat, 3, 08792 La Granada|+34938974763||4.7|96|41.3789001|1.7232163|16421013219341566253
+Ferreteria Fertecnic (Cadena88)|Hardware store|Carrer de la Plana, 14, 08792 La Granada|+34938974646|http://www.fertecnic.com/|4.5|76|41.3749722|1.7179626|6325778070432034770
+Pastisseria Lluc Xaró|Pastry shop|Carrer de la Plana, 14, 08792 La Granada|+34938979917||4.4|67|41.3752065|1.7179262|17796311494051455178
+Cal Jep de Gra|Farm shop|Carrer Nou, 68, 08792 La Granada|+34938974269||4.5|61|41.3812557|1.7107528|9825499761225694064

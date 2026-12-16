@@ -17,3 +17,44 @@ Hotel Balneari Platja de Coma-ruga|Hotel|Avinguda Balneari, 4-6, Coma-ruga|+3497
 4R Gran Europe|Resort hotel|Av. Palfuriana, 125, Coma-ruga|+34977684200|https://www.4rhotels.com/|4.0|2038|41.1827476|1.532976|8710134885269237456
 Hotel Brisamar Suites|Hotel|Avinguda de la Generalitat, 2, Coma-ruga|+34977680011|http://www.hotelbrisamarsuites.com/|4.2|1510|41.1806835|1.5231792|12833492224915615039
 Karting Vendrell|Go-karting venue|Ctra. N-340, km 1189|+34977663776|https://kartingvendrell.com/|4.3|2894|41.1982154|1.5286926|18288894096552608720
+Xurreria La Granja|Cafe|Carrer de Miquel Batllori i Munné, 2, 43700 El Vendrell|+34607903425||4.4|1248|41.2262719|1.5294823|5264502732630323840
+Bar Restaurant El Rocío|Restaurant|Carrer Alt Empordà, 4, 43700 El Vendrell|+34600828978||4.6|892|41.22171|1.5237|11063831598711806245
+Casa Karpanta|Bar & grill|Carrer Apel·les Fenosa, 12, 43700 El Vendrell|+34691590350||4.4|788|41.2190509|1.5394474|12340841780464492697
+AgroBanach|Pet store|Pol. Ind. La Cometa, Carrer dels Teixidors, 7, 43700 El Vendrell|+34977666596|http://www.canbanach.es/|4.5|768|41.2283588|1.5300028|6021122455190033394
+Cellers Avgvstvs Forvm|Winery|Carretera de Sant Vicenç, s/n, 43700 El Vendrell|+34977666910|http://www.avgvstvsforvm.com/|4.7|749|41.2068887|1.5250779|8766588642471309116
+Sofás Don Tresillo|Furniture store|Carrer les Mates, 30, 43700 El Vendrell|+34623193759|https://www.dontresillo.com/|4.9|679|41.22435|1.54517|12334509281295257659
+Estilista Montse Sánchez-Vera|Hair salon|Av. Riera de la Bisbal, 19-21, 43700 El Vendrell|+34609679215||4.8|642|41.2156358|1.5341065|6686973604115380893
+Pitch and Putt Golf El Vendrell|Golf course|Carrer Schubert, Urb. Vendrell Mar, s/n, 43700 El Vendrell|+34977668031|http://www.pitchandputtvendrell.com/|4.4|641|41.2063369|1.5490483|17036572656970955039
+L'Argilaguet 9|Mediterranean restaurant|Carrer de Mar, 33, 43700 El Vendrell|+34666413159|http://argilaguet9.wordpress.com/|4.5|588|41.2189618|1.534724|3491527687247288371
+Hamburgueseria D&M|Hamburger restaurant|Carrer de les Flors, 40-52, 43700 El Vendrell|+34629210032||4.8|549|41.2174692|1.5274944|12167155453368816732
+Ceràmiques Poblet|Home goods store|Avinguda d'En Jaume Carner, 64, 43700 El Vendrell|+34977660652|http://www.ceramicaspoblet.com/|4.6|517|41.2166061|1.5354549|16329521828210982529
+XCD Rent a Car Vendrell|Car rental agency|Avinguda d'En Jaume Carner, 18, 43700 El Vendrell|+34977604996|https://xcdrent.com/|4.9|505|41.2203283|1.5371644|16859710169376986630
+Restaurant Esencia|Fusion restaurant|Carrer de Montserrat, 15, 43700 El Vendrell|+34877640349||4.9|492|41.2220751|1.5354627|15843876213624158172
+Restaurant Thai Sabai|Thai restaurant|Carrer de les Flors, 20-38, local 7, 43700 El Vendrell|+34682689203|http://www.thaisabai.cat/|4.7|466|41.2169748|1.5278838|16403775393163130229
+Teatre Municipal Àngel Guimerà|Theatre|Carrer Sant Jordi, 9, 43700 El Vendrell|+34977665684|http://www.tagelvendrell.cat/|4.5|438|41.2202283|1.5317005|12419934213619096060
+CanBanach Vets|Veterinarian|Carrer dels Teixidors, 8, 43700 El Vendrell|+34977667090|http://www.canbanach.com/|4.5|433|41.2286175|1.5299979|5534427652823071541
+L'Obrador|Pastry shop|Carrer del Nord, 3, 43700 El Vendrell|+34977664804||4.5|426|41.2212605|1.5359839|15843457220708489938
+Finques Giró|Real estate agency|Av. del Tancat de la Plana, 2, local 2, 43700 El Vendrell|+34977665454|http://www.finquesgiro.com/|4.9|410|41.2202981|1.5306934|7028228876489706900
+Fincas Armengol|Real estate agency|Carrer dels Cafès, 10, 43700 El Vendrell|+34977664035|https://www.fincasarmengol.net/|4.5|391|41.2211942|1.5356484|10027876440835209924
+Restaurante Milangu'che|Argentinian restaurant|Carrer de Montserrat, 44, 43700 El Vendrell|+34620599323||4.8|382|41.222986|1.5362989|11585766721422684664
+Clínica Veterinària Wuapus|Veterinarian|Carrer d'Orient, 7, 43700 El Vendrell|+34977088914|http://www.wuapusveterinari.com/|4.4|355|41.2199855|1.5364224|5320964329134560701
+Bar Estepa|Tapas bar|Carrer del Conflent, 26, 43700 El Vendrell|+34611500330||4.6|354|41.2191291|1.5262986|9705721750668947712
+Monet's Catering & Events|Caterer|Carrer de Jaume I, 9, 43700 El Vendrell|+34615030393||4.6|337|41.2205878|1.535393|6840959514478279974
+Llibreria Mitjans|Bookstore|Carrer de Montserrat, 4, 43700 El Vendrell|+34977660825||4.5|327|41.2219356|1.5354227|3940690447785605406
+Buona Pizza|Pizza restaurant|Carrer de les Flors, 20-38, 43700 El Vendrell|+34877050171|https://www.labuonapizza.es/|4.5|324|41.2170397|1.5278134|7106025356568323632
+Lunatic Tattoo Estudi|Tattoo shop|Carrer del Romaní, 43-45, La Muntanyeta, 43700 El Vendrell|+34655548986|https://www.lunatictattooestudi.com/|5|320|41.2205073|1.5437613|9523952018716487940
+Restaurant Arusha|Restaurant|Carretera de Sant Vicenç, 2-10, 43700 El Vendrell|+34877660184||4.4|313|41.2161009|1.531019|4534800675525324398
+Museu Pau Casals|Museum|Av. Palfuriana, 67, 43880 Sant Salvador (El Vendrell)|+34977684276|http://www.paucasals.org/|4.6|2039|41.1835327|1.5412978|15296684815262398149
+Jané Winestore & KM1187|Wine store|N-340, km 1187, 43880 Coma-ruga (El Vendrell)|+34977681888|http://www.janewinestore.com/|4.6|1533|41.1870424|1.5148707|5371859644479020476
+Restaurant Don Vito|Italian restaurant|Av. Palfuriana, 39, 43880 Sant Salvador (El Vendrell)|+34977893667||4.5|1434|41.1840099|1.5443713|5430792307590563214
+Camping Francàs|Campground|Carrer de la Llobina, s/n, 43880 El Francàs (El Vendrell)|+34977680725|http://www.campingfrancas.net/|4.3|1110|41.1773781|1.5013269|7775719579854010650
+Karting Coma-ruga|Go-karting venue|N-340, km 1188, 43880 Coma-ruga (El Vendrell)|+34678320656|http://www.kartingcomaruga.com/|4.5|905|41.1924978|1.5260687|6155541555733474330
+Dolç o Salat?|Cafe|Plaça dels Germans Trillas, 3, 43880 Coma-ruga (El Vendrell)|||4.5|887|41.1809843|1.5241207|8814909302844738353
+Restaurant Blau Marí|Mediterranean restaurant|Avinguda de la Generalitat, 34, 43880 Coma-ruga (El Vendrell)|+34642437247|http://blaumarirestaurant.com/|4.4|801|41.1849641|1.5215394|6127774200103152517
+Diver Parc Lúdic|Adventure sports center|Av. Palfuriana, 104, 43880 Coma-ruga (El Vendrell)|+34677428625|http://www.diver.cat/|4.4|784|41.182142|1.531991|928928210696969515
+Impala by Niger|Bar & grill|Carrer dels Arcs, 19, 43880 Coma-ruga (El Vendrell)|+34631660135|https://restauranteytapas.es/|4.3|755|41.1830666|1.5223384|13674232329500041462
+Restaurant Masia Francàs|Italian restaurant|N-340, km 1186, 43880 El Vendrell|+34977680009|https://www.masiafrancas.com/|4.3|754|41.179367|1.49852|3696505378053431746
+Restaurant Cara al Mar|Mediterranean restaurant|Passeig Marítim de Masia Blanca, 1, 43880 El Francàs (El Vendrell)|+34977681551|http://www.caraalmar.cat/|4.3|694|41.178906|1.5155165|18228187637666985437
+Arte Gelateria Pizzeria Salvatore|Ice cream shop|Plaça Lluna, 43880 Coma-ruga (El Vendrell)|||4.3|690|41.1832492|1.5325068|13675313367563422067
+AccuaJet Coma-ruga|Water sports|Passeig Marítim, s/n, 43880 Coma-ruga (El Vendrell)|+34877225116|https://accuajetcomarruga.com/|5|684|41.1782652|1.526122|952359725377574265
+La Trattoria de Cal Francàs|Italian restaurant|Carrer de la Llobina, s/n, 43880 El Vendrell|+34877238998||4.3|598|41.1767373|1.5019658|18025475910300617348

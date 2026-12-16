@@ -1,3 +1,6 @@
 El Celler d'Aiguaviva|Catalonian restaurant|C. Sant Pere, 2, Aiguaviva|+34977639259|https://www.instagram.com/elcelleraiguaviva|4.0|898|41.3524406|1.5019626|14092802343288893372
 Ca la Barraca|Restaurant|C. de l'Om, la Joncosa del Montmell|+34670711254||4.4|496|41.3146222|1.4527112|4621939380031955070
 Bodega Can Marlès|Winery|Finca Can Marlès, Can Ferrer de la Cogullada|+34610209991|https://canmarles.com/|4.4|111|41.328273|1.441241|3432842459393597256
+Ayurveda Rural|Spa|Disseminat de Sansuies, 43718 El Montmell|+34670852833|https://www.ayurvedarural.com/|5|51|41.3039171|1.4821439|12134796870129076441
+Happy Dog Hotel|Pet services|Carrer Tarragona, 1, 43718 La Talaia (El Montmell)|+34647896919|http://happydoghotel.es/|5|40|41.2953746|1.4287087|2321896782486371583
+Masia Puig Adoll|Cottage|Ctra. de Can Ferrer a Aiguaviva, TV-2443, km 9,1, 43718 El Montmell|+34639331924|http://masia-puig-adoll.com/|4.8|56|41.3348443|1.4312559|243069576222290357

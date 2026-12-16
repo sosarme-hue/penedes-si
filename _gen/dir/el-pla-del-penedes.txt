@@ -6,3 +6,8 @@ Bodegas Capità Vidal|Winery|Ctra. C-15, km 21|+34938988630|http://capitavidal.c
 Alojamiento Cal Joan Marina|Hotel|Carrer Dr. Bofill, Ca l'Avi|+34650921402|https://www.caljoanmarina.com/|4.4|45|41.410094|1.7386826|5065347550932010726
 Jané Baqués|Winery|Barri El Pujolet|+34930247369||4.7|44|41.3994218|1.7086454|5542493552769050835
 Caves Canals Nadal|Winery|Carrer Ponent, 2|+34938988081|https://www.canalsnadal.com/|4.7|25|41.418236|1.710546|8000595057512638479
+Mas Palou|Vineyard|Can Cerdà de Palou, 08733 El Pla del Penedès|+34601900307|http://www.maspalou.com/|4.8|306|41.4278571|1.728132|17020387675411695165
+Forn J. Carbonell|Bakery|Carrer Barcelona, 4, 08733 El Pla del Penedès|+34938988108||4.5|101|41.4175188|1.7089363|5056097945325108085
+Casa Fontanals|Country house|Camí de Cal Fontanals, 1, 08733 El Pla del Penedès|+34687758761|https://casafontanals.com/|4.8|53|41.4092664|1.7182276|15652508852906178777
+Ca la Paula|Guest house|Carrer Ponent, 10, 08733 El Pla del Penedès|+34938988039|http://www.calapaula.cat/|4.4|37|41.41842|1.71036|16097082972771502354
+Mimar Perruqueria|Hair salon|Carrer Barcelona, 2, local 2, 08733 El Pla del Penedès|+34931312600||4.7|26|41.4176499|1.7089865|7981323084176973868

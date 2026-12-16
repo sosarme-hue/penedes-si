@@ -3,3 +3,8 @@ La Serreta|Restaurant|Camí la Serreta, s/n, Sant Miquel d'Olèrdola|+3469636365
 Finca Viladellops|Winery|Carrer Principal, 7, Viladellops|+34696730799|https://www.viladellops.com/|4.8|441|41.3064126|1.7367178|4364377975744249343
 Can Virgili|Winery|Masia Farreny, s/n, Sant Miquel d'Olèrdola|+34685987759|http://www.can-virgili.com/|4.4|34|41.3243112|1.7303154|14072930155785486184
 Casa Montserrat Ruralvilla|Cottage|Carrer la Plana Rodona, 8, Sant Miquel d'Olèrdola|+34640165729|http://ruralvilla.es/|4.6|9|41.320728|1.720993|12842202666608105772
+Restaurante Bar La Andaluza|Tapas bar|Pl. Syrah, s/n, Moja|+34931351869||4.3|230|41.332639|1.6829313|13550031407650699811
+Pàdel Center Penedès|Sports club|C. Sumoi, 16, Moja|+34932780977|https://padelpenedes.com|4.5|144|41.3307709|1.6861488|13872581513325523453
+No Te Va A Gustar|Pizza restaurant|C. de Sant Feliu de Llobregat, 244, Can Trabal|+34627010634||4.4|833|41.3187782|1.7573795|7725726917647760892
+El Jardí dels Ocells|Park|Av. la Carrerada, s/n, Moja|+34693009949|https://www.eljardidelsocells.com/|4.3|611|41.3179636|1.7010461|9719309209913118454
+Masia del Parc Segarrulls|Catalonian restaurant|Ctra. del Castell d'Olèrdola, km 1|+34938903799||4.2|585|41.3084934|1.7174948|8689815036441269768

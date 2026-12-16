@@ -1,3 +1,6 @@
 Le Borinot|Mediterranean restaurant|Av. de l'Alt Penedès, s/n|+34613318655||4.5|407|41.402988|1.69987|6515319794511397742
 Giró del Gorner|Winery|Finca Giró del Gorner|+34938988032|http://www.girodelgorner.com/|4.9|143|41.401342|1.719295|6023074434677679656
 Mas Codina|Winery|Ctra. de Puigdàlber a Can Cartró, km 1,5|+34938988166|http://www.mascodina.com/|4.7|49|41.4015376|1.7207668|710170407729463882
+Celma Motors|Auto repair shop|Carrer del Pla, local 7, 08797 Puigdàlber|+34938988033|https://celmamotors.cat/|4.7|42|41.404812|1.701668|9079062802158889589
+Especialitats M. Masdeu|Shop|Camí de Bellavista, 08797 Puigdàlber|+34938988142|http://www.masdeu.net/|4.4|36|41.405544|1.695023|11471560424762952693
+Can Ferran|Cottage|Plaça Sant Andreu, 6, 08797 Puigdàlber|+34667228450|http://canferran.cat/|4.6|32|41.40561|1.69971|15395938034839017715

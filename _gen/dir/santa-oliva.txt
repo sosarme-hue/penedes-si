@@ -1,1 +1,12 @@
 La Industrial|Restaurant|Ronda de l'Albornar, 5|+34679141541|https://laindustrial.restaurant/|4.3|991|41.2695059|1.5194687|6666609011668618654
+Calsots.com|Farm shop|Pol. Ind., Carrer Tarragonès, 43710 Santa Oliva|+34692569909|https://www.calsots.com/|4.8|1093|41.2384768|1.5464245|14175289871541014542
+Desguace Vélez Petit|Auto parts store|Carrer de Mossèn Antoni Paradís, 18, 43710 Santa Oliva|+34977679737|https://www.velezpetit.es/|4.9|409|41.2522788|1.5477211|12781839003855253369
+Tot Diver Parc|Amusement park|Carrer Garraf, 43715 Santa Oliva|+34655925523||4.3|386|41.2400189|1.5476282|13398685542488151945
+NC Automòbils|Car dealer|Carrer Baix Penedès, 22, 43710 Santa Oliva|+34610402327|http://www.ncautomobils.es/|4.5|248|41.2382|1.54517|4260360329029619094
+El Cafè|Cafe|Avinguda Verge del Remei, 7, 43710 Santa Oliva|+34977421600||4.4|237|41.2515553|1.5490858|13462528717674429309
+J.P. Santa Oliva|Hardware store|Ctra. TP-2125 Santa Oliva-El Vendrell, km 2, 43710 Santa Oliva|+34977665949||4.3|195|41.2405281|1.5461112|1235555145598309951
+Punto Pàdel|Sports club|Pol. Ind. Molí d'en Serra, Carrer Baix Penedès, 35, 43715 Santa Oliva|+34605285368||4.4|183|41.2395637|1.5455781|15551747230193758608
+Pastisseria Santa Oliva|Pastry shop|Carrer de Mossèn Antoni Paradís, 43710 Santa Oliva|+34977679764||4.6|156|41.2521563|1.5489978|8939185455616681413
+Araceli Esteticista|Beauty salon|Avinguda Verge del Remei, 51, 43710 Santa Oliva|+34977679202||4.8|97|41.25185|1.55121|16198477891576409032
+Bodega Finca Mas Perdut|Winery|Masia Mas Perdut, s/n, 43710 Santa Oliva|+34616190877|http://www.fincamasperdut.com/|5|95|41.24031|1.551903|17463545814791774565
+El Racó de l'Anna|Snack bar|Carrer de Mossèn Josep Maria Jané, 30, 43710 Santa Oliva|+34977679372||4.9|86|41.252848|1.5516808|7229944486339862007

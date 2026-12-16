@@ -2,3 +2,16 @@ Restaurant Ull de Llebre|Mediterranean restaurant|Carrer Santa Cristina, 15|+349
 Mas Les Planes|Mediterranean restaurant|Carrer la Vinya, s/n, Pol. Ind. Les Planes Baixes|+34678838787||4.4|412|41.2767562|1.5056856|15263297005964802137
 El Castell Restaurant|Grill|Avinguda de la Miralba, Castell de la Bisbal|+34640319395||4.0|345|41.2617548|1.494242|10762117623783691283
 Autocton Celler - Masia Mas Vilella|Winery|Camí del Cementiri, s/n|+34672432691|https://autoctonceller.com/|4.1|10|41.2874196|1.498443|16591807485086017117
+El Racó de la Pedra|Pizza restaurant|Carrer Montserrat, 1, 43717 La Bisbal del Penedès|+34977688226||4.3|508|41.2799427|1.4880825|903808430169909250
+Mas Llagostera|Cottage|T-240, km 0,5, 43717 La Bisbal del Penedès|+34635556955|http://www.masllagostera.com/|4.6|252|41.2729683|1.4636812|7849897695115941991
+Torclum, oli d'oliva verge extra|Farm shop|Plaça Pau Casals, 5, 43717 La Bisbal del Penedès|+34620148362|https://torclum.com/|4.9|192|41.2800007|1.4872271|13298133515211223813
+Bar-xurreria Bonamasa|Bar|Av. de la Generalitat, 25, 43717 La Bisbal del Penedès|||4.2|169|41.2779442|1.4916827|5417377335191672624
+Bar La Riba|Tapas bar|Carrer Pare Junqué, 7, 43717 La Bisbal del Penedès|+34626243684||4.3|167|41.2813969|1.4843006|4474412152567889429
+MaGo Pastisseria|Pastry shop|Carrer Major, 51, 43717 La Bisbal del Penedès|+34877913636||4.8|67|41.2794927|1.4886769|3625458467004935880
+Auto Bisbal|Auto repair shop|Carrer Balmes, 2, 43717 La Bisbal del Penedès|+34977688326||4.8|63|41.2818172|1.4871898|14820624737855079898
+Supermercat Jaume|Supermarket|Carrer Major, 46, 43717 La Bisbal del Penedès|+34977688597||4.4|59|41.2795912|1.4883392|12049503867301267600
+Forn de Pa Vila|Bakery|Plaça Major, 7, 43717 La Bisbal del Penedès|+34977688662||4.2|47|41.2814759|1.4872178|8267783072940780187
+Perruqueria Yolanda|Hair salon|Carrer Sant Pere, 16, 43717 La Bisbal del Penedès|+34671032001||5|35|41.27866|1.49001|4026134471035140908
+Mi Ser Bienestar Natural|Yoga studio|Carrer General Manso, 4, 43717 La Bisbal del Penedès||http://www.miserbienestarnatural.com/|5|26|41.28098|1.48586|6919976667699637446
+Local Esplai Raquel i Sheila|Cafe|Avinguda de l'Esplai, 50-55, 43717 La Bisbal del Penedès|+34722717527||4.2|218|41.2618255|1.4615248|12061556709410295996
+Local social Can Gordei|Tapas bar|Av. de Can Gordei, 25 bis, 43717 Can Gordei (La Bisbal del Penedès)|||4.2|123|41.2637741|1.4746681|18007977052708049349

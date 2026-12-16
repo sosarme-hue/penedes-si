@@ -1,1 +1,6 @@
 Restaurant Mesón El Gallo|Restaurant|Carrer Tarragona, 2|+34665321921||4.1|550|41.2860641|1.5609059|9909718901598305216
+Restaurant Fonda Sport|Restaurant|Carrer Prat de la Riba, 14, 43713 Sant Jaume dels Domenys|+34977677188|https://www.fondasport.net/|4.4|695|41.300106|1.5593737|2425181250219318948
+Cal Polinari, Mas de Vins|Wine bar|Carrer Rovira, 55, 43713 Sant Jaume dels Domenys|+34644055264|http://www.masdevins.com/|4.6|355|41.3002187|1.574117|9162036864574344107
+Masia Vallfort|Country house|Carrer la Pujada, s/n, 43713 Sant Jaume dels Domenys|+34640904498|https://vallfort.com/|4.9|318|41.3010038|1.5844645|10063818474998981709
+Societat del Papiolet|Catalonian restaurant|Carrer d'en Benet Jané, 28, 43713 El Papiolet (Sant Jaume dels Domenys)|+34636312557||4.2|300|41.2819499|1.5287589|17306140369084230923
+Els Quatre|Bar & grill|Carrer Prat de la Riba, 11, 43713 Sant Jaume dels Domenys|+34609304093||4.5|191|41.30059|1.55915|2813746975079014353

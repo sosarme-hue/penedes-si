@@ -7,3 +7,12 @@ Cafeteria Restaurant Isaac's|Restaurant|Carrer de M. Segimon Tomeu, 2|+346525496
 Vinestar|Winery|Torrelavit|+34661379290|http://www.vinestarwine.com/|5.0|46|41.433193|1.7395094|16315509839964055696
 Molí Parellada|Winery|Molí Parellada, s/n|+34937431718|http://www.moliparellada.com/|4.9|35|41.4422762|1.7386116|4553154148666959624
 Celler Pardas|Winery|Masia Can Comas, 2|+34938995005|http://www.cellerpardas.com/|4.8|25|41.44916|1.71606|13473684667568009811
+Bar Braseria Bell Penedès|Spanish restaurant|08775 Torrelavit|+34938988096||4.8|31|41.4311197|1.6805858|5680810307080206564
+Cal Camilo|Bakery|Carrer Major, 5, 08775 Torrelavit|+34938995105||4.8|146|41.4470637|1.7270731|12858708811874808558
+El Molí Blanc|Country house|Molí Blanc, 08775 Torrelavit|+34671643132|https://elmoliblanc.com/|4.8|117|41.4474798|1.7199355|5059294425116157107
+Molí Xic|Art center|Edifici Papereria Creix, 1, 08775 Torrelavit|+34632387548|http://www.molixic.art/|4.8|85|41.4492236|1.7143762|2010856115434685571
+Restaurant Cal Tresó|Mediterranean restaurant|Carrer de Rosa Mestres, 14, 08775 Torrelavit|+34938995872|http://caltreso.com/|4.4|397|41.4438878|1.734809|4231035474517616684
+Bar Restaurant El Forn d'en Pep|Restaurant|Carrer del Molí, 52, 08775 Torrelavit|+34680796888||4.3|78|41.4479416|1.7310793|6013792816802053728
+Vins i caves Joan Segura Pujadas|Wine store|Carrer de Joan i Jaume Ràfols, 4, 08775 Torrelavit|+34609025994|https://joansegura.cat/|4.8|48|41.4445998|1.7333361|18036909454609037720
+Auto Vernet|Auto repair shop|Ctra. Sant Sadurní, km 13,9, 08775 Torrelavit|+34938997167||4.8|45|41.4412975|1.7287421|2582156319840054692
+La Botigueta del Mig|Shop|Carrer Major, 8, 08775 Torrelavit|+34938997858||4.6|34|41.447122|1.7279997|1898938019874709215

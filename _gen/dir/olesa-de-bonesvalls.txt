@@ -1,3 +1,12 @@
 Bar El Punt d'Olesa|Restaurant|Carretera BV-2411|+34636763893||4.4|531|41.3466614|1.8468787|11817499737028636791
 Casa Ionita Restaurant|Mediterranean restaurant|Plaça de la Vila|+34934277796||4.3|199|41.3520394|1.8509039|9723018925076473629
 Celler Avenc del Garraf|Winery|Ctra. de Gavà a Avinyonet, km 18,7|+34627176388|http://avencdelgarraf.com/|4.8|30|41.3456172|1.8441481|18077345969941907569
+Can Joan, La Curva Màgica|Catalonian restaurant|Carretera de Gavà a Avinyó Nou, 08795 Olesa de Bonesvalls|+34938984088||4.3|1972|41.3492373|1.8345921|9581701672101171665
+Restaurant El Celler|Catalonian restaurant|Carrer Fitó, 20, 08795 Olesa de Bonesvalls|+34667564577||4.4|575|41.3431628|1.8416656|6052538602990228824
+Restaurant La Costa|Catalonian restaurant|Carrer Can Costa, 4, 08795 Olesa de Bonesvalls|+34938984036||4.3|476|41.3499412|1.8462064|5713137015082563143
+Barbacoa Pla de la Creu|Picnic ground|BV-2411, km 17,5, 08795 Olesa de Bonesvalls|+34686342959|http://www.barbacoapladelacreu.com/|4.3|466|41.346993|1.8565847|15386780408929972787
+Forn de Pa La Penya|Bakery|Carrer l'Antiga, 5, 08795 Olesa de Bonesvalls|+34938984031|http://www.fornlapenya.cat/|4.5|181|41.3523355|1.8506868|3507541966024939489
+Maset del Garraf|Country house|Ctra. BV-2411, km 20,3, 08795 Olesa de Bonesvalls|+34647291775|https://www.elmasetdelgarraf.es/|4.6|100|41.3469059|1.83434|14841676862045068204
+Casa Rural Can Bicicleta|Cottage|Carrer Pont de l'Hospital, 1 B, 08795 Olesa de Bonesvalls|+34699511149|http://canbicicleta.com/|4.9|45|41.3463773|1.8458339|11688549252193515826
+Carnisseria Conxi|Butcher shop|Passatge Santa Anna, 19, 08795 Olesa de Bonesvalls|+34653424685||4.9|33|41.3535745|1.850206|17880857208779559066
+Masia Can Tutusaus, Celler VallDolina|Winery|Can Tutusaus, Plaça de la Creu, 1, 08795 Olesa de Bonesvalls|+34938984181|http://www.valldolina.com/|4.7|32|41.3526293|1.8500096|8057570682448135725

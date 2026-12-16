@@ -4,3 +4,5 @@ Jovani Vins|Winery|La Conillera Gran, 1|+34938919735|https://cavajovani.com/|4.9
 Cava Vila Morgades - Cal Vila|Winery|Carretera BV-2128, km 2,5|+34627111014|http://vilamorgades.es/|5.0|79|41.3424709|1.6245058|859704580887304611
 Cavas Mont Marçal|Winery|Carrer Maset dels Cosins, 58|+34938918281|https://www.mont-marcal.com/|4.5|46|41.31503|1.60021|16513805252849656450
 Terra de Marca|Winery|Carrer del Mediterrani, 16, La Múnia|+34688225217|http://terrademarca.com/|5.0|11|41.325465|1.617716|1668512433454654141
+Cal Padrí|Mediterranean restaurant|Masia Cal Gori, Cases Noves de Cal Marquès, 08732 La Múnia (Castellví de la Marca)|+34938918268|http://www.calpadri.com/|4.3|1041|41.319608|1.6004139|11681179955910511
+Bar Molt Nostre (Societat de Castellví)|Bar & grill|Barri Masets Cosins, 17, 08732 Castellví de la Marca|+34640532025||4.6|187|41.3331413|1.5936786|13915797116891659146

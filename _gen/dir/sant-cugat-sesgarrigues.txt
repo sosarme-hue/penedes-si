@@ -1,3 +1,6 @@
 Masia de la Torre del Gall|Restaurant|Carrer de la Rasa de la Torre del Gall, s/n|+34938992003|https://www.latorredelgall.com/|4.6|573|41.3661441|1.7497069|13582038012607898575
 L'Agrobotiga|Bar|Carrer Montserrat, 3|+34696993315|https://agrosantcugat.cat/|4.4|183|41.364753|1.752596|11194416788869877150
 Elyssia by Freixenet|Winery|Carrer de la Torre del Gall, s/n|+34938917090|https://elyssiabyfreixenet.com/|4.6|27|41.3689816|1.7483916|16594629361436431912
+Restaurant Sesgarrigues|Bar & grill|N-340, km 1217,8|+34653267912||4.2|455|41.3605001|1.766104|2006588203774512826
+Quadest|Auto parts store|Av. de Barcelona, 2 B|+34644308777|https://quadest.net/|4.8|410|41.3605913|1.7645701|13061668201684891124
+Bosch Marín|Home goods store|Pol. Ind. La Masia, Av. de Barcelona, nau 10|+34938970888|https://www.boschmarin.com/|4.6|247|41.3604736|1.7636291|13067429330198175722

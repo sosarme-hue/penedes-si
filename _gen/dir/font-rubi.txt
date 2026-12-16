@@ -8,3 +8,10 @@ Rexach Baqués|Winery|Carrer de Santa Maria, 12, Guardiola de Font-rubí|+349389
 Cava Martín Soler|Winery|Finca La Serra, Sabanell|+34938988220|https://www.cavamartinsoler.com/|4.9|34|41.4106328|1.6917551|5348459385221507431
 Cavas Ferret|Winery|Avinguda de Catalunya, 36, Guardiola de Font-rubí|+34661269273|http://cavaferret.com/|4.7|19|41.415129|1.6502191|1314753486299889906
 Cava Josep Mª Ferret Guasch|Winery|Carretera de l'Alzinar|+34938979037|http://www.ferretguasch.com/|4.8|16|41.4340319|1.6394156|11886927161661037963
+Can Güell|Catalonian restaurant|Avinguda de Catalunya, 11, 08736 Guardiola de Font-rubí|+34938979157|https://sites.google.com/view/restaurantecangell/inicio|4.3|419|41.4133849|1.6506187|8311040325499847458
+Xarcuteria Cal Serra|Butcher shop|Avinguda de Catalunya, 43, 08736 Guardiola de Font-rubí|+34938979125||4.8|75|41.4145013|1.6504534|8669173857271008166
+Molí d'Oli Josep Lluch|Farm shop|Carrer de Santa Maria, 30, 08736 Guardiola de Font-rubí|+34938979178|http://familialluch.cat/|4.5|65|41.4163345|1.6529898|15604403101356521865
+Molí Ca la Madrona|Farm shop|Camí de les Casetes d'en Raspall, 2, 08736 Font-rubí|+34938988188|http://www.calamadrona.com/|4.8|30|41.4289892|1.6756731|14553184211795118205
+Montrubí|Winery|08736 L'Avellà (Font-rubí)|+34936065696|http://www.montrubi.com/|4.7|434|41.4421166|1.6087976|5344716598921073946
+Centre d'Equitació Penedès|Sports club|Ctra. BP-2126, km 16,8, Barri Sabanell, 08736 Font-rubí|+34667572697||4.8|76|41.4135704|1.6902211|2624475943762932070
+Casa de colònies L'Illot Gran|Hostel|Carrer Pujols, 08736 Font-rubí|+34938787587||4.4|67|41.387207|1.7033499|9264304732255534893

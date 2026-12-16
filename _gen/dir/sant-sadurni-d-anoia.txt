@@ -27,3 +27,21 @@ Gramona|Winery|Carrer de la Indústria, 36|+34938910113|https://www.gramona.com/
 Cavas Ventura Soler|Winery|Cinturó de circumval·lació, km 0,5|+34938183003|http://venturasoler.com/|4.7|292|41.423787|1.800698|14908936883707388868
 Pere Ventura|Winery|C-243a, km 0,4|+34938913422|http://www.pereventuragroup.com/|4.7|291|41.4203388|1.7786139|2654434275506396469
 Cal Feru eno·botiga|Wine store|Carrer de la Diputació, 51|+34938910163|http://www.calferu.com/|4.8|417|41.4221898|1.7906315|16016127564210086521
+Restaurant Masia Canals & Munné|Catalonian restaurant|Pl. de Pau Casals, 6|+34938910318|http://www.canalsimunne.com/|4.7|6274|41.4247932|1.7818817|10418220757435169806
+Simón Coll Chocolate Space|Chocolate shop|C. de Sant Pere, 37|+34938911095|http://www.simoncoll.com/|4.6|4985|41.4250195|1.7881336|12473726867712765830
+Arcanum Escape Room|Escape room center|Pg. de Can Ferrer del Mas, 24-26|+34651429133|http://www.fearfactoryexp.com/|4.9|849|41.4304319|1.7856109|13252434881082601776
+Ca l'Arseni|Bakery|C. Pi i Margall, 16|+34938910407|http://www.calarseni.com/|4.2|786|41.4246961|1.7829564|3816135140066523359
+La Botiga del Xavi|Pet store|C. Tinent Coronel Sagués, 6|+34933805889|http://www.labotigadelxavi.es/|4.3|657|41.4257098|1.7832486|5427789438462468350
+West Dallas Pizzeria|Pizza restaurant|Pl. Joan Casanovas, 1|+34938267145|https://westdallaspizzeria.com/|4.2|626|41.4298524|1.7896963|709522725132760373
+Tastet|Catalonian restaurant|Ctra. de Sant Quintí, 28|+34938914604|https://www.tastetrestaurant.es/|4.4|549|41.4290695|1.778938|11945752730612236828
+Optimus Robert Cardús|Hardware store|Rbla. de la Generalitat, 30-32|+34938911648|http://www.optimusweb.es/|4.3|365|41.4253756|1.7838146|11849707489991728093
+Cafeteria Marisa|Cafe|C. Joan Armengol, 1|+34629543614||4.5|361|41.4225931|1.7816903|11231639498802467491
+L'Exprés Gat Cendrer|Cafe|C. Alacant, 19|+34938910167||4.5|342|41.4309703|1.7843918|7400857799621924408
+Bar Oriol|Bar|Rbla. de la Generalitat, 42|+34938183835||4.3|331|41.4260305|1.784993|7059663214258555787
+Cava Jaume Giró i Giró|Cava winery|C. Montaner i Oller, 5|+34938910165|http://www.cavagiro.com/|4.7|278|41.4251404|1.7903662|6294257254492651527
+Bar David|Bar|C. de Montserrat, 15|+34930252684||4.5|253|41.4245229|1.7850402|6380138041015152095
+L'Enoteca Sant Sadurní|Wine bar|C. Dr. Escayola, 13|+34605725835||4.3|252|41.4240628|1.7856946|16772786462053135511
+Llibreria Jepi|Bookstore|Pl. de Pau Casals, 16|+34938912357|https://www.llibreriajepi.com/|4.6|244|41.4248544|1.7823937|13188007388120756786
+Celler Kripta|Winery|La Serra, s/n|+34938911173|http://www.cellerkripta.com/|4.7|240|41.435471|1.765451|14289640444443447151
+Stress & Adrenalina|Tour operator|Masia Prunamala|+34619413175|http://stressadrenalina.com/|4.9|446|41.4252113|1.7693067|9198169892326537696
+Vins El Cep|Winery|Can Llopart de les Alzines, 08770 Espiells (Sant Sadurní d'Anoia)|+34607493353|https://www.vinselcep.com/|4.9|127|41.4540142|1.807442|1235362207851064292

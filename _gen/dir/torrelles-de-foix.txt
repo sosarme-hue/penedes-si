@@ -2,3 +2,17 @@ Bar Restaurant Cal Torrents Xic|Restaurant|Carretera BV-2122, 17|+34938971787||4
 El Castell Hotel Rural|Hotel|Plaça de les Moreres, 10|+34609668322|http://www.elcastell.com.es/|4.7|111|41.3879851|1.5684835|13634794410536367364
 Can Cruset Agroturisme|Cottage|Masia Can Cruset de Greansola|+34687819608|http://www.cancruset.cat/|4.7|66|41.4059729|1.5986202|10258751454173633207
 Arianella B&B Penedès|Guest house|Avinguda Can Coral, s/n|+34670068395|http://www.arianella.com/|4.7|23|41.4005801|1.5762139|2672571154431041142
+Alaya Retreat Centre|Country house|Camí de Mas Bertran, Cal Pau Cruset|+34619134814|https://www.alayaretreatcentre.com/|4.3|155|41.4023639|1.6056621|15373205598439278789
+Soul Farm Mas Els Igols|Country house|Camí la Verna, s/n|||4.8|58|41.3897327|1.590141|17696600066018800061
+Can Pardo|Pastry shop|Carrera Pontons, 5, 08737 Torrelles de Foix|+34938971102||4.5|359|41.3868316|1.5739623|5208562122212440847
+La Nova Cantonada|Tapas bar|El Raval, 61, 08737 Torrelles de Foix|||4.2|313|41.3874517|1.5715226|9076243444687517677
+Centre Veterinari del Foix|Veterinarian|Carrera Pontons, 1, Local 3, 08737 Torrelles de Foix|+34938971999|https://www.veterinaridelfoix.com/|4.5|264|41.386444|1.57518|9269643537105790766
+Materials de construcció Miquel Bau|Hardware store|BV-2122, 1, 08737 Torrelles de Foix|+34938972083||4.7|202|41.383564|1.5822458|12068629991956457202
+Casa Rural Ca La Laia|Cottage|Carrer del Nord, 6, 08737 Torrelles de Foix|+34646455445|https://www.calalaia.com/|4.6|138|41.3887939|1.5693967|13002186531494155615
+Can Japet casa rural|Cottage|Carrer de Sant Quintí, 7, 08737 Torrelles de Foix|+34610065607|http://www.canjapet.com/|4.5|97|41.38858|1.56974|4856932573395479082
+Làctics Foix|Health food store|El Raval, 75, 08737 Torrelles de Foix|+34938972191||4.5|68|41.3869846|1.5726469|17623639140110963760
+Mas Aixola|Cottage|Mas Aixola s/n, 08737 Torrelles de Foix|+34659514160|http://www.masaixola.com/|4.5|64|41.407466|1.574488|17403561952806559393
+Ca La Sònia, Espai Terapèutic Natural|Massage therapist|Carrer de Sant Isidre, 72, 08737 Torrelles de Foix|+34666050509||5|61|41.3878047|1.5707748|10715414764817552206
+Perruqueria Estètica Mari|Hair salon|Carrera Pontons, 7, 08737 Torrelles de Foix|+34687280053||4.7|51|41.3870081|1.5733197|17023386683638481806
+Serpecar|Auto repair shop|BV-2122, 1, 08737 Torrelles de Foix|+34933306599||4.7|49|41.3864789|1.5750424|3560264883448351989
+Supermercat Coviran|Supermarket|Carrera Pontons, 3, 08737 Torrelles de Foix|+34938972128||4.2|49|41.3866175|1.5746934|5191110768650908857

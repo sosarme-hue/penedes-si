@@ -1,2 +1,9 @@
 Gabernet Slowbar|Restaurant|Avinguda U, 32|+34620359674||4.9|109|41.3709794|1.6890725|6198844509323771141
 Freixedas Vinícola|Winery|Carrer Cinc, 6|+34938920182|http://www.freixedas.com/|4.6|14|41.3708332|1.6907355|5713778605309607168
+Pàdel Les Cabanyes|Sports club|Carrer Trenta-dos, 23, 08794 Les Cabanyes|+34601907661|http://padelindoorcabanyes.com/|4.7|253|41.3707618|1.6938005|16801924775440143961
+Remolques Comanche|Camping store|Carrer Sis, 9, 08794 Les Cabanyes|+34938921045|https://www.rcomanche.com/|4.3|84|41.3705759|1.690177|11795752061627283797
+Coviran Les Cabanyes|Supermarket|Carrer Cinc, 8, 08794 Les Cabanyes|+34931312519||4.3|51|41.36876|1.69172|10159351286865306637
+Cal Roc|Bakery|Avinguda U, 36, 08794 Les Cabanyes|+34938921868||4.6|35|41.3711177|1.688879|10198738597884512934
+Comercial Gallego Puig|Farm shop|Carrer Deu, 59, 08794 Les Cabanyes|+34938923954||4.4|17|41.3753614|1.690838|2059972553056308080
+Celler Mas Gomà|Wine cellar|Carrer del Bisbe Torras i Bages, 21, 08794 Les Cabanyes|+34931312101|http://www.masgoma1724.com/|5|14|41.37181|1.68938|5180124091095709984
+Farmàcia Yolanda Garcia|Pharmacy|Avinguda U, 26, 08794 Les Cabanyes|+34938181495|https://www.farmacialescabanyes.com/|4.7|13|41.37081|1.68915|3171241072473977170

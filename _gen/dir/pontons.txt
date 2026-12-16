@@ -1,2 +1,11 @@
 Cavas Xamós|Winery|Can Tutusaus, 52|+34675376367|http://www.xamos.es/|4.9|18|41.4020813|1.53413|10648905071226663558
 Cava Dogma|Winery|Can Tutusaus, 51|+34679830201|http://www.cavadogma.com/|4.6|12|41.40274|1.5345|12577892974599952750
+Restaurant El Papà|Mediterranean restaurant|Carrer del Sol, 32, 08738 Pontons|+34676480077|https://elmolidepontons.com/|4.6|635|41.4137838|1.514187|5475180083865048347
+El Molí de Pontons, hotel rural|Hotel|Carrer de Dalt, 8, 08738 Pontons|+34676480077|https://elmolidepontons.com/|4.7|324|41.4142269|1.5141755|7219369532832060120
+Restaurant Casa Xamós|Restaurant|Can Tutusaus, 51, 08738 Pontons|+34602635994|https://casaxamos.com/|4.9|302|41.4021545|1.5342236|3304102977639633374
+Bar Xaloc|Bar|La Placeta, 3, 08738 Pontons|||4.4|154|41.4152582|1.5162208|13901336337744252464
+Forn de pa, carns i queviures Chust|Butcher shop|Ctra. Vilafranca, 10, 08738 Pontons|+34938987845||4.6|143|41.4149622|1.5174919|5049738542597092148
+Casa rural Cervesera Les Canyes|Cottage|Carrer Mas Fonoll, 1, 08738 Pontons|+34675190622||4.9|100|41.4139504|1.5150661|6622395185247072008
+Can Pavet, La Cova|Guest house|Plaça La Placeta, 5, 08738 Pontons|+34938987312||4.5|83|41.4153082|1.5161364|271343606779135260
+Masia Spa Can Pascol|Cottage|Masia Can Pascol, 28, 08738 Pontons|+34618316394|http://masiacanpascol.com/|4.7|65|41.4212712|1.529711|16110595984468804460
+Masia Sapera|Country house|Camí a Pla de Manlleu, s/n, 08738 Pontons|+34650508124|http://www.masiasapera.com/|4.9|54|41.393446|1.5208971|1629719787196905035

@@ -61,13 +61,19 @@ def agenda(slug):
         a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
         out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
     return ''.join(out)
+def ext_btn(T_):
+    x=T_.get('ext')
+    if not x: return ''
+    return (f'<p><a class="extcta" href="{E(x["url"],quote=True)}" rel="noopener"><span data-t="{tr("Guía completa en","Guia completa a","Full guide at")}"></span> <b>{E(x["label"])}</b> →</a></p>')
 def ext_html(T_):
     x=T_.get('ext')
     if not x: return ''
-    s=T_['slug']; f=T_['sights'][0]
-    return (f'<section class="wrap" id="guia"><div class="tag" data-t="{tr("Guía propia","Guia pròpia","Dedicated guide")}"></div><h2 data-t="{tr(T_["name"]+" tiene su propia guía",T_["name"]+" té la seva pròpia guia",T_["name"]+" has its own guide")}"></h2>'
-            f'<figure class="sight extg"><a href="{E(x["url"],quote=True)}" rel="noopener"><img src="/img/{s}/{f["key"]}.jpg" alt="" loading="lazy" width="1200" height="700"></a><figcaption><h4 data-t="{T(f["name"])}"></h4><p data-t="{T(x["d"])}"></p>'
-            f'<p><a class="pill" href="{E(x["url"],quote=True)}" rel="noopener">{E(x["label"])} →</a></p></figcaption></figure></section>')
+    s=T_['slug']; f=T_['sights'][0]; u=E(x["url"],quote=True); n=T_["name"]
+    return (f'<section class="wrap" id="guia"><a class="extban" href="{u}" rel="noopener" style="background-image:linear-gradient(90deg,#2a1424f2 0%,#2a1424c4 48%,#2a142433 100%),url(/img/{s}/{f["key"]}.jpg)"><div class="in">'
+            f'<div class="tag" data-t="{tr("Guía propia","Guia pròpia","Dedicated guide")}"></div>'
+            f'<h2 data-t="{tr("Toda la información de "+n+" está en","Tota la informació de "+n+" és a","Everything about "+n+" is on")}"></h2>'
+            f'<div class="dom">{E(x["label"])}</div><p data-t="{T(x["d"])}"></p>'
+            f'<span class="btn"><span data-t="{tr("Abrir la guía","Obrir la guia","Open the guide")}"></span> {E(x["label"])} →</span></div></a></section>')
 CSS=open(f'{GEN}/town.css').read()+open(f'{GEN}/dir.css').read()
 def page(T_):
     s=T_['slug']; base=TOWNS[T_.get('key',T_['name'])]; coast=base['coast']; img=json.load(open(f'{GEN}/towns/{s}.img.json'))
@@ -86,7 +92,7 @@ def page(T_):
 <main><div class="hero" style="background-image:linear-gradient(90deg,#2a1424cc,#2a142455 55%,#0000),url(/img/{s}/hero.jpg)"><div class="wrap">
 <img class="logo" src="/{s}/logo.svg" alt="{E(T_["name"])} Sí" width="300" height="52">
 <div class="tag"><a href="/" data-t="Penedès|Penedès|Penedès"></a> / <span data-t="{tr("Alt Penedès","Alt Penedès","Alt Penedès") if base.get("alt") else tr("Baix Penedès","Baix Penedès","Baix Penedès")}"></span></div>
-<h1>{E(T_["name"])}</h1><p data-t="{T(T_["intro"])}"></p></div></div>
+<h1>{E(T_["name"])}</h1><p data-t="{T(T_["intro"])}"></p>{ext_btn(T_)}</div></div>
 <section class="wrap two"><div><div class="tag" data-t="Breve historia|Breu història|A short history"></div><h2 data-t="{tr("Un poco de historia","Una mica d’història","A little history")}"></h2></div><p class="lead" data-t="{T(T_["hist"])}"></p></section>
 {ext_html(T_)}<section class="wrap" id="ver"><div class="tag" data-t="Imprescindibles|Imprescindibles|Must-sees"></div><h2 data-t="{tr("Qué ver en "+T_["name"],"Què veure a "+T_["name"],"What to see in "+T_["name"])}"></h2><div class="sights">{sights}</div></section>
 <section class="band" id="comer"><div class="wrap"><div class="tag" data-t="Los mejor valorados|Els més ben valorats|Top rated"></div><h2 data-t="Dónde comer|On menjar|Where to eat"></h2><div class="list">{"".join(biz(x) for x in T_["rest"])}</div></div></section>

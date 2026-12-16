@@ -13,7 +13,7 @@
     "lon": "1.7042708604"
    },
    {
-    "n": "Farmàcia M. A./Balada Pedrerol, Laura I Josep Ramon Pedrerol Gallego",
+    "n": "Farmàcia M. A. Pedrerol Gallego i Laura I Josep Ramon Balada Pedrerol",
     "t": "Farmàcia",
     "a": "Carrer Parellada, 39",
     "cp": "08720",
@@ -40,7 +40,7 @@
     "lon": "1.697255348"
    },
    {
-    "n": "Farmàcia Manuela/Font Olive, Monica/Font Olive,Gemma Olive Batllori",
+    "n": "Farmàcia Manuela Olive Batllori i Monica Font Olive i Gemma Font Olive",
     "t": "Farmàcia",
     "a": "Carrer Sant Sadurni D'anoia, 60",
     "cp": "08720",
@@ -58,7 +58,7 @@
     "lon": "1.702205241"
    },
    {
-    "n": "Farmàcia Susana/Lopez Sanchez, Mercedes Valderrama Vila",
+    "n": "Farmàcia Susana Valderrama Vila i Mercedes Lopez Sanchez",
     "t": "Farmàcia",
     "a": "Carrer de L'arboç, 16",
     "cp": "08720",
@@ -139,7 +139,7 @@
   "prov": "BARCELONA",
   "farm": [
    {
-    "n": "Farmàcia José Luís/Amores Almenara, Melissa Espert Añó",
+    "n": "Farmàcia José Luís Espert Añó i Melissa Amores Almenara",
     "t": "Farmàcia",
     "a": "Ronda President Francesc Maciâ, 28-30",
     "cp": "08790",
@@ -164,7 +164,7 @@
   "prov": "BARCELONA",
   "farm": [
    {
-    "n": "Farmàcia Anna/Almirall Juves, Aina Juves Vidal",
+    "n": "Farmàcia Anna Juves Vidal i Aina Almirall Juves",
     "t": "Farmàcia",
     "a": "Carrer Sant Cristofol, 3",
     "cp": "08792",
@@ -260,7 +260,7 @@
   "prov": "BARCELONA",
   "farm": [
    {
-    "n": "Farmàcia Ramon/Gabaldon Rosell,Virgili Cerda Mota",
+    "n": "Farmàcia Ramon Cerda Mota i Virgili Gabaldon Rosell",
     "t": "Farmàcia",
     "a": "Carrer Moli, 19",
     "cp": "08795",
@@ -645,7 +645,7 @@
   "prov": "TARRAGONA",
   "farm": [
    {
-    "n": "Farmàcia Luis Miguel / Mauri Sellés, Ma. Assumpta Medrano De La Maza",
+    "n": "Farmàcia Luis Miguel Medrano De La Maza i Ma. Assumpta Mauri Sellés",
     "t": "Farmàcia",
     "a": "Carrer Sant Pere, 44-46",
     "cp": "43820",
@@ -796,7 +796,7 @@
     "lon": "1.532307495"
    },
    {
-    "n": "Farmàcia Pere/Parra Ballesta, Maria Del Carmen Parra Trillas",
+    "n": "Farmàcia Pere Parra Trillas i Maria Del Carmen Parra Ballesta",
     "t": "Farmàcia",
     "a": "Carrer Sant Xavier, 23",
     "cp": "43700",

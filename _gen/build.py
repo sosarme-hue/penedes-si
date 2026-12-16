@@ -113,6 +113,36 @@ def wwp_html(T_):
     return (f'<section class="wrap wwp" id="vino"><div class="tag" data-t="WorldWinePedia|WorldWinePedia|WorldWinePedia"></div><h2 data-t="{h2}"></h2>'
             f'<p class="lead" data-t="{tr("Historia, viñedos y vinos explicados en la enciclopedia del vino WorldWinePedia.","Història, vinyes i vins explicats a l’enciclopèdia del vi WorldWinePedia.","History, vineyards and wines explained in the WorldWinePedia wine encyclopedia.")}"></p>'
             + (f'<div class="wwg">{cards}</div>' if cards else '') + f'<div class="row">{pills}</div></section>')
+DEMO=json.load(open(f'{GEN}/data/demografia.json')) if os.path.exists(f'{GEN}/data/demografia.json') else {}
+def _n(x,l): return f'{x:,}'.replace(',', ',' if l==2 else '.')
+def _d(x,l): return (f'{x:.1f}' if l==2 else f'{x:.1f}'.replace('.',','))
+def demo_html(T_):
+    d=DEMO.get(T_.get('key',T_['name']))
+    if not d: return ''
+    n=T_['name']; P=DEMO['_penedes']
+    def tile(v,lab): return f'<div class="dt"><b data-t="{v}"></b><span data-t="{lab}"></span></div>'
+    ch=round(100*(d['pop']-d['p2015'])/d['p2015'],1) if d.get('p2015') else None
+    tiles=tile(tr(_n(d['pop'],0),_n(d['pop'],1),_n(d['pop'],2)),tr("habitantes (padrón 2025)","habitants (padró 2025)","inhabitants (2025 register)"))
+    if ch is not None:
+        sg='+' if ch>=0 else '−'; a=abs(ch)
+        tiles+=tile(tr(sg+_d(a,0)+' %',sg+_d(a,1)+' %',sg+_d(a,2)+'%'),tr("en los últimos 10 años","en els darrers 10 anys","over the last 10 years"))
+    if d.get('area'):
+        tiles+=tile(tr(_d(d['area'],0)+' km²',_d(d['area'],1)+' km²',_d(d['area'],2)+' km²'),tr("de superficie","de superfície","area"))
+        tiles+=tile(tr(_n(d['dens'],0),_n(d['dens'],1),_n(d['dens'],2)),tr("hab./km²","hab./km²","people per km²"))
+    tiles+=tile(tr(_d(d['age'],0),_d(d['age'],1),_d(d['age'],2)),tr("años de edad media","anys d’edat mitjana","average age"))
+    tiles+=tile(tr(_d(d['f'],0)+' %',_d(d['f'],1)+' %',_d(d['f'],2)+'%'),tr("son mujeres","són dones","are women"))
+    ser=d['ser']; mx=max(v for _,v in ser); W=640; H=200; bw=W/len(ser)
+    bars=''.join(f'<g><rect x="{i*bw+8:.0f}" y="{H-24-(v/mx)*(H-56):.0f}" width="{bw-16:.0f}" height="{(v/mx)*(H-56):.0f}" rx="4" fill="{"#7a1f3d" if y=="2025" else "#c9a7b4"}"/><text x="{i*bw+bw/2:.0f}" y="{H-24-(v/mx)*(H-56)-6:.0f}" text-anchor="middle" font-size="12" fill="#333">{_n(v,1)}</text><text x="{i*bw+bw/2:.0f}" y="{H-6}" text-anchor="middle" font-size="12" fill="#666">{y}</text></g>' for i,(y,v) in enumerate(ser))
+    svg=f'<svg class="dchart" viewBox="0 0 {W} {H}" role="img" aria-label="Población {E(n)} 1900-2025">{bars}</svg>'
+    ages=f'<div class="dage"><span style="width:{d["a0"]}%;background:#e3b448"></span><span style="width:{d["a1564"]}%;background:#c9a7b4"></span><span style="width:{d["a65"]}%;background:#7a1f3d"></span></div>'
+    leg=(f'<ul class="dleg"><li><i style="background:#e3b448"></i><span data-t="{tr("0-14 años: "+_d(d["a0"],0)+" %","0-14 anys: "+_d(d["a0"],1)+" %","Aged 0-14: "+_d(d["a0"],2)+"%")}"></span></li>'
+         f'<li><i style="background:#c9a7b4"></i><span data-t="{tr("15-64 años: "+_d(d["a1564"],0)+" %","15-64 anys: "+_d(d["a1564"],1)+" %","Aged 15-64: "+_d(d["a1564"],2)+"%")}"></span></li>'
+         f'<li><i style="background:#7a1f3d"></i><span data-t="{tr("65 años o más: "+_d(d["a65"],0)+" % (80 o más: "+_d(d["a80"],0)+" %)","65 anys o més: "+_d(d["a65"],1)+" % (80 o més: "+_d(d["a80"],1)+" %)","65 and over: "+_d(d["a65"],2)+"% (80 and over: "+_d(d["a80"],2)+"%)")}"></span></li></ul>')
+    cmp=tr(f"Media de los 41 municipios del Penedès: {_d(P['age'],0)} años de edad media y {_d(P['a65'],0)} % de mayores de 65.",f"Mitjana dels 41 municipis del Penedès: {_d(P['age'],1)} anys d’edat mitjana i {_d(P['a65'],1)} % de més grans de 65.",f"Average for the 41 Penedès towns: {_d(P['age'],2)} years of average age and {_d(P['a65'],2)}% aged 65 and over.")
+    return (f'<section class="wrap demo" id="poblacion"><div class="tag" data-t="Demografía|Demografia|Demographics"></div><h2 data-t="{tr("Población de "+n,"Població de "+n,"Population of "+n)}"></h2>'
+            f'<div class="dtiles">{tiles}</div><div class="dgrid"><div><h3 class="sub" data-t="{tr("Evolución desde 1900","Evolució des del 1900","Population since 1900")}"></h3>{svg}</div>'
+            f'<div><h3 class="sub" data-t="{tr("Población por edades (2026)","Població per edats (2026)","Population by age (2026)")}"></h3>{ages}{leg}<p class="muted" data-t="{cmp}"></p></div></div>'
+            f'<p class="muted"><span data-t="Fuentes|Fonts|Sources"></span>: <span data-t="{tr("padrón municipal del INE (vía Wikidata); edades y sexo, registro central de población del CatSalut (Generalitat de Catalunya).","padró municipal de l’INE (via Wikidata); edats i sexe, registre central de població del CatSalut (Generalitat de Catalunya).","INE municipal register (via Wikidata); age and sex, CatSalut central population register (Government of Catalonia).")}"></span></p></section>')
 def annex_html(T_):
     out=''
     for p in sorted(glob.glob(f'{GEN}/annex/*.json')):
@@ -174,7 +204,7 @@ def page(T_):
 <title>{E(T_["name"])} (Penedès): qué ver, bodegas, dónde comer y dormir · Penedès Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
 <link rel="icon" href="/{s}/logo.svg"><link rel="canonical" href="https://penedes.si/{s}/"><meta property="og:title" content="{E(T_["name"])} · Penedès Sí"><meta property="og:image" content="https://penedes.si/img/{s}/hero.jpg"><script type="application/ld+json">{LD(s,T_)}</script>
 <style>{CSS}</style>
-<header class="wrap"><a class="brand" href="/">Penedès <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=penedes.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
+<header class="wrap"><a class="brand" href="/">Penedès <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#poblacion" data-t="Población|Població|Population"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=penedes.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
 <main><div class="hero" style="background-image:linear-gradient(90deg,#2a1424cc,#2a142455 55%,#0000),url(/img/{s}/hero.jpg)"><div class="wrap">
 <img class="logo" src="/{s}/logo.svg" alt="{E(T_["name"])} Sí" width="300" height="52">
 <div class="tag"><a href="/" data-t="Penedès|Penedès|Penedès"></a> / <span data-t="{tr("Alt Penedès","Alt Penedès","Alt Penedès") if base.get("alt") else tr("Baix Penedès","Baix Penedès","Baix Penedès")}"></span></div>
@@ -187,7 +217,7 @@ def page(T_):
 <p class="muted" data-t="{tr("Valoraciones y número de opiniones de Google Maps. Selección por nota y volumen de opiniones.","Valoracions i nombre d’opinions de Google Maps. Selecció per nota i volum d’opinions.","Ratings and review counts from Google Maps. Chosen by score and number of reviews.")}"></p></div></section>
 <section class="wrap" id="agenda"><div class="tag" data-t="{tr("Se actualiza cada semana","S’actualitza cada setmana","Updated weekly")}"></div><h2 data-t="{tr("Agenda en "+T_["name"],"Agenda a "+T_["name"],"What’s on in "+T_["name"])}"></h2><div class="agenda">{agenda(s)}</div>
 <p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{(" · <a href=\""+WEBS[s]+"\" target=\"_blank\" rel=\"noopener\">Ajuntament</a>") if WEBS.get(s) else ""}{" · Diputació de Barcelona" if base.get("alt") else ""}{" · "+upd if upd else ""}</p></section>
-{services(T_,base)}<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 41 municipios|← Els 41 municipis|← All 41 towns"></a></section></main>
+{demo_html(T_)}{services(T_,base)}<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 41 municipios|← Els 41 municipis|← All 41 towns"></a></section></main>
 {FO}<small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small>{FC}
 <script>
 let l=Math.max(0,['es','ca','en'].indexOf(new URLSearchParams(location.search).get('lang')||localStorage.ml||'es'))

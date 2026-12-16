@@ -79,7 +79,7 @@ def agenda(slug):
             out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(tn)} · {E(e.get("place",""))}</small></span></a>')
         return head+''.join(out)
     out=[]
-    for e in ev[:8]:
+    for e in ev[:12]:
         a,b=fd(e['start']),fd(e['end']); when=a if a==b else '|'.join(f'{x} – {y}' for x,y in zip(a.split('|'),b.split('|')))
         out.append(f'<a class="ev" href="{E(e["url"],quote=True)}" target="_blank" rel="noopener"><span class="d" data-t="{E(when,quote=True)}"></span><span><b>{E(e["title"])}</b><small>{E(e.get("place",""))}</small></span></a>')
     return ''.join(out)
@@ -144,7 +144,7 @@ def page(T_):
 <section class="band" id="negocios"><div class="wrap"><div class="tag" data-t="Comercio y experiencias|Comerç i experiències|Shops & experiences"></div><h2 data-t="Negocios destacados|Negocis destacats|Local favourites"></h2><div class="list">{"".join(biz(x) for x in T_.get("biz",[]))}</div>
 <p class="muted" data-t="{tr("Valoraciones y número de opiniones de Google Maps. Selección por nota y volumen de opiniones.","Valoracions i nombre d’opinions de Google Maps. Selecció per nota i volum d’opinions.","Ratings and review counts from Google Maps. Chosen by score and number of reviews.")}"></p></div></section>
 <section class="wrap" id="agenda"><div class="tag" data-t="{tr("Se actualiza cada semana","S’actualitza cada setmana","Updated weekly")}"></div><h2 data-t="{tr("Agenda en "+T_["name"],"Agenda a "+T_["name"],"What’s on in "+T_["name"])}"></h2><div class="agenda">{agenda(s)}</div>
-<p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{" · "+upd if upd else ""}</p></section>
+<p class="muted"><span data-t="Fuente|Font|Source"></span>: <a href="https://agenda.cultura.gencat.cat/" target="_blank" rel="noopener" data-t="Agenda cultural de Catalunya|Agenda cultural de Catalunya|Catalonia cultural agenda"></a>{(" · <a href=\"https://www.cunit.cat/actualitat/agenda/\" target=\"_blank\" rel=\"noopener\">Ajuntament de Cunit</a>" if s=="cunit" else "")}{" · "+upd if upd else ""}</p></section>
 {services(T_,base)}<section class="wrap row more"><a class="pill" href="https://www.idescat.cat/emex/?id={idx}" target="_blank" rel="noopener">Idescat →</a><a class="pill alt" href="/" data-t="← Los 41 municipios|← Els 41 municipis|← All 41 towns"></a></section></main>
 {FO}<small><span data-t="Fotos|Fotos|Photos"></span>: {credits}</small>{FC}
 <script>

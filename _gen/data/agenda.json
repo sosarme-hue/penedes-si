@@ -72,6 +72,15 @@
 "url": "http://www.paucasals.org"
 }
 ],
+"calafell": [
+{
+"title": "La Màgia d'Strauss",
+"start": "2027-01-03",
+"end": "2027-01-03",
+"place": "Teatre Auditori Municipal Joan Colet",
+"url": "https://calafell.cat/activitats/agenda/teatre-joan-colet"
+}
+],
 "avinyonet-del-penedes": [
 {
 "title": "49è Pessebre Vivent Parlat de Les Gunyoles",
@@ -81,13 +90,132 @@
 "url": "https://agenda.cultura.gencat.cat/"
 }
 ],
-"calafell": [
+"cunit": [
 {
-"title": "La Màgia d'Strauss",
-"start": "2027-01-03",
-"end": "2027-01-03",
-"place": "Teatre Auditori Municipal Joan Colet",
-"url": "https://calafell.cat/activitats/agenda/teatre-joan-colet"
+"title": "Club de lectura",
+"start": "2026-12-16",
+"end": "2026-12-16",
+"place": "Biblioteca Municipal Marta Mata",
+"url": "https://www.cunit.cat/acte/club-de-lectura-32/"
+},
+{
+"title": "FEM NADAL A CUNIT: Decorem entre tots i totes l’Espai Jove",
+"start": "2026-12-16",
+"end": "2026-12-16",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-decorem-entre-tots-i-totes-lespai-jove/"
+},
+{
+"title": "FEM NADAL A CUNIT: Quinto de Nadal intergeneracional",
+"start": "2026-12-17",
+"end": "2026-12-17",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-quinto-de-nadal-intergeneracional/"
+},
+{
+"title": "Book Club",
+"start": "2026-12-18",
+"end": "2026-12-18",
+"place": "Biblioteca Municipal Marta Mata",
+"url": "https://www.cunit.cat/acte/book-club-26/"
+},
+{
+"title": "FEM NADAL A CUNIT: Taller d’estampació tèxtil",
+"start": "2026-12-18",
+"end": "2026-12-18",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-taller-destampacio-textil/"
+},
+{
+"title": "Zambombada de villancicos – Entitats andaluses de Cunit.",
+"start": "2026-12-18",
+"end": "2026-12-18",
+"place": "Plaça de la Vila",
+"url": "https://www.cunit.cat/acte/zambombada-de-villancicos-entitats-andaluses-de-cunit/"
+},
+{
+"title": "FEM NADAL A CUNIT: Futbol bombolla",
+"start": "2026-12-19",
+"end": "2026-12-19",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-futbol-bombolla/"
+},
+{
+"title": "FEM NADAL A CUNIT: Manualitat boles de Nadal",
+"start": "2026-12-19",
+"end": "2026-12-19",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-manualitat-boles-de-nadal/"
+},
+{
+"title": "Concert de Nadal de la Coral Arrels de Cunit",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"place": "Església de Sant Cristòfol",
+"url": "https://www.cunit.cat/acte/concert-de-nadal-de-la-coral-arrels-de-cunit/"
+},
+{
+"title": "FEM NADAL A CUNIT: Galetes de Nadal",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-galetes-de-nadal/"
+},
+{
+"title": "Club de lecture française",
+"start": "2026-12-23",
+"end": "2026-12-23",
+"place": "Biblioteca Municipal Marta Mata",
+"url": "https://www.cunit.cat/acte/club-de-lecture-francaise-34/"
+},
+{
+"title": "FEM NADAL A CUNIT: Game Day",
+"start": "2026-12-23",
+"end": "2026-12-23",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-game-day/"
+},
+{
+"title": "FEM NADAL A CUNIT: Gran QUINTO de Nadal – Joves per Cunit i Balls Populars Cunit",
+"start": "2026-12-26",
+"end": "2026-12-26",
+"place": "Casal Municipal de la Gent Gran",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-gran-quinto-de-nadal-joves-per-cunit-i-balls-populars-cunit/"
+},
+{
+"title": "FEM NADAL A CUNIT: Parc Nadalenc",
+"start": "2026-12-27",
+"end": "2026-12-30",
+"place": "Escola Pompeu Fabra",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-parc-nadalenc/"
+},
+{
+"title": "FEM NADAL A CUNIT: Cinema de Nadal",
+"start": "2026-12-29",
+"end": "2026-12-29",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-cinema-de-nadal/"
+},
+{
+"title": "FEM NADAL A CUNIT: Escape Room",
+"start": "2026-12-30",
+"end": "2026-12-30",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-escape-room/"
+},
+{
+"title": "FEM NADAL A CUNIT: Manualitat marc de fotos",
+"start": "2026-12-30",
+"end": "2026-12-30",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-manualitat-marc-de-fotos/"
+},
+{
+"title": "FEM NADAL A CUNIT: Tardeo Jove Any Nou!!",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"place": "Espai Jove",
+"url": "https://www.cunit.cat/acte/fem-nadal-a-cunit-tardeo-jove-any-nou/"
 }
 ]
 }

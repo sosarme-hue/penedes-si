@@ -14,3 +14,10 @@ bonÀrea Llorenç|Supermarket|Carrer de la Sínia, 12, 43712 Llorenç del Pened�
 Bar Amadeus|Bar & grill|Camí de la Plana, 3, 43712 Llorenç del Penedès|+34668527792||4.3|234|41.2822843|1.54994|16709306466793598451
 El Centre, Ateneu Cultural|Cultural center|Carrer de l'Abat Escarré, 19, 43712 Llorenç del Penedès|+34977267530|http://www.elcentre.cat/|4.5|224|41.2838718|1.5470388|3553878186230006960
 Peluquería Zen, Spa Capilar|Hair salon|Rambla de la Marinada, 37, 43712 Llorenç del Penedès|+34678779117|https://peluqueriazenspa.com/|4.8|210|41.2809547|1.5518476|15542569948844308671
+Zooserveis Centre Veterinari|Veterinarian|Avinguda de l'Estrella, 9, 43712 Llorenç del Penedès|+34977677075||4.4|86|41.2814183|1.5487771|3770409300849772058
+Carnisseria Borrell|Butcher shop|Carrer Francesc Macià, 19, 43712 Llorenç del Penedès|+34977677181|https://www.borrellcarnisseria.com/|4.8|84|41.2839861|1.5511498|6118511452063215321
+Pastisseria Dolça Tradició|Pastry shop|Rambla de la Marinada, 39A, 43712 Llorenç del Penedès|+34676250416||4.6|71|41.280906|1.5518515|12745564856134203383
+Farmàcia Vidal|Pharmacy|Carrer de l'Alzina, 9, 43712 Llorenç del Penedès|+34977677409||4.6|38|41.2833475|1.5503143|1156027438627831424
+Tina Plena de Flors|Florist|Carrer de la Sínia, 10A, 43712 Llorenç del Penedès|+34610487373||5.0|27|41.2810903|1.5495852|14829469548624724932
+Cal Fonsu|Bakery|Carrer Francesc Macià, 11, 43712 Llorenç del Penedès|+34977677258||4.9|27|41.2839587|1.5515203|4400843398725359051
+Perruqueria Essència Ecològic|Hair salon|Carrer Àngel Guimerà, 43712 Llorenç del Penedès|+34642015734||4.7|25|41.2843348|1.5497227|12351419019356878445

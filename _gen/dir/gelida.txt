@@ -30,3 +30,14 @@ Ferreteria Gelida - Cadena88|Hardware store|C. Àngel Guimerà, 2|+34937792098|h
 Condis el Teu Super|Supermarket|C. Major, 20|+34937790958|http://www.condis.es/|4.2|156|41.4402854|1.8638628|8350064492573869502
 Poliesportiu Municipal de Gelida|Sports complex|Carrer Torrent de Sant Miquel, 6, 08790 Gelida|+34937793707||4.0|133|41.4390423|1.8672382|17343508870940668098
 Studio Pilates Mat-Reformer|Pilates studio|Av. Europa, 49, 08790 Gelida|+34690167732|https://www.studiopilatesmat-reformer.es/|5.0|17|41.4387457|1.8645703|10233155741872128188
+La Pelu by Mari|Hair salon|Ronda President Francesc Macià, 36-38, 08790 Gelida|+34640574484||4.9|49|41.443224|1.8631978|13496045957500909318
+Carns Romeu|Butcher shop|Camí Can Valls, 24, 08790 Gelida|+34937793880|https://vadebrasa.com/|4.6|42|41.4463496|1.8679975|4726652920841892165
+Opticalia Gelida|Optician|Passatge Circumval·lació, 16, local 2, 08790 Gelida|+34937793662|https://www.opticalia.com/|4.8|42|41.439731|1.862515|7165979744301262792
+Farmàcia Central|Pharmacy|Carrer Major, 8, 08790 Gelida|+34937790003|http://www.lafarmaciacentral.com/|4.3|41|41.4401834|1.8645108|13585252561838591537
+Farmàcia Institut|Pharmacy|Ronda President Francesc Macià, 28-30, 08790 Gelida|+34937754812||4.9|40|41.4430589|1.862529|12600625459781268500
+Carnisseria Can Coma|Butcher shop|Carrer Major, 33, 08790 Gelida|+34937790131||4.4|38|41.4402412|1.8636223|1665253711980768317
+Ferran Florista|Florist|Carrer del Sol, 35, 08790 Gelida||http://www.ferran-florista.com/|4.4|37|41.4396556|1.867525|3559123630922278489
+Cal Pisonc|Bakery|Carrer Marquès de Gelida, 4, 08790 Gelida|+34937790136||4.7|34|41.4399404|1.8653205|3489632670990135961
+Badia Barbers|Barber shop|Carrer Major, 52, 08790 Gelida|+34937148135||5.0|26|41.4405504|1.86295|2366367528471955809
+Clínica Dental Gelida|Dentist|Passeig Circumval·lació, 39, 08790 Gelida|+34937790658|http://www.clinicadentalgelida.cat/|4.4|17|41.4394616|1.8638078|13784435931111618442
+El Pi Taller de Flors|Florist|Carrer Marquès de Gelida, 9, 08790 Gelida|+34931318101||4.9|11|41.4400326|1.865533|18300923113350141700

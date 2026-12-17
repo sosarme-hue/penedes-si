@@ -14,3 +14,9 @@ Bar Bayona Tapes|Tapas bar|Av. Penedès, 5, 43720 L'Arboç|+34633730914||4.5|195
 Lazaro Hernandez Barber Studio|Barber shop|Carrer Major, 19, 43720 L'Arboç|+34877401111||4.9|173|41.2676849|1.604055|17573384663712307522
 Inacua l'Arboç|Fitness center|Carrer d'Hortaleza, 2, 43720 L'Arboç|+34977109323||4.0|276|41.2634246|1.5967861|7290453312835104417
 Pavelló Municipal de l'Arboç|Sports complex|Av. de la Generalitat de Catalunya, 23, 43720 L'Arboç|+34977670713|http://www.arbocenc.org/|4.0|255|41.265284|1.5990401|9064249408026129916
+Floristeria 1808|Florist|N-340, 59, 43720 L'Arboç|+34977167640||4.6|112|41.265191|1.6032382|7182357994969674816
+Perruqueria Trís Trás|Hair salon|Carrer de la Palma, 7, 43720 L'Arboç|+34977167016|https://www.perruqueria-tris-tras.com/|4.8|110|41.2671917|1.603578|14186005909799764800
+Isern Perruqueria|Hair salon|Avinguda de Sant Jordi, 8, 43720 L'Arboç|+34722783696||4.8|65|41.2672687|1.5989711|17954866437497556880
+Opticalia L'Arboç|Optician|Carrer de Rafael de Casanova, 53, 43720 L'Arboç|+34977167397|https://www.opticalia.com/|4.6|57|41.268649|1.604221|2676994457989691198
+Farmàcia Andreu Suriol|Pharmacy|Carrer Major, 22, 43720 L'Arboç|+34628125518||4.3|18|41.267748|1.6038642|8777615041543467849
+La Fleca by L'Hac|Bakery|Passeig de la Panxita, 1, 43720 L'Arboç|+34877079238|http://www.lhac.cat/|4.5|17|41.2664797|1.6019011|10659169323301745511

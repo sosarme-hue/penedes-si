@@ -27,3 +27,8 @@ Can Lleó|Winery|Barri Can Lleó, 2, 08731 Sant Martí Sarroca|+34660358780|http
 Cava Rovellats|Cava winery|Ctra. de la Bleda, 08731 Sant Martí Sarroca|+34699428443|http://www.cavarovellats.com/|4.9|514|41.353913|1.647037|6221006107629054209
 Restaurant Casanova|Restaurant|Ctra. de la Bleda, 188, 08731 Sant Martí Sarroca|+34937431170|http://www.casanovarest.com/|4.5|363|41.3552177|1.641838|1248182400780343839
 Masia Cal Tonarro|Cottage|Barri La Bleda, 65, 08731 Sant Martí Sarroca|+34699338444|https://masiacaltonarro.com/|4.9|127|41.3422514|1.6554755|8821023150909811617
+Flors Lluna|Florist|Av. de Josep Anselm Clavé, 82, 08731 Sant Martí Sarroca|+34938990205||4.7|52|41.3862933|1.6114299|6631155956770189216
+Perruqueria Eva|Hair salon|Plaça Catalunya, 3, 08731 Sant Martí Sarroca|+34938990083||4.6|44|41.3849817|1.6115436|13204355559936479889
+Cal Carnisser|Butcher shop|Carrer de la Font, 15, 08731 Sant Martí Sarroca|+34938991151||4.8|20|41.3855206|1.6111606|3428417802815964994
+Farmàcia Monsarro|Pharmacy|Av. de Josep Anselm Clavé, 33, 08731 Sant Martí Sarroca|+34938991204|http://farmaciamonsarro.com/|4.4|17|41.3856269|1.6131608|2034326078161332227
+Forn de Pa Rius|Bakery|Av. de Josep Anselm Clavé, 39, 08731 Sant Martí Sarroca|+34938990690||4.5|16|41.3857752|1.6126793|2724309380225138899

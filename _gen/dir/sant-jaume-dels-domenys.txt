@@ -6,3 +6,6 @@ Societat del Papiolet|Catalonian restaurant|Carrer d'en Benet Jané, 28, 43713 E
 Els Quatre|Bar & grill|Carrer Prat de la Riba, 11, 43713 Sant Jaume dels Domenys|+34609304093||4.5|191|41.30059|1.55915|2813746975079014353
 Club Futbol Base Marc Bartra|Football club|Carrer de la Tramuntana, 8, 43713 Sant Jaume dels Domenys|+34693351404||4.0|193|41.2963066|1.5606897|7678391840118516291
 Piscina Municipal Sant Jaume dels Domenys|Swimming pool|Carrer de la Marinada, 7, 43713 Sant Jaume dels Domenys||https://www.santjaumedelsdomenys.cat/piscina-municipal.aspx|4.6|75|41.2943833|1.5624692|3826745091757746406
+Cellers Domenys|Wine store|Carrer Prat de la Riba, 18, 43713 Sant Jaume dels Domenys|+34977677135|http://www.cellersdomenys.com/|4.4|78|41.3002717|1.5593478|11476334221556981142
+La Pelu|Hair salon|Carrer la Carretera, 10-12, local 2, 43713 Sant Jaume dels Domenys|+34877061979||4.9|71|41.2985885|1.5588196|12604748012073139779
+Farmàcia Manuel Carbó|Pharmacy|Carrer la Carretera, 24, 43713 Sant Jaume dels Domenys|+34977698967||4.6|18|41.2979147|1.5586075|16417789321310359303

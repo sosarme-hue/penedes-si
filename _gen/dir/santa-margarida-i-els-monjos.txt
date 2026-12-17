@@ -23,3 +23,9 @@ Forn Valls|Bakery|Avinguda del Penedès, 11, 08730 La Ràpita|+34938980200|http:
 Pavelló Municipal de Santa Margarida i els Monjos|Sports complex|Avinguda de Cal Rubió, s/n, 08730 Santa Margarida i els Monjos|+34938186061||4.0|446|41.3230556|1.6577778|10422394975718230865
 Coliseum Fitness Els Monjos|Gym|Avinguda de Catalunya, 99, 08730 Els Monjos|+34640944249|https://gimnas24h.com/es|4.7|105|41.3183086|1.6590643|17507857664527597325
 2S Fitness & Health|Gym|Avinguda de Cal Rubió, 33, 08730 Els Monjos|+34640309268|https://www.2sfitnesshealth.com/|4.7|65|41.3229649|1.6586073|15921914662029337413
+Opticalia Els Monjos|Optician|Avinguda de Catalunya, 18, 08730 Els Monjos, Santa Margarida i els Monjos|+34938983171|https://www.opticalia.com/|4.8|104|41.3225193|1.6649481|17451784481264447188
+Bea Estilistes|Hair salon|Plaça dels Avis, 4, 08730 Els Monjos, Santa Margarida i els Monjos|+34938186501||4.9|54|41.3241228|1.665299|9238667588671679704
+Floristeria Ruth|Florist|Avinguda de Catalunya, 65, 08730 Els Monjos, Santa Margarida i els Monjos|+34938186404|https://www.floristeriaruth.com/|4.9|50|41.3211704|1.6634879|14272905038999505614
+Farmàcia Nova Els Monjos|Pharmacy|Avinguda de Catalunya, 97, 08730 Els Monjos, Santa Margarida i els Monjos|+34931312594||4.6|36|41.3187748|1.659829|9694653528473585143
+Carnisseria 4 Germans|Butcher shop|Avinguda de Catalunya, 43, 08730 Els Monjos, Santa Margarida i els Monjos|+34935110974||4.6|26|41.3216201|1.6640994|9122600650304865185
+Forn de Pa Rafael Esplugas|Bakery|Avinguda Mas Catarro, 2, 08730 Els Monjos, Santa Margarida i els Monjos|+34938980280||4.8|14|41.3245053|1.6634806|6483102674740917502

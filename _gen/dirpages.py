@@ -100,6 +100,8 @@ def ficha(slug, town, x, items):
         facts.append(f'<div><span class="tag">Web</span><p><a href="{E(x["web"], quote=True)}" target="_blank" rel="noopener nofollow">{E(host)}</a></p></div>')
     facts.append(f'<div><span class="tag" data-t="Valoración en Google|Valoració a Google|Google rating"></span><p>★ {x["rating"]:.1f} / 5 · {x["votes"]:,} <span data-t="opiniones|opinions|reviews"></span></p></div>')
     sec = SEC[x['sec']]
+    baja = (f'<p class="baja" style="font-size:14px;margin:14px 0 0"><a href="/anade-tu-negocio/?baja=1&amp;m={slug}&amp;n={urllib.parse.quote(x["name"])}&amp;u={urllib.parse.quote("https://penedes.si/"+slug+"/directorio/"+x["slug"]+"/", safe="")}" rel="nofollow" style="color:#5b6b75" '
+            f'data-t="{tr("¿Es tu negocio y prefieres no aparecer? Solicita la baja →","És el teu negoci i prefereixes no sortir-hi? Demana’n la baixa →","Is this your business and you’d rather not be listed? Ask for removal →")}"></a></p>')
     ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', 'name': x['name'], 'address': {'@type': 'PostalAddress', 'streetAddress': x['addr'], 'addressLocality': town, 'addressRegion': PROV.get(town, 'Barcelona'), 'addressCountry': 'ES'},
           'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lon']}, 'aggregateRating': {'@type': 'AggregateRating', 'ratingValue': x['rating'], 'reviewCount': x['votes']}}
     if x['tel']: ld['telephone'] = x['tel']
@@ -109,7 +111,7 @@ def ficha(slug, town, x, items):
 <p class="stars">★ {x["rating"]:.1f} <small>· {x["votes"]:,} <span data-t="opiniones en Google|opinions a Google|Google reviews"></span></small></p>
 <p class="lead" data-t="{E("|".join(desc(x, town)), quote=True)}"></p><div class="row acts">{"".join(acts)}</div>
 <p class="muted" data-t="Actualizada: {stamp().split("|")[0]}|Actualitzada: {stamp().split("|")[1]}|Updated: {stamp().split("|")[2]}"></p></article>
-<aside class="facts">{"".join(facts)}<iframe title="OpenStreetMap" loading="lazy" src="{osm}"></iframe></aside></div></section>
+<aside class="facts">{"".join(facts)}<iframe title="OpenStreetMap" loading="lazy" src="{osm}"></iframe>{baja}</aside></div></section>
 <section class="band"><div class="wrap"><h2 data-t="{tr("Más en "+town+": "+sec[0].lower(),"Més a "+town+": "+sec[1].lower(),"More in "+town+": "+sec[2].lower())}"></h2><div class="dgrid">{"".join(card(slug,y) for y in rel)}</div>
 <p><a class="pill alt" href="/{slug}/directorio/" data-t="← Todo el directorio|← Tot el directori|← Full directory"></a></p></div></section>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'''

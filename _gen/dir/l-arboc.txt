@@ -12,3 +12,5 @@ Frankfurt +GAS!|Hamburger restaurant|Av. del Rei Pere I, 14-16, 43720 L'Arboç|+
 El Pi Negre, àrea recreativa|Picnic ground|Camí Taberner, pol. 5, parc. 57, 43720 L'Arboç|+34699015362||4.3|215|41.2790524|1.6175228|11047457190481968024
 Bar Bayona Tapes|Tapas bar|Av. Penedès, 5, 43720 L'Arboç|+34633730914||4.5|195|41.26531|1.59751|3421219221452440951
 Lazaro Hernandez Barber Studio|Barber shop|Carrer Major, 19, 43720 L'Arboç|+34877401111||4.9|173|41.2676849|1.604055|17573384663712307522
+Inacua l'Arboç|Fitness center|Carrer d'Hortaleza, 2, 43720 L'Arboç|+34977109323||4.0|276|41.2634246|1.5967861|7290453312835104417
+Pavelló Municipal de l'Arboç|Sports complex|Av. de la Generalitat de Catalunya, 23, 43720 L'Arboç|+34977670713|http://www.arbocenc.org/|4.0|255|41.265284|1.5990401|9064249408026129916

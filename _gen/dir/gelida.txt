@@ -28,3 +28,5 @@ Burger Mood|Hamburger restaurant|Rda. President Francesc Macià, 86|+34934500419
 Fincas Esclat|Real estate agency|C. Major, 9|+34937792749|http://www.finquesesclat.com/|4.0|83|41.4400272|1.864553|7907759153427900577
 Ferreteria Gelida - Cadena88|Hardware store|C. Àngel Guimerà, 2|+34937792098|https://www.cadena88.com/ferreteriagelida|4.6|78|41.4405971|1.8649208|11021425933189962352
 Condis el Teu Super|Supermarket|C. Major, 20|+34937790958|http://www.condis.es/|4.2|156|41.4402854|1.8638628|8350064492573869502
+Poliesportiu Municipal de Gelida|Sports complex|Carrer Torrent de Sant Miquel, 6, 08790 Gelida|+34937793707||4.0|133|41.4390423|1.8672382|17343508870940668098
+Studio Pilates Mat-Reformer|Pilates studio|Av. Europa, 49, 08790 Gelida|+34690167732|https://www.studiopilatesmat-reformer.es/|5.0|17|41.4387457|1.8645703|10233155741872128188

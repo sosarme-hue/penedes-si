@@ -8,3 +8,5 @@ Pàdel Center Penedès|Sports club|C. Sumoi, 16, Moja|+34932780977|https://padel
 No Te Va A Gustar|Pizza restaurant|C. de Sant Feliu de Llobregat, 244, Can Trabal|+34627010634||4.4|833|41.3187782|1.7573795|7725726917647760892
 El Jardí dels Ocells|Park|Av. la Carrerada, s/n, Moja|+34693009949|https://www.eljardidelsocells.com/|4.3|611|41.3179636|1.7010461|9719309209913118454
 Masia del Parc Segarrulls|Catalonian restaurant|Ctra. del Castell d'Olèrdola, km 1|+34938903799||4.2|585|41.3084934|1.7174948|8689815036441269768
+Cal Roig Hotel Rural|Bed & breakfast|Carrer de la Germandat, 13, 08734 Moja, Olèrdola|+34622379565||4.8|102|41.32595|1.69153|18202145833150628018
+Masies Can Trabal|Country house|Avinguda Can Trabal, 162, 08734 Can Trabal, Olèrdola|+34670607982|https://www.masiascantrabal.com/|4.5|97|41.3170739|1.7544867|13756779091663389255

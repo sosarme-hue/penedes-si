@@ -21,3 +21,6 @@ Bikemotions|Bicycle rental|Estació de Lavern-Subirats|+34656908590|https://bike
 Mercat del Préssec d'Ordal|Market|Pl. de Subirats, Sant Pau d'Ordal||https://www.pressecdordal.cat/|4.5|646|41.3835789|1.7962376|9942165249731881597
 Centre Agrícola de Sant Pau d'Ordal|Catalonian restaurant|Pl. de Subirats, Sant Pau d'Ordal|+34931312667|https://www.centreagricola.cat/|4.2|262|41.3835411|1.7959793|16940559945749529781
 Casa Rural Can Masana|Cottage|C. Sant Pau, 13, Sant Pau d'Ordal|+34678288661|http://www.canmasana.com/|4.6|218|41.3816782|1.7963246|10813606035506928907
+Centre d'Equitació Excelsior|Sports club|Els Ametllers, s/n, 08739 Lavern, Subirats|+34628847787|http://excelsiorequitacio.wixsite.com/excelsior|4.7|99|41.3951343|1.7775872|10040734164426255161
+Piscina de Sant Pau d'Ordal|Swimming pool|Carrer Sant Pau, 08739 Sant Pau d'Ordal, Subirats|||4.3|49|41.38385|1.7959639|9389631567549704009
+Casa Rural Les Vinyes|Country house|Carrer Farigola, 11, 08739 Sant Pau d'Ordal, Subirats|+34617224794|https://www.casalesvinyes.com/|5.0|81|41.3871318|1.7924952|11037515818722756491

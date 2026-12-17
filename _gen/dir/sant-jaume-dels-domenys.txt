@@ -4,3 +4,5 @@ Cal Polinari, Mas de Vins|Wine bar|Carrer Rovira, 55, 43713 Sant Jaume dels Dome
 Masia Vallfort|Country house|Carrer la Pujada, s/n, 43713 Sant Jaume dels Domenys|+34640904498|https://vallfort.com/|4.9|318|41.3010038|1.5844645|10063818474998981709
 Societat del Papiolet|Catalonian restaurant|Carrer d'en Benet Jané, 28, 43713 El Papiolet (Sant Jaume dels Domenys)|+34636312557||4.2|300|41.2819499|1.5287589|17306140369084230923
 Els Quatre|Bar & grill|Carrer Prat de la Riba, 11, 43713 Sant Jaume dels Domenys|+34609304093||4.5|191|41.30059|1.55915|2813746975079014353
+Club Futbol Base Marc Bartra|Football club|Carrer de la Tramuntana, 8, 43713 Sant Jaume dels Domenys|+34693351404||4.0|193|41.2963066|1.5606897|7678391840118516291
+Piscina Municipal Sant Jaume dels Domenys|Swimming pool|Carrer de la Marinada, 7, 43713 Sant Jaume dels Domenys||https://www.santjaumedelsdomenys.cat/piscina-municipal.aspx|4.6|75|41.2943833|1.5624692|3826745091757746406

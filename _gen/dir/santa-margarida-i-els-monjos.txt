@@ -20,3 +20,6 @@ La Cova|Bakery|Av. de Cal Rubió, 22, Els Monjos|+34938981263||4.5|154|41.321993
 Organic Perruqueria|Hair salon|Av. de Catalunya, 47, Els Monjos|+34930240201|http://www.organicperruqueria.com/|4.8|120|41.3214396|1.6639415|8422317554579658281
 Crea tu Propio Vino|Wine store|Camí de les Masses, s/n, 08730 La Ràpita|+34640883938|https://www.creatupropiovino.com/|4.9|978|41.3040299|1.6474045|18069699893318885910
 Forn Valls|Bakery|Avinguda del Penedès, 11, 08730 La Ràpita|+34938980200|http://fornvalls.cat/|4.6|517|41.3093741|1.646852|5838123789973633982
+Pavelló Municipal de Santa Margarida i els Monjos|Sports complex|Avinguda de Cal Rubió, s/n, 08730 Santa Margarida i els Monjos|+34938186061||4.0|446|41.3230556|1.6577778|10422394975718230865
+Coliseum Fitness Els Monjos|Gym|Avinguda de Catalunya, 99, 08730 Els Monjos|+34640944249|https://gimnas24h.com/es|4.7|105|41.3183086|1.6590643|17507857664527597325
+2S Fitness & Health|Gym|Avinguda de Cal Rubió, 33, 08730 Els Monjos|+34640309268|https://www.2sfitnesshealth.com/|4.7|65|41.3229649|1.6586073|15921914662029337413

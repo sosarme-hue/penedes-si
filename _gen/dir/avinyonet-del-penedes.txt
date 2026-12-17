@@ -13,3 +13,6 @@ Cal Mena|Bar & grill|C. Doctor Parellada, 18, Avinyó Nou|+34938970508||4.4|646|
 Forn de Pa d'Avinyonet|Bakery|Ctra. Barcelona, 41, Avinyó Nou|+34931312400||4.2|493|41.3612749|1.7759761|7803551416102449050
 Esteve Préssec d'Ordal|Greengrocer|C. Nou, 9, Cantallops|+34696119291||4.5|287|41.3673654|1.8012189|4910473058278739463
 Restaurant Moixa|Restaurant|N-340, 65, Avinyó Nou|+34938992742|http://moixacatering.com/|4.6|263|41.361451|1.7744744|901953832510440359
+Cal Mestre Casa Rural|Bed & breakfast|Carrer Torre Romana, 2, 08793 Les Gunyoles, Avinyonet del Penedès|+34621257033|http://www.cal-mestre.com/|4.7|145|41.3522984|1.7797336|18422508913601027118
+Casa Rural Cal Magí|Country house|Carrer les Roques, 9, 08734 L'Arboçar, Avinyonet del Penedès|+34682726247|http://www.calmagi.com/|4.7|122|41.3314959|1.7671865|15576850358983505557
+Casa Rural La Torre|Cottage|Carrer Arboçar de Baix, 12-18, 08734 L'Arboçar, Avinyonet del Penedès|||4.8|94|41.3294403|1.7611475|16722730264454716816

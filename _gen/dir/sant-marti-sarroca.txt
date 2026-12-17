@@ -26,3 +26,4 @@ Masia Ca la Lola|Holiday apartment rental|Ca la Lola, 08731 la Rovira Roja (Sant
 Can Lleó|Winery|Barri Can Lleó, 2, 08731 Sant Martí Sarroca|+34660358780|http://www.canlleo.com/|4.9|38|41.3692955|1.6482388|9838062006674463640
 Cava Rovellats|Cava winery|Ctra. de la Bleda, 08731 Sant Martí Sarroca|+34699428443|http://www.cavarovellats.com/|4.9|514|41.353913|1.647037|6221006107629054209
 Restaurant Casanova|Restaurant|Ctra. de la Bleda, 188, 08731 Sant Martí Sarroca|+34937431170|http://www.casanovarest.com/|4.5|363|41.3552177|1.641838|1248182400780343839
+Masia Cal Tonarro|Cottage|Barri La Bleda, 65, 08731 Sant Martí Sarroca|+34699338444|https://masiacaltonarro.com/|4.9|127|41.3422514|1.6554755|8821023150909811617

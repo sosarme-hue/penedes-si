@@ -16,3 +16,4 @@ Bar Restaurant El Forn d'en Pep|Restaurant|Carrer del Molí, 52, 08775 Torrelavi
 Vins i caves Joan Segura Pujadas|Wine store|Carrer de Joan i Jaume Ràfols, 4, 08775 Torrelavit|+34609025994|https://joansegura.cat/|4.8|48|41.4445998|1.7333361|18036909454609037720
 Auto Vernet|Auto repair shop|Ctra. Sant Sadurní, km 13,9, 08775 Torrelavit|+34938997167||4.8|45|41.4412975|1.7287421|2582156319840054692
 La Botigueta del Mig|Shop|Carrer Major, 8, 08775 Torrelavit|+34938997858||4.6|34|41.447122|1.7279997|1898938019874709215
+Pavelló Poliesportiu de Terrassola i Lavit|Sports complex|Carrer de les Escoles, 3, 08775 Torrelavit|+34938995002|http://www.torrelavit.cat/serveis/zona-esportiva|4.2|139|41.4482863|1.7294716|11579429949764194427

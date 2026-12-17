@@ -6,3 +6,5 @@ Cavas Mont Marçal|Winery|Carrer Maset dels Cosins, 58|+34938918281|https://www.
 Terra de Marca|Winery|Carrer del Mediterrani, 16, La Múnia|+34688225217|http://terrademarca.com/|5.0|11|41.325465|1.617716|1668512433454654141
 Cal Padrí|Mediterranean restaurant|Masia Cal Gori, Cases Noves de Cal Marquès, 08732 La Múnia (Castellví de la Marca)|+34938918268|http://www.calpadri.com/|4.3|1041|41.319608|1.6004139|11681179955910511
 Bar Molt Nostre (Societat de Castellví)|Bar & grill|Barri Masets Cosins, 17, 08732 Castellví de la Marca|+34640532025||4.6|187|41.3331413|1.5936786|13915797116891659146
+Paramotor Barcelona|Adventure sports center|B-212, km 4,6, 08732 Castellví de la Marca|+34934903343|http://www.paramotor-barcelona.com/|4.9|78|41.3329045|1.63854|10334231688340602
+Masia Cal Vies|Country house|08732 Castellví de la Marca|+34696675147||4.5|93|41.3141534|1.6313068|970811379667619313

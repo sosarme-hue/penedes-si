@@ -9,3 +9,4 @@ Centre Veterinari Les Deus|Veterinarian|Carrer de Lleida, 5, 08777 Sant Quintí 
 Forn Sant Quintí|Bakery|Carrer de Joan Amades, 4, 08777 Sant Quintí de Mediona|+34931312483||4.3|57|41.4619799|1.6659|14438727337660623195
 Tallers Sant Quintí|Auto repair shop|Avinguda de Montserrat, 7, 08777 Sant Quintí de Mediona|+34938998226||4.5|53|41.4618876|1.6679619|9404176549441359208
 Daro Motor Automoció|Auto repair shop|Avinguda de Montserrat, 47, 08777 Sant Quintí de Mediona|+34621273980||4.8|40|41.4638906|1.6663814|12835608583641113537
+Hotel Rural Comarquinal Bioresort Penedès|Bed & breakfast|El Comarquinal, 4, 08777 Sant Quintí de Mediona|+34622767351|http://www.comarquinal.com/|4.6|354|41.4713491|1.6904049|14906391951487281288

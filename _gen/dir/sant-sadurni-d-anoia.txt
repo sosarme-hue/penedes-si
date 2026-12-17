@@ -47,3 +47,29 @@ Stress & Adrenalina|Tour operator|Masia Prunamala|+34619413175|http://stressadre
 Vins El Cep|Winery|Can Llopart de les Alzines, 08770 Espiells (Sant Sadurní d'Anoia)|+34607493353|https://www.vinselcep.com/|4.9|127|41.4540142|1.807442|1235362207851064292
 Consulting Empresarial Vilomara & Associats|Real estate agency|Carrer de Barcelona, 12, 08770 Sant Sadurní d'Anoia|+34938914211|http://www.pisossantsadurni.com/|4.6|221|41.4266984|1.7840363|17616188960737050887
 Finques Pardas|Real estate agency|Carrer Raval, 5, 08770 Sant Sadurní d'Anoia|+34938910662|http://www.finquespardas.com/|4.4|109|41.4239327|1.7850615|17687718943887929782
+Complex Esportiu UE Sant Sadurní|Sports complex|Passeig de Can Ferrer del Mas, 4, 08770 Sant Sadurní d'Anoia|+34938910044|https://santsadurni.cat/esports|4.0|374|41.428852|1.7860038|8442928614920985373
+Estem per Tu|Gym|Rambla de la Generalitat, 57, 08770 Sant Sadurní d'Anoia|+34664252155|http://gymestempertu.com/|4.6|101|41.4261092|1.7880285|488653289775962239
+Equip 4|Fitness center|Carrer del Rosselló, 1, 08770 Sant Sadurní d'Anoia|+34938911650|http://www.equip4.cat/|4.9|56|41.421387|1.7821082|9599501346566929372
+Vainilla Slow Yoga|Yoga studio|Carrer del Mestre Antoni Torelló, 62, 08770 Sant Sadurní d'Anoia|+34666151734|https://www.vainillaslowyoga.com/|5.0|55|41.4273802|1.7849533|7910724106791171120
+New Air|Gym|Carrer Tinent Coronel Sagués, 35, 08770 Sant Sadurní d'Anoia|+34681164240|http://www.newairgym.com/|5.0|36|41.42685|1.78125|15093340543548784293
+Banjara Studio|Dance school|Carrer de Girona, 20, 08770 Sant Sadurní d'Anoia|+34686878557|http://www.banjarastudio.es/|5.0|29|41.425638|1.7821|10619986666475267662
+Gimnàs TKD Sansa|Martial arts school|Carrer del Mestre Antoni Torelló, 55, 08770 Sant Sadurní d'Anoia|+34663675574|http://www.tkdsansa.com/|5.0|21|41.4275145|1.7848668|15535532411064605452
+Centre Veterinari Sant Sadurní|Veterinarian|Carretera de Sant Quintí, 8, 08770 Sant Sadurní d'Anoia|+34938183114|https://centreveterinarisantsadurni.com/|4.7|190|41.4257802|1.7812279|15545251774820690656
+Cava Fonpinet|Wine store|Carrer de Joan Maragall, 14, 08770 Sant Sadurní d'Anoia|+34938910228|http://www.fonpinet.com/|4.7|156|41.4243329|1.7819143|542640194147113862
+Covides Agrobotiga|Winery|Cooperativa Vinícola Prunamala, C-532, 08770 Sant Sadurní d'Anoia|+34661874021|http://www.covides.com/|4.5|132|41.4240251|1.770629|10073930837167664551
+Clínica Veterinària Ibarrechevea Deó|Veterinarian|Rambla de la Generalitat, 4, 08770 Sant Sadurní d'Anoia|+34938910079|http://www.veteralia.com/|4.6|131|41.4236603|1.78128|15992794300477177185
+Opticalia Sant Sadurní|Optician|Carrer Raval, 4, 08770 Sant Sadurní d'Anoia|+34938183301|https://www.opticalia.com/|4.7|122|41.424098|1.785032|16035914394244741892
+Veterinària Animavet|Veterinarian|Carrer de Castelló, 23, 08770 Sant Sadurní d'Anoia|+34608784444|https://veterinarianimavet.com/|4.8|118|41.4292852|1.7844323|14491056783240351286
+Yolanda Herrero Cardó|Hair salon|Carrer d'Aragó, 57, 08770 Sant Sadurní d'Anoia|+34938910341||4.9|102|41.4287157|1.7826314|10663670503911742335
+Africa Estilistes|Hair salon|Carrer de Montserrat, 39, 08770 Sant Sadurní d'Anoia|+34938184400||4.7|87|41.4251781|1.7848763|16580986904281962246
+Pastisseria Sant Jordi|Pastry shop|Carrer de Barcelona, 28, 08770 Sant Sadurní d'Anoia|+34938910177|http://www.santjordipastisseria.cat/|4.5|81|41.427179|1.783387|12969754682435418826
+Farmàcia Anna Ferrer|Pharmacy|Rambla de la Generalitat, 47, 08770 Sant Sadurní d'Anoia|+34616279170|http://farmaciaannaferrer.com/|4.6|81|41.4259882|1.7865076|18359726470925309225
+Mestres|Winery|Plaça de l'Ajuntament, 8, 08770 Sant Sadurní d'Anoia|+34938910043|http://www.mestres.es/|4.9|67|41.4246391|1.7862653|7098912202648520431
+Flors Amèlia|Florist|Carrer Raval, 3, 08770 Sant Sadurní d'Anoia|+34938912095|http://www.florsamelia.com/|4.8|65|41.4238709|1.7851521|6764280866926258466
+Carnisseria Casimiro Noya|Butcher shop|Carrer de Tarragona, 39, 08770 Sant Sadurní d'Anoia|+34938910902||4.6|54|41.4270944|1.7820156|3321229191341860930
+Antiga Farmàcia Roca|Pharmacy|Carrer Alacant, 19, 08770 Sant Sadurní d'Anoia|+34938910188|https://www.antigafarmaciaroca.com/|4.6|43|41.4308324|1.7842339|14712015467464956399
+Gust de Poble|Gourmet grocery store|Plaça de Manuel Raventós, 1, 08770 Sant Sadurní d'Anoia|+34938183467|http://www.gustdepoble.com/|4.5|39|41.422305|1.7906761|4691675946830004352
+Farmàcia Vilela|Pharmacy|Carrer de Tarragona, 34, 08770 Sant Sadurní d'Anoia|+34938910040||4.7|36|41.4269045|1.782532|9717429358456866813
+Carnisseria L'Aragonesa|Butcher shop|Carrer Pi i Margall, 6, 08770 Sant Sadurní d'Anoia|+34938911403||4.7|33|41.4245557|1.7834022|8272203261456984709
+Farmàcia Mestre|Pharmacy|Carrer de l'Hospital, 2, 08770 Sant Sadurní d'Anoia|+34938912611|http://www.farmaciamestrecliment.com/|4.4|28|41.4242873|1.7868286|14840523082754205075
+Òptica Sant Sadurní|Optician|Plaça de l'Ajuntament, 6, 08770 Sant Sadurní d'Anoia|+34938183137|http://opticasantsadurni.com/|5.0|18|41.4240808|1.7863034|7212921927315450112

@@ -18,3 +18,5 @@ Cellers Romeu|Wine store|La Carretera, 61, 08776 Sant Pere de Riudebitlles|+3493
 Bar ca l'Antonia|Bar|Carrer del Doctor Pujavet, 10, 08776 Sant Pere de Riudebitlles|+34600060295||4.7|95|41.4529439|1.7039712|11370155977000018512
 RS Smash|Hamburger restaurant|Carrer la Carretera, 142, 08776 Sant Pere de Riudebitlles|+34931352509|https://www.rssmash.es/|4.8|78|41.4517643|1.6981914|6493330721381467028
 Orinete Barber|Barber shop|Carrer Vilafranca, 10, 08776 Sant Pere de Riudebitlles|+34601188167||4.9|74|41.4498226|1.7042829|17049241146063513131
+Zona Esportiva de Sant Pere de Riudebitlles|Sports complex|Camí Sant Jeroni, 1, 08776 Sant Pere de Riudebitlles|+34938995061|http://www.santperederiudebitlles.cat/|4.4|55|41.4488733|1.6996451|13351145317686140110
+Hammer Fitness|Gym|Carrer de l'Escorxador, 6, 08776 Sant Pere de Riudebitlles|||4.8|11|41.4540083|1.6992183|8303464044138692567

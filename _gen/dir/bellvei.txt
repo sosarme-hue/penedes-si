@@ -9,3 +9,4 @@ CalçotsAway|Farm shop|Carrer Isabel Vilella, 2-4, 43719 Bellvei|+34696808393|ht
 NAW CrossFit|Gym|Avinguda Bellvei, 1, 43719 Bellvei|+34623573932|https://www.nawcrossfit.com/|5|124|41.2354278|1.5658349|16832604624716068864
 Taxis Penedès|Taxi service|Avinguda Bellvei, 43719 Bellvei|+34609134836||4.9|98|41.2352009|1.5652152|12848466462690547855
 Taller Elèctric J. Rovira|Auto repair shop|Av. Masets, 20, 43719 Bellvei|+34977157234|http://www.tallerjrovira.com/|4.7|90|41.235159|1.5594842|17249270655962183087
+Pavelló de Bellvei|Sports complex|Carrer Poliesportiu, 32, 43719 Bellvei||https://www.facebook.com/pavellobellvei/|4.2|103|41.2411286|1.5702366|355331053962468072

@@ -66,3 +66,35 @@ At Home Fincas|Real estate agency|Avinguda d'En Jaume Carner, 40-42, Local 3, 43
 Getshouse.com|Real estate agency|Carrer d'Apel·les Fenosa, 4, 43700 El Vendrell|+34674968224|https://www.getshouse.com/|5.0|27|41.2193551|1.5386342|6439306285982298176
 donpiso El Vendrell|Real estate agency|Carrer de la Cerdanya, 13, 43700 El Vendrell|+34977430143|https://www.donpiso.com/|4.6|21|41.218659|1.5357192|12577661350111770838
 Solvia Store El Vendrell|Real estate agency|Avinguda de Sant Vicenç, 3, 43700 El Vendrell|+34977337929|https://solvia.es/|3.8|20|41.2161444|1.5316531|10530879840014154254
+Piscina Municipal del Vendrell|Swimming pool|Carrer de Colom, 5, 43700 El Vendrell|+34680975782|http://www.elvendrellesports.cat/|4.1|374|41.2226905|1.5392357|5464919217761647839
+Club Pàdel i Tenis Coma-ruga|Padel club|Av. Masia Blanca, 19, 43880 Coma-ruga, El Vendrell|+34682040810|https://www.ctpcomarruga.com/|4.1|355|41.1802665|1.5140225|8188652737991307933
+Complex Esportiu Club Tennis El Vendrell|Tennis club|Carretera de Sant Vicenç, 71-79, 43700 El Vendrell|+34977166390|http://www.elvendrellesports.cat/|4.1|314|41.2125625|1.5258185|14243169316328495104
+Pavelló Camp d'Esports|Sports complex|Av. del Camp d'Esports, 38, 43700 El Vendrell||http://www.elvendrellesports.cat/|4.1|242|41.2151746|1.5231146|6421646577149479003
+Do-Box Fitness Club|Fitness center|Carrer les Mates, 30-36, 43700 El Vendrell||http://doboxfitnessclub.com/|4.8|200|41.229534|1.548574|7716011170124525409
+Club de Tennis El Romaní|Tennis club|Passeig Dr. Letamendi, 43700 El Vendrell|+34660229595|http://www.ctromani.com/|4.3|136|41.1925354|1.5521682|13693925538645043033
+Venom Fitness|Gym|Carrer les Mates, 2-11, local 11, 43700 El Vendrell|+34667672903|http://venomfitness.es/|4.3|104|41.2260624|1.544366|930910214573333063
+Gimnàs Olímpic El Vendrell|Sports club|Carrer del Rosselló, 41, 43700 El Vendrell|+34877019422||4.7|82|41.2199832|1.5259531|14478615617005220485
+Cal Badejo|Bakery|Carrer del Peix, 5, 43700 El Vendrell|+34977660671|http://www.calbadejo.com/|4.7|283|41.220303|1.5352723|4791429307860354163
+Totviu|Veterinarian|Carrer de Sant Magí, 36, 43700 El Vendrell|+34977661388|http://www.tot-viu.com/|4.5|248|41.2227754|1.5357235|12249532928503382680
+Passions, l'Origen del Pa|Bakery|Carrer de Prat de la Riba, 16, 43700 El Vendrell|+34977663451|https://www.passionsorigen.com/|4.3|248|41.2201623|1.5358862|9140249160192927754
+Òptica Lambea|Optician|Avinguda del Baix Penedès, 37, 43700 El Vendrell|+34653893690||4.9|243|41.2178233|1.5281816|7961140971054836212
+Les Délices de Laura|Pastry shop|Carrer de la Ribera d'Ebre, 10-12, 43700 El Vendrell|+34977175015|http://www.lasdeliciasdelaura.com/|4.8|241|41.2174641|1.5278858|14406711204539651313
+J. Ràfols Perruquers|Barber shop|Carrer de Jaume I, 5, 43700 El Vendrell|+34977661600|https://www.jrafolsperruquers.com/|4.7|239|41.2204678|1.5356447|6910529011315725376
+Clínica Veterinària Veteris|Veterinarian|Carrer dels Castellers, 14, 43700 El Vendrell|+34977663018||4.6|228|41.2194587|1.531095|12345294003690673933
+Clínica Veterinària Vidavet El Vendrell|Veterinarian|Carrer de les Flors, 50, 43700 El Vendrell|+34977107045|http://www.vidavet.es/|4.5|192|41.2177069|1.5273483|18219896227897765692
+Pastisseria Conflent|Pastry shop|Carrer del Conflent, 41-43, 43700 El Vendrell|+34977664480||4.7|184|41.2191811|1.526073|13268979415691157994
+Farmàcia Parra|Pharmacy|Carrer de Sant Xavier, 23, 43700 El Vendrell|+34977660275|http://www.farmaciaparra.com/|4.3|162|41.2185855|1.5314212|8129397147867578588
+Perruqueria del Tívoli|Hair salon|Passatge del Tívoli, 2, 43700 El Vendrell|+34977182650||4.9|150|41.2218957|1.5361867|1669125902343916842
+Alain Afflelou El Vendrell|Optician|Carrer Alt, 13, 43700 El Vendrell|+34977155368|https://www.afflelou.es/|4.8|143|41.22079|1.53515|10418314934915677885
+Forn Miret|Bakery|Carrer de Santa Anna, 24, 43700 El Vendrell|+34977660411||4.6|125|41.2222418|1.5341693|13052429454564595463
+La Milà|Butcher shop|Carrer dels Cafès, 12, 43700 El Vendrell|+34689312363|https://lamila.com/|4.8|116|41.2211637|1.5356395|16155633375645031500
+Joan Perruquers|Hair salon|Carrer dels Castellers, 24, 43700 El Vendrell|+34977182326||4.8|114|41.2200686|1.5302344|15341831549561880911
+Clínica Veterinària Palfuriana|Veterinarian|Av. Riera de la Bisbal, 110-116, 43700 El Vendrell|+34977666585||4.5|112|41.2203029|1.5330713|15228369072437375372
+Yuyi Salón|Hair salon|Carrer d'Àngel Guimerà, 10, 43700 El Vendrell|+34877069478||4.9|110|41.2220673|1.5349766|10810388503461757490
+Òptica Salas El Vendrell|Optician|Plaça Nova, 12, 43700 El Vendrell|+34977781307|https://www.opticasalas.com/|4.8|93|41.221713|1.534726|2523822586328285293
+Clínica Veterinària Baix Penedès|Veterinarian|Carrer de Narcís Monturiol, 30, 43700 El Vendrell|+34977666238|https://www.veterinariabaixpenedes.com/|4.4|80|41.2210156|1.5394129|4875568626401580245
+Flors i Plantes Astrid|Florist|Carrer del Peix, 7, 43700 El Vendrell|+34977668397||4.6|79|41.2202715|1.5353107|2814726868700356383
+EDO Òptics|Optician|Carrer Alt, 22, 43700 El Vendrell|+34635614850|http://www.edooptics.com/|4.9|78|41.2211299|1.5352947|2577090966492984689
+Perruqueria Àgata|Hair salon|Carrer del Progrés, 11, 43700 El Vendrell|+34977664106||4.9|54|41.223056|1.535385|2411816939631603250
+Jané Ventura|Winery|Carretera de Calafell, 2, 43700 El Vendrell|+34977660118|http://www.janeventura.com/|4.7|49|41.222238|1.5405581|10383842664761527476
+La Favorita XeesKeyk|Pastry shop|Plaça Vella, 6, 43700 El Vendrell|+34611371729||5.0|44|41.2204619|1.5347657|14960726937313673558

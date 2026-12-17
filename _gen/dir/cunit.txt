@@ -52,3 +52,19 @@ ImmoCunit|Real estate agency|Avinguda de Barcelona, 183, 43881 Cunit|+3497767488
 Casfincas Serveis Immobiliaris|Real estate agency|Plaça de Santiago Rossinyol, 5, 43881 Cunit|+34628279655|http://www.casfincas.com/|5.0|56|41.1965653|1.6345794|5962265252900264685
 Ufincas|Real estate agency|Avinguda Tarragona, 149-151, 43881 Cunit|+34623993132|https://ufincas.com/|5.0|28|41.195577|1.6394724|11943737777669874186
 Serveis Nela|Real estate agency|Carrer Empar Nadal, 11, Local 3, 43881 Cunit|+34649539423|https://serveisnela.com/|4.2|23|41.1966374|1.634606|6784860417414850431
+AquaCunit|Fitness center|Rambla del Prat, 4, 43881 Cunit|+34977159266||4.0|125|41.1945884|1.6235358|15986542260295567942
+Àrea Salut Clínica Dental|Dentist|Avinguda de Barcelona, 195, 43881 Cunit|+34977676263|https://areasaludcunit.com/|4.9|283|41.1990175|1.6355176|12223615459767647368
+Floristeria Àlex|Florist|Avinguda de Barcelona, 195-215, 43881 Cunit|+34633641074|https://floristeriaalex.com/|4.7|247|41.1990771|1.63561|12518289990214776399
+Clínica Veterinària Prat de Cunit|Veterinarian|Avinguda de Barcelona, 24, 43881 Cunit|+34977161050||4.5|238|41.195014|1.618067|4222949601632208701
+Farmàcia Parc Central|Pharmacy|Avinguda de Barcelona, 73, 43881 Cunit|+34977675243|http://www.farmaciacunit.com/|4.5|163|41.1978001|1.6258389|3630819208992762507
+Sonia Estilistes Perruquers|Hair salon|Carrer Costa Daurada, 1, 43881 Cunit|+34977674295|https://soniaestilistesperruquers.com/|4.6|121|41.1983268|1.6260321|5112701769740532416
+Nexo Edelvet|Veterinarian|Avinguda de Barcelona, 172, 43881 Cunit|+34695913965||4.8|118|41.1993843|1.6422595|7215183816965888893
+Mima'l Vet|Veterinarian|Avinguda Tarragona, 4, 43881 Cunit|+34608561401||4.9|110|41.1921085|1.6166449|16649107804328290096
+Barberia Pepe|Barber shop|Carrer Isidre Nonell, 3, 43881 Cunit|+34977675723||4.8|97|41.1958781|1.6345051|14385043803611529052
+Clínica Dental Cunit|Dentist|Av. de la Font, 62, 43881 Cunit|+34640075815|https://clinicadentalcunit.es/|4.9|73|41.196215|1.6341786|16862850753802402162
+Carns Solà|Butcher shop|Carrer Costa Daurada, 43881 Cunit|+34722716614||4.9|73|41.1976905|1.6239704|4108225383362263494
+Adana Estilistes|Hair salon|Avinguda de Barcelona, 167, Loc 2, 43881 Cunit|+34977674345||4.5|72|41.1985956|1.6320099|14342620672457277307
+Clínica Dental Rocabayera|Dentist|Avinguda de Barcelona, 68, 1r 2a, 43881 Cunit|+34656325912|http://www.clinicadentalrocabayera.com/|4.8|46|41.1966029|1.6243444|10872056075276808796
+Núria Nou Estil|Hair salon|Carrer de Francesc Macià, 50, 43881 Cunit|+34977675731||4.5|41|41.1981072|1.635137|12696613721523427473
+Òptica Cunit|Optician|Avinguda de Barcelona, 64, 43881 Cunit|+34977164810|https://opticacunit.com/|4.4|36|41.1966587|1.6239808|16947964992135702198
+Farmàcia Martínez|Pharmacy|Carrer de Puig i Cadafalch, 3, 43881 Cunit|+34977675437|https://www.farmaciamartinezcunit.com/|4.6|23|41.196527|1.6349617|16191985395574956141

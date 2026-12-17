@@ -4,3 +4,4 @@ Plana d'en Jan|Winery|Mas d'en Benet, s/n|+34620239135|http://planadenjan.com/|4
 Caves Joan Bundó Pons|Winery|Camí de la Font del Lleó, s/n, Barri de la Rectoria|+34938902157||5.0|9|41.3624702|1.6759311|10507337605873227291
 Parés Baltà|Winery|Masia Parés Baltà, s/n, 08796 Pacs del Penedès|+34938901399|https://paresbalta.com/|4.9|2655|41.3695118|1.6556702|8337871108850123406
 Colet Winery|Cava winery|Camí Salinar, s/n, 08796 Pacs del Penedès|+34938170809|http://www.colet.cat/|5|38|41.3673672|1.6595795|17937780612804999853
+Club Tennis Vilafranca|Tennis club|Camí de Can Lleó, s/n, 08796 Pacs del Penedès|+34938171083|http://tennisvilafranca.com/|4.1|271|41.3662112|1.6490556|16798688932649587949

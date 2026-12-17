@@ -12,3 +12,4 @@ Tallers Domènech|Auto repair shop|Carrer de Montserrat, 16, 08773 Sant Pere Sac
 Agrupació Esportiva Font del Bosc|Sports club|Carrer Natació, s/n, 08773 La Font del Bosc (Mediona)|+34654954499|http://www.aefontdelbosc.cat/|4.5|93|41.4909519|1.6554945|5032379589120638466
 Cal Cinto, materials per a la construcció|Hardware store|Ctra. Igualada C-244, km 15,4, 08773 Sant Pere Sacarrera (Mediona)|+34938178048||4.6|72|41.4895763|1.6560196|4828716395808325407
 Can Òscar Rural|Country house|Carrer Can Xombo, 1, 08773 Can Xombo (Mediona)|+34616433425|http://www.canoscarrural.com/|4.9|47|41.48518|1.60232|3729482701771654941
+Can Vital|Country house|Camí Mas Soler, s/n, 08773 Sant Joan de Mediona|+34619178799|http://www.canvital.life/|5.0|74|41.4784202|1.582843|2468366395641030636

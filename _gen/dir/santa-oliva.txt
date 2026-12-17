@@ -10,3 +10,5 @@ Pastisseria Santa Oliva|Pastry shop|Carrer de Mossèn Antoni Paradís, 43710 San
 Araceli Esteticista|Beauty salon|Avinguda Verge del Remei, 51, 43710 Santa Oliva|+34977679202||4.8|97|41.25185|1.55121|16198477891576409032
 Bodega Finca Mas Perdut|Winery|Masia Mas Perdut, s/n, 43710 Santa Oliva|+34616190877|http://www.fincamasperdut.com/|5|95|41.24031|1.551903|17463545814791774565
 El Racó de l'Anna|Snack bar|Carrer de Mossèn Josep Maria Jané, 30, 43710 Santa Oliva|+34977679372||4.9|86|41.252848|1.5516808|7229944486339862007
+Club Hípic Junior|Sports club|Autopista del Mediterrani, 215, 43710 Santa Oliva|+34666355716||4.4|51|41.2473068|1.5310803|14766735533638644639
+Panadería Santa Oliva|Bakery|Carrer Santa Eulàlia, 4, 43710 Les Pedreres, Santa Oliva|+34977679810||4.3|137|41.2375744|1.5357888|8017541934889540004

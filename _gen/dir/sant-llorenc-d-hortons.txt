@@ -8,3 +8,4 @@ Caprabo Sant Llorenç d'Hortons|Supermarket|Carrer Canais, 5, 08791 Sant Lloren�
 Ferreteria Carcasona|Hardware store|Carrer de Masquefa, 17, 08791 Sant Llorenç d'Hortons|+34937716721||4.6|227|41.46728|1.82189|199813972716060110
 bonÀrea Sant Llorenç d'Hortons|Supermarket|Carrer de Santa Filomena, 8, 08791 Sant Llorenç d'Hortons|+34937716717|http://www.bonarea.com/|4.5|137|41.4657887|1.8249265|9805178206238349952
 El Setrill|Bar|Plaça de Valls, 7, 08791 Sant Llorenç d'Hortons|+34618578067||4.4|111|41.4671193|1.8241577|14293082028648365550
+Vuit Pàdel|Padel club|Carrer Josep Tarradellas, 2, 08791 Sant Llorenç d'Hortons|+34695120909|https://www.instagram.com/vuit_padel/|4.6|70|41.4644848|1.8216579|10125777404218039499

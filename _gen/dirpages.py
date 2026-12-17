@@ -42,9 +42,19 @@ def card(slug, x):
             f'<span class="r">★ {x["rating"]:.1f}<small>{x["votes"]:,}</small></span><span><b>{E(x["name"])}</b>'
             f'<small data-t="{T3(x["lab"])}"></small><small class="a">{E(x["addr"])}</small></span></a>')
 
+WWPD=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data','wwp.json')))
+COM={t['name']:('Alt Penedès' if t.get('alt') else 'Baix Penedès') for t in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data','towns.json')))}
+def _h(x): return sum(map(ord, x['name'])) % 3
+def meta(x, town):
+    es = x['lab'][0].lower(); r = f'{x["rating"]:.1f}'.replace('.', ',')
+    for m in (f'{x["name"]}, {es} en {town} ({COM.get(town,"Penedès")}). Dirección, teléfono, valoración de {r} sobre 5 y cómo llegar.',
+              f'{x["name"]}, {es} en {town}. Dirección, teléfono, valoración y cómo llegar.',
+              f'{x["name"]} en {town}: dirección, teléfono y cómo llegar.'):
+        if len(m) <= 158: return m
+    return f'{x["name"][:120]} en {town}.'
 def desc(x, town):
-    es, ca, en = x['lab']; r = f'{x["rating"]:.1f}'; v = x['votes']
-    sec = x['sec']
+    es, ca, en = x['lab']; r = f'{x["rating"]:.1f}'; v = x['votes']; rc = r.replace(".", ",")
+    sec = x['sec']; k = _h(x); c = COM.get(town, 'Penedès')
     what = {'comer': ('para comer o tomar algo', 'per menjar o fer un mos', 'to eat or have a drink'),
             'dormir': ('para alojarse', 'per allotjar-se', 'to stay'),
             'compras': ('para comprar', 'per comprar', 'for shopping'),
@@ -52,11 +62,26 @@ def desc(x, town):
             'deportes': ('para hacer deporte', 'per fer esport', 'for sport'),
             'inmo': ('para comprar o alquilar vivienda', 'per comprar o llogar habitatge', 'to buy or rent a home'),
             'servicios': ('de servicios', 'de serveis', 'for services'), 'bodegas': ('de bodegas y cavas', 'de cellers i caves', 'for wineries')}[sec]
-    return (f'{x["name"]} es un negocio de {town} ({es.lower()}) situado en {x["addr"]}. Es una de las direcciones mejor valoradas del municipio {what[0]}: tiene una nota media de {r.replace(".", ",")} sobre 5 en Google Maps, con {num(v,0)} opiniones. Los horarios pueden cambiar en festivos y en verano, así que conviene confirmarlos antes de ir.',
-            f'{x["name"]} és un negoci de {town} ({ca.lower()}) situat a {x["addr"]}. És una de les adreces més ben valorades del municipi {what[1]}: té una nota mitjana de {r.replace(".", ",")} sobre 5 a Google Maps, amb {num(v,1)} opinions. Els horaris poden canviar els festius i a l’estiu, així que convé confirmar-los abans d’anar-hi.',
-            f'{x["name"]} is a {en.lower()} in {town}, at {x["addr"]}. It is one of the best-rated places in town {what[2]}, with an average score of {r} out of 5 on Google Maps from {num(v,2)} reviews. Opening hours may change on public holidays and in summer, so it is worth checking before you go.')
+    A = [(f'{x["name"]} es un negocio de {town} ({es.lower()}) situado en {x["addr"]}. Es una de las direcciones mejor valoradas del municipio {what[0]}: tiene una nota media de {rc} sobre 5 en Google Maps, con {num(v,0)} opiniones.',
+          f'{x["name"]} és un negoci de {town} ({ca.lower()}) situat a {x["addr"]}. És una de les adreces més ben valorades del municipi {what[1]}: té una nota mitjana de {rc} sobre 5 a Google Maps, amb {num(v,1)} opinions.',
+          f'{x["name"]} ({en}) is at {x["addr"]}, {town}. It is one of the best-rated places in town {what[2]}, with an average score of {r} out of 5 on Google Maps from {num(v,2)} reviews.'),
+         (f'En {x["addr"]}, en {town} ({c}), se encuentra {x["name"]}, {es.lower()} con {num(v,0)} opiniones en Google Maps y una nota media de {rc} sobre 5.',
+          f'A {x["addr"]}, a {town} ({c}), hi ha {x["name"]}, {ca.lower()} amb {num(v,1)} opinions a Google Maps i una nota mitjana de {rc} sobre 5.',
+          f'At {x["addr"]}, in {town} ({c}), you will find {x["name"]} ({en}), with {num(v,2)} Google Maps reviews and an average score of {r} out of 5.'),
+         (f'{x["name"]} ({es.lower()}) está en {town}, en el {c}. Los visitantes le dan un {rc} sobre 5 en Google Maps a partir de {num(v,0)} opiniones, lo que la sitúa entre las opciones destacadas del municipio {what[0]}.',
+          f'{x["name"]} ({ca.lower()}) és a {town}, {"a l’" if c.startswith("Alt") else "al "}{c}. Els visitants li donen un {rc} sobre 5 a Google Maps a partir de {num(v,1)} opinions, cosa que la situa entre les opcions destacades del municipi {what[1]}.',
+          f'{x["name"]} ({en.lower()}) is in {town}, in the {c} area. Visitors rate it {r} out of 5 on Google Maps from {num(v,2)} reviews, making it one of the standout choices in town {what[2]}.')][k]
+    w = WWPD['dir'].get(x['name']) if sec == 'bodegas' else None
+    extra = ('', '', '')
+    if w:
+        _, a1, a2, a3 = WWPD['wineries'][w]
+        extra = (' ' + a1 + ' Su historia, viñedos y vinos se explican en WorldWinePedia.', ' ' + a2 + ' La seva història, vinyes i vins s’expliquen a WorldWinePedia.', ' ' + a3 + ' Its history, vineyards and wines are covered on WorldWinePedia.')
+    tail = ('Los horarios pueden cambiar en festivos y en verano, así que conviene confirmarlos antes de ir.', 'Els horaris poden canviar els festius i a l’estiu, així que convé confirmar-los abans d’anar-hi.', 'Opening hours may change on public holidays and in summer, so it is worth checking before you go.')
+    if sec == 'bodegas': tail = ('Si quieres visitarla o hacer una cata, confirma antes horarios y reservas con la propia bodega.', 'Si la vols visitar o fer-hi un tast, confirma abans horaris i reserves amb el mateix celler.', 'If you want to visit or join a tasting, check opening times and bookings with the winery first.')
+    return tuple(A[i] + extra[i] + ' ' + tail[i] for i in range(3))
 
-WWP=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data','wwp.json')))
+WWP=WWPD
+PROV={t['name']:('Barcelona' if t.get('alt') else 'Tarragona') for t in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data','towns.json')))}
 def ficha(slug, town, x, items):
     q = f'https://www.google.com/maps?cid={x["cid"]}'
     d = 0.003
@@ -75,7 +100,7 @@ def ficha(slug, town, x, items):
         facts.append(f'<div><span class="tag">Web</span><p><a href="{E(x["web"], quote=True)}" target="_blank" rel="noopener nofollow">{E(host)}</a></p></div>')
     facts.append(f'<div><span class="tag" data-t="Valoración en Google|Valoració a Google|Google rating"></span><p>★ {x["rating"]:.1f} / 5 · {x["votes"]:,} <span data-t="opiniones|opinions|reviews"></span></p></div>')
     sec = SEC[x['sec']]
-    ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', 'name': x['name'], 'address': {'@type': 'PostalAddress', 'streetAddress': x['addr'], 'addressLocality': town, 'addressRegion': 'Barcelona', 'addressCountry': 'ES'},
+    ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', 'name': x['name'], 'address': {'@type': 'PostalAddress', 'streetAddress': x['addr'], 'addressLocality': town, 'addressRegion': PROV.get(town, 'Barcelona'), 'addressCountry': 'ES'},
           'geo': {'@type': 'GeoCoordinates', 'latitude': x['lat'], 'longitude': x['lon']}, 'aggregateRating': {'@type': 'AggregateRating', 'ratingValue': x['rating'], 'reviewCount': x['votes']}}
     if x['tel']: ld['telephone'] = x['tel']
     if x['web']: ld['url'] = x['web']
@@ -88,7 +113,7 @@ def ficha(slug, town, x, items):
 <section class="band"><div class="wrap"><h2 data-t="{tr("Más en "+town+": "+sec[0].lower(),"Més a "+town+": "+sec[1].lower(),"More in "+town+": "+sec[2].lower())}"></h2><div class="dgrid">{"".join(card(slug,y) for y in rel)}</div>
 <p><a class="pill alt" href="/{slug}/directorio/" data-t="← Todo el directorio|← Tot el directori|← Full directory"></a></p></div></section>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'''
-    return shell(f'{x["name"]} · {town} · Penedès Sí', desc(x, town)[0][:155], slug, town, body, canon=f'/{slug}/directorio/{x["slug"]}/')
+    return shell(f'{x["name"]} · {town} · Penedès Sí', meta(x, town), slug, town, body, canon=f'/{slug}/directorio/{x["slug"]}/')
 
 def listing(slug, town, items):
     counts = {k: sum(1 for x in items if x['sec'] == k) for k, *_ in SECTIONS}

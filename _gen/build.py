@@ -7,7 +7,7 @@ _TD={t['name']:t for t in json.load(open(os.path.join(GEN,'data','towns.json')))
 def LD(s,T_):
     d=_TD.get(T_['name'],{})
     o={'@context':'https://schema.org','@type':'TouristDestination','name':T_['name'],'url':f'https://penedes.si/{s}/','description':T_['intro']['es'],
-       'image':f'https://penedes.si/img/{s}/hero.jpg','containedInPlace':{'@type':'AdministrativeArea','name':'Penedès, Barcelona, Cataluña, España'}}
+       'image':f'https://penedes.si/img/{s}/hero.jpg','containedInPlace':{'@type':'AdministrativeArea','name':('Alt Penedès, Barcelona' if d.get('alt',True) else 'Baix Penedès, Tarragona')+', Cataluña, España'}}
     if d.get('lat'): o['geo']={'@type':'GeoCoordinates','latitude':round(d['lat'],5),'longitude':round(d['lon'],5)}
     same=[d[k] for k in ('item','es','ca','en') if d.get(k)]
     if same: o['sameAs']=same
@@ -113,6 +113,7 @@ def wwp_html(T_):
     return (f'<section class="wrap wwp" id="vino"><div class="tag" data-t="WorldWinePedia|WorldWinePedia|WorldWinePedia"></div><h2 data-t="{h2}"></h2>'
             f'<p class="lead" data-t="{tr("Historia, viñedos y vinos explicados en la enciclopedia del vino WorldWinePedia.","Història, vinyes i vins explicats a l’enciclopèdia del vi WorldWinePedia.","History, vineyards and wines explained in the WorldWinePedia wine encyclopedia.")}"></p>'
             + (f'<div class="wwg">{cards}</div>' if cards else '') + f'<div class="row">{pills}</div></section>')
+SEO=json.load(open(f'{GEN}/data/seo_titles.json')) if os.path.exists(f'{GEN}/data/seo_titles.json') else {}
 DEMO=json.load(open(f'{GEN}/data/demografia.json')) if os.path.exists(f'{GEN}/data/demografia.json') else {}
 def _n(x,l): return f'{x:,}'.replace(',', ',' if l==2 else '.')
 def _d(x,l): return (f'{x:.1f}' if l==2 else f'{x:.1f}'.replace('.',','))
@@ -201,7 +202,7 @@ def page(T_):
     credits=' · '.join(f'<a href="{E(m["page"],quote=True)}" target="_blank" rel="noopener">{E(m["artist"] or "Wikimedia Commons")}</a> ({E(m["lic"])})' for m in img.values())
     idx=base['idescat']
     return f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(T_["name"])} (Penedès): qué ver, bodegas, dónde comer y dormir · Penedès Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
+<title>{E(SEO.get(s, T_["name"]+" (Penedès): qué ver, dónde comer y dormir"))} · Penedès Sí</title><meta name="description" content="{E(T_["intro"]["es"])}">
 <link rel="icon" href="/{s}/logo.svg"><link rel="canonical" href="https://penedes.si/{s}/"><meta property="og:title" content="{E(T_["name"])} · Penedès Sí"><meta property="og:image" content="https://penedes.si/img/{s}/hero.jpg"><script type="application/ld+json">{LD(s,T_)}</script>
 <style>{CSS}</style>
 <header class="wrap"><a class="brand" href="/">Penedès <b>Sí</b></a><nav><a href="#ver" data-t="Qué ver|Què veure|Sights"></a><a href="#comer" data-t="Comer|Menjar|Eat"></a><a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="#poblacion" data-t="Población|Població|Population"></a><a href="#agenda" data-t="Agenda|Agenda|What’s on"></a><a class="gai" href="https://guias.ai/?origen=penedes.si" data-t="Guias.ai · Para empresas|Guias.ai · Per a empreses|Guias.ai · For businesses"></a></nav><select id="lang" aria-label="Idioma"><option>ES</option><option>CA</option><option>EN</option></select></header>
@@ -265,3 +266,4 @@ if __name__=='__main__':
         h=h.replace('<a href="#dormir" data-t="Dormir|Dormir|Stay"></a>','<a href="#dormir" data-t="Dormir|Dormir|Stay"></a><a href="/'+s+'/directorio/" data-t="Directorio|Directori|Directory"></a>')
         open(f'{ROOT}/{s}/index.html','w').write(h)
         print('dir',s,n)
+    import postfix; postfix.run()

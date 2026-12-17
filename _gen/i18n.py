@@ -97,7 +97,7 @@ def run():
     sm = f'{ROOT}/sitemap.xml'
     if os.path.exists(sm):
         s = open(sm).read()
-        locs = [u for u in re.findall(r'<loc>([^<]*)</loc>', s) if not re.match(SITE + r'/(ca|en)/', u)]
+        locs = [SITE + p for p in sorted(pages())]
         def ent(u):
             p = u[len(SITE):] or '/'
             al = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE + ("" if k == 0 else "/" + l) + p}"/>' for k, l in enumerate(LANGS))

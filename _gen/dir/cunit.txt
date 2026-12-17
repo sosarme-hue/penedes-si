@@ -43,3 +43,12 @@ Centre de Rehabilitació Manuel Romero|Physical therapist|Avinguda de Barcelona,
 Herbodietètica Cunit|Health food store|Carrer Empar Nadal, 22, 43881 Cunit|+34977674394||4.9|14|41.1972212|1.6346952|7195525124494126623
 Piscines Santi|Home services|Avinguda de Barcelona, 219, 43881 Cunit|+34977674903|http://www.piscinassanti.com/|4.1|17|41.1991456|1.6369496|8646920033632147018
 Estació de Servei Repsol Cunit|Car wash|Carretera C-246, km 53,7, 43881 Cunit|+34977672356||4.0|389|41.197406|1.6243878|15012176816185131003
+Macrofincas|Real estate agency|Passeig Marítim, 149, 43881 Cunit|+34977676052|http://www.macrofincas.com/|4.3|149|41.1953394|1.6414695|1290429129911191754
+Gebira|Real estate agency|Avinguda de Barcelona, 37-39, baixos, 43881 Cunit|+34977672753|http://www.comtal.cat/|4.1|133|41.1961542|1.6196553|5162082668296114236
+Finques Serrano|Real estate agency|Avinguda Tarragona, 20, 43881 Cunit|+34977045593|https://www.finquesserrano.com/|4.7|103|41.1923547|1.6194617|8968306781990696382
+Fincas 2000|Real estate agency|Avinguda Tarragona, 23, 43881 Cunit|+34977162035|http://www.fincas2000.com/|4.6|93|41.1923236|1.6191837|7014732011711776802
+Finques Penedès Marítim|Real estate agency|43881 Cunit|+34686680210|http://www.finquespenedesmaritim.com/|4.9|79|41.2074383|1.6174694|1839827452831678248
+ImmoCunit|Real estate agency|Avinguda de Barcelona, 183, 43881 Cunit|+34977674880|http://www.immocunit.com/|4.2|56|41.198947|1.6345328|15381046131916196763
+Casfincas Serveis Immobiliaris|Real estate agency|Plaça de Santiago Rossinyol, 5, 43881 Cunit|+34628279655|http://www.casfincas.com/|5.0|56|41.1965653|1.6345794|5962265252900264685
+Ufincas|Real estate agency|Avinguda Tarragona, 149-151, 43881 Cunit|+34623993132|https://ufincas.com/|5.0|28|41.195577|1.6394724|11943737777669874186
+Serveis Nela|Real estate agency|Carrer Empar Nadal, 11, Local 3, 43881 Cunit|+34649539423|https://serveisnela.com/|4.2|23|41.1966374|1.634606|6784860417414850431

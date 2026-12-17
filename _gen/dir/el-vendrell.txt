@@ -58,3 +58,11 @@ Restaurant Cara al Mar|Mediterranean restaurant|Passeig Marítim de Masia Blanca
 Arte Gelateria Pizzeria Salvatore|Ice cream shop|Plaça Lluna, 43880 Coma-ruga (El Vendrell)|||4.3|690|41.1832492|1.5325068|13675313367563422067
 AccuaJet Coma-ruga|Water sports|Passeig Marítim, s/n, 43880 Coma-ruga (El Vendrell)|+34877225116|https://accuajetcomarruga.com/|5|684|41.1782652|1.526122|952359725377574265
 La Trattoria de Cal Francàs|Italian restaurant|Carrer de la Llobina, s/n, 43880 El Vendrell|+34877238998||4.3|598|41.1767373|1.5019658|18025475910300617348
+Metapiso|Real estate agency|Carrer de Montserrat, 71-75, Loc 4, 43700 El Vendrell|+34977494600|http://www.metapiso.net/|5.0|286|41.2236418|1.5367356|2434742456152632009
+Aureal Inmobiliaria|Real estate agency|Carrer de Montserrat, 71, Local 5, 43700 El Vendrell|+34977334723|http://aurealvendrell.com/|4.9|66|41.2234483|1.5365011|17862415193010790818
+Fincas Living Coma-ruga|Real estate agency|Av. Palfuriana, 111, 43880 Coma-ruga, El Vendrell|+34877065073|http://www.fincasliving.com/|4.6|68|41.1830423|1.5353618|16969557650454119402
+LGA Patrimonial|Real estate agency|Carrer Nou, 60, 43700 El Vendrell|+34676846700|https://www.lgapatrimonial.com/|4.9|41|41.217786|1.534173|15296352114868621757
+At Home Fincas|Real estate agency|Avinguda d'En Jaume Carner, 40-42, Local 3, 43700 El Vendrell|+34977432393|http://www.athomefincas.com/|4.3|32|41.2186394|1.5361531|9357973138585926834
+Getshouse.com|Real estate agency|Carrer d'Apel·les Fenosa, 4, 43700 El Vendrell|+34674968224|https://www.getshouse.com/|5.0|27|41.2193551|1.5386342|6439306285982298176
+donpiso El Vendrell|Real estate agency|Carrer de la Cerdanya, 13, 43700 El Vendrell|+34977430143|https://www.donpiso.com/|4.6|21|41.218659|1.5357192|12577661350111770838
+Solvia Store El Vendrell|Real estate agency|Avinguda de Sant Vicenç, 3, 43700 El Vendrell|+34977337929|https://solvia.es/|3.8|20|41.2161444|1.5316531|10530879840014154254

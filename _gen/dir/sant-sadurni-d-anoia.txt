@@ -45,3 +45,5 @@ Llibreria Jepi|Bookstore|Pl. de Pau Casals, 16|+34938912357|https://www.llibreri
 Celler Kripta|Winery|La Serra, s/n|+34938911173|http://www.cellerkripta.com/|4.7|240|41.435471|1.765451|14289640444443447151
 Stress & Adrenalina|Tour operator|Masia Prunamala|+34619413175|http://stressadrenalina.com/|4.9|446|41.4252113|1.7693067|9198169892326537696
 Vins El Cep|Winery|Can Llopart de les Alzines, 08770 Espiells (Sant Sadurní d'Anoia)|+34607493353|https://www.vinselcep.com/|4.9|127|41.4540142|1.807442|1235362207851064292
+Consulting Empresarial Vilomara & Associats|Real estate agency|Carrer de Barcelona, 12, 08770 Sant Sadurní d'Anoia|+34938914211|http://www.pisossantsadurni.com/|4.6|221|41.4266984|1.7840363|17616188960737050887
+Finques Pardas|Real estate agency|Carrer Raval, 5, 08770 Sant Sadurní d'Anoia|+34938910662|http://www.finquespardas.com/|4.4|109|41.4239327|1.7850615|17687718943887929782

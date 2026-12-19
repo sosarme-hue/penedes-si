@@ -42,6 +42,6 @@
   "santa-fe-del-penedes",
   "santa-oliva"
  ],
- "next": 0,
+ "next": 5,
  "nota": "Añadir cada municipio nuevo al final de order cuando tenga ficha. Cada 3 días se publican 2 posts: order[next] y order[next+1]."
 }
